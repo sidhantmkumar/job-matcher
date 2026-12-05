@@ -1,0 +1,31 @@
+{
+  "about": "Hand relevance labels for ranking evaluation (scripts/eval.py), by ROLE FAMILY instead of 792 single pairs. Every DevBoard job title is put in one family; every sample candidate gets a grade per family: 2 = the job they are looking for, 1 = a related role they could reasonably do, 0 (not listed) = not a fit. A pair's grade = the candidate's grade for the job's family. The labels look only at roles, never at the system's skills or scores, so they are an independent check. Seniority rule: a job whose title starts with \"Senior\" is one grade lower for a candidate with less than 3 years of experience (ground-truth years), because a recruiter would not put a junior forward for it. City is ignored on purpose (kept simple).",
+  "senior_min_years": 3,
+  "job_families": {
+    "backend_python": ["Backend Developer (Python)", "Senior Python Developer", "Python Backend Engineer"],
+    "frontend": ["Senior Frontend Developer", "Frontend Engineer (React)", "Senior Frontend Engineer (React)", "React Developer"],
+    "fullstack": ["Full Stack Developer", "Senior Full Stack Developer", "Senior Full Stack Engineer (Node/React)", "Full Stack Engineer (Node/React)"],
+    "data_engineering": ["Data Engineer", "Senior Data Engineer", "Senior Big Data Engineer"],
+    "devops_sre": ["Site Reliability Engineer", "Senior Site Reliability Engineer", "Cloud Infrastructure Engineer"],
+    "machine_learning": ["Machine Learning Engineer", "ML Engineer (NLP)", "Senior Applied Scientist", "Applied Scientist"],
+    "data_analysis": ["Business Intelligence Analyst", "Senior Product Analyst", "Data Analyst", "Product Analyst"],
+    "java_backend": ["Senior Java Engineer", "Java Backend Developer"],
+    "android": ["Android Developer", "Mobile Engineer (Android)", "Senior Android Developer"],
+    "qa": ["QA Automation Engineer", "SDET", "Senior QA Automation Engineer"],
+    "go_platform": ["Platform Engineer (Go)", "Senior Go Backend Engineer", "Senior Platform Engineer (Go)"]
+  },
+  "candidates": {
+    "Stacie Curtis":     {"backend_python": 2, "fullstack": 1, "data_engineering": 1},
+    "Brian Harvey":      {"frontend": 2, "fullstack": 1},
+    "Drew Morar":        {"data_engineering": 2, "machine_learning": 1, "backend_python": 1},
+    "Stacey Waters":     {"devops_sre": 2, "go_platform": 1},
+    "Chelsea Dalal":     {"machine_learning": 2, "data_engineering": 1},
+    "Robert Hamilton":   {"data_analysis": 2, "data_engineering": 1},
+    "Anamika Terry":     {"java_backend": 2, "android": 1},
+    "Jackson Brown":     {"android": 2, "java_backend": 1},
+    "Ricky Sani":        {"qa": 2},
+    "Jessica Dora":      {"go_platform": 2, "devops_sre": 1},
+    "Adya Smith":        {"fullstack": 2, "frontend": 1},
+    "Vasatika Matthews": {"data_analysis": 2}
+  }
+}

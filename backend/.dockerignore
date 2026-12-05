@@ -1,0 +1,8 @@
+# Keep the build context small and free of personal data:
+# the local SQLite DB and uploaded resumes must never end up in an image.
+data/
+tests/
+.pytest_cache/
+**/__pycache__/
+**/*.pyc
+requirements-dev.txt

@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.db
+*.sqlite3
+data/uploads/
+.pytest_cache/
+.coverage
+htmlcov/
+.idea/
+.vscode/
+
+# Local data (database, uploaded resumes)
+backend/data/
+
+# Private working notes, kept locally, not published
+docs/HANDOFF.md
+docs/BRIEF_CHECK.md
+docs/DEMO_SCRIPT.md
+CLAUDE.md
+.claude/

@@ -1,0 +1,311 @@
+[
+ {
+  "file": "01_stacie_curtis_one_column.pdf",
+  "layout": "one_column",
+  "name": "Stacie Curtis",
+  "email": "stacie.curtis@example.com",
+  "phone": "+91-808246281",
+  "city": "London",
+  "current_title": "Backend Developer",
+  "skills": [
+   "Python",
+   "Django",
+   "PostgreSQL",
+   "REST APIs",
+   "Docker",
+   "Git",
+   "Redis",
+   "Celery"
+  ],
+  "years_experience": 3,
+  "education": [
+   {
+    "degree": "B.E. in Information Technology",
+    "institution": "Pune University",
+    "year": 2023
+   }
+  ]
+ },
+ {
+  "file": "02_brian_harvey_two_column.pdf",
+  "layout": "two_column",
+  "name": "Brian Harvey",
+  "email": "brian.harvey@example.org",
+  "phone": "+1 (416) 5554323194",
+  "city": "Chennai",
+  "current_title": "Senior Frontend Engineer",
+  "skills": [
+   "JavaScript",
+   "ReactJS",
+   "TypeScript",
+   "HTML5",
+   "CSS3",
+   "Redux",
+   "Jest",
+   "Figma"
+  ],
+  "years_experience": 5,
+  "education": [
+   {
+    "degree": "MCA",
+    "institution": "Anna University",
+    "year": 2020
+   }
+  ]
+ },
+ {
+  "file": "03_drew_morar_table.pdf",
+  "layout": "table",
+  "name": "Drew Morar",
+  "email": "drew.morar@example.com",
+  "phone": "+91 947104974",
+  "city": "Berlin",
+  "current_title": "Senior Data Engineer",
+  "skills": [
+   "Python",
+   "SQL",
+   "PySpark",
+   "Airflow",
+   "Kafka",
+   "AWS",
+   "Snowflake",
+   "ETL"
+  ],
+  "years_experience": 5,
+  "education": [
+   {
+    "degree": "M.Sc in Data Science",
+    "institution": "University of Edinburgh",
+    "year": 2020
+   }
+  ]
+ },
+ {
+  "file": "04_stacey_waters_two_column.pdf",
+  "layout": "two_column",
+  "name": "Stacey Waters",
+  "email": "stacey.waters@example.org",
+  "phone": "+91-868465632",
+  "city": "Toronto",
+  "current_title": "Senior DevOps Engineer",
+  "skills": [
+   "Linux",
+   "Docker",
+   "k8s",
+   "Terraform",
+   "AWS",
+   "Jenkins",
+   "Prometheus",
+   "Ansible"
+  ],
+  "years_experience": 6,
+  "education": [
+   {
+    "degree": "B.Sc in Mathematics",
+    "institution": "Delhi University",
+    "year": 2019
+   }
+  ]
+ },
+ {
+  "file": "05_chelsea_dalal_one_column.pdf",
+  "layout": "one_column",
+  "name": "Chelsea Dalal",
+  "email": "chelsea.dalal@example.com",
+  "phone": "+91-868599528",
+  "city": "Delhi",
+  "current_title": "Machine Learning Engineer",
+  "skills": [
+   "Python",
+   "PyTorch",
+   "sklearn",
+   "Pandas",
+   "NLP",
+   "SQL",
+   "Docker",
+   "MLflow"
+  ],
+  "years_experience": 1,
+  "education": [
+   {
+    "degree": "B.E. in Information Technology",
+    "institution": "Pune University",
+    "year": 2024
+   }
+  ]
+ },
+ {
+  "file": "06_robert_hamilton_table.pdf",
+  "layout": "table",
+  "name": "Robert Hamilton",
+  "email": "robert.hamilton@example.com",
+  "phone": "+91-872159010",
+  "city": "Mumbai",
+  "current_title": "Senior Data Analyst",
+  "skills": [
+   "SQL",
+   "Excel",
+   "Tableau",
+   "Power BI",
+   "Python",
+   "Statistics"
+  ],
+  "years_experience": 5,
+  "education": [
+   {
+    "degree": "B.Sc in Mathematics",
+    "institution": "Delhi University",
+    "year": 2021
+   }
+  ]
+ },
+ {
+  "file": "07_anamika_terry_scanned.pdf",
+  "layout": "scanned",
+  "name": "Anamika Terry",
+  "email": "anamika.terry@example.com",
+  "phone": "+91-815472803",
+  "city": "Delhi",
+  "current_title": "Senior Java Developer",
+  "skills": [
+   "Java",
+   "Spring Boot",
+   "Microservices",
+   "MySQL",
+   "Kafka",
+   "Docker",
+   "JUnit"
+  ],
+  "years_experience": 5,
+  "education": [
+   {
+    "degree": "B.Sc in Mathematics",
+    "institution": "Delhi University",
+    "year": 2020
+   }
+  ]
+ },
+ {
+  "file": "08_jackson_brown_two_column.pdf",
+  "layout": "two_column",
+  "name": "Jackson Brown",
+  "email": "jackson.brown@example.net",
+  "phone": "+91-836338750",
+  "city": "Mumbai",
+  "current_title": "Senior Android Developer",
+  "skills": [
+   "Kotlin",
+   "Android",
+   "Java",
+   "Firebase",
+   "REST APIs",
+   "Git"
+  ],
+  "years_experience": 5,
+  "education": [
+   {
+    "degree": "MCA",
+    "institution": "Anna University",
+    "year": 2020
+   }
+  ]
+ },
+ {
+  "file": "09_ricky_sani_one_column.pdf",
+  "layout": "one_column",
+  "name": "Ricky Sani",
+  "email": "ricky.sani@example.org",
+  "phone": "+91 931373537",
+  "city": "Chennai",
+  "current_title": "QA Automation Engineer",
+  "skills": [
+   "Selenium",
+   "Python",
+   "Test Automation",
+   "Jenkins",
+   "Postman",
+   "Playwright"
+  ],
+  "years_experience": 1,
+  "education": [
+   {
+    "degree": "M.Sc in Data Science",
+    "institution": "University of Edinburgh",
+    "year": 2024
+   }
+  ]
+ },
+ {
+  "file": "10_jessica_dora_table.pdf",
+  "layout": "table",
+  "name": "Jessica Dora",
+  "email": "jessica.dora@example.net",
+  "phone": "+1 (416) 5576122202",
+  "city": "Pune",
+  "current_title": "Senior Go Developer",
+  "skills": [
+   "Golang",
+   "Docker",
+   "Kubernetes",
+   "PostgreSQL",
+   "gRPC",
+   "Microservices"
+  ],
+  "years_experience": 5,
+  "education": [
+   {
+    "degree": "B.Sc in Mathematics",
+    "institution": "Delhi University",
+    "year": 2020
+   }
+  ]
+ },
+ {
+  "file": "11_adya_smith_two_column.pdf",
+  "layout": "two_column",
+  "name": "Adya Smith",
+  "email": "adya.smith@example.net",
+  "phone": "+91-895486205",
+  "city": "Delhi",
+  "current_title": "Senior Full Stack Developer",
+  "skills": [
+   "Node.js",
+   "ReactJS",
+   "MongoDB",
+   "TypeScript",
+   "Express",
+   "AWS"
+  ],
+  "years_experience": 5,
+  "education": [
+   {
+    "degree": "M.Sc in Data Science",
+    "institution": "University of Edinburgh",
+    "year": 2021
+   }
+  ]
+ },
+ {
+  "file": "12_vasatika_matthews_scanned.pdf",
+  "layout": "scanned",
+  "name": "Vasatika Matthews",
+  "email": "vasatika.matthews@example.com",
+  "phone": "+91-888072902",
+  "city": "Toronto",
+  "current_title": "Junior Data Analyst",
+  "skills": [
+   "Excel",
+   "SQL",
+   "Python",
+   "Power BI"
+  ],
+  "years_experience": 0,
+  "education": [
+   {
+    "degree": "B.Sc in Mathematics",
+    "institution": "Delhi University",
+    "year": 2025
+   }
+  ]
+ }
+]

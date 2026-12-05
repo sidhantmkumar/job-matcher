@@ -1,0 +1,144 @@
+"""Fill samples/ with real outputs of the running system (the brief's "sample outputs").
+
+It does what a user would do, through the public API:
+  1. crawl the static site (Fake Python Jobs, internet) and the dynamic site (DevBoard, mock-site container)
+  2. upload the sample resumes in samples/resumes/ (incl. the 2 scanned ones and the 3 broken files)
+  3. wait until the worker has parsed and matched everything
+  4. export jobs, parsed candidates and the top-10 match table as CSV and JSON
+  5. write samples/match_table.md, the same top-10 table in a form that is easy to read on GitHub
+
+Logs in as the demo RECRUITER, so email/phone in the exports are masked (only an admin can export them).
+
+Usage (repo root, stack running with `docker compose up`):
+    python scripts/export_samples.py                 # everything
+    python scripts/export_samples.py --export-only   # only step 4-5 (data already there)
+    python scripts/export_samples.py --api http://localhost:8000
+"""
+import argparse
+import json
+import sys
+import time
+from pathlib import Path
+
+import httpx
+
+ROOT = Path(__file__).resolve().parent.parent
+SAMPLES = ROOT / "samples"
+CRAWLS = [
+    # Static site: plain HTTP. robots.txt is a 404 there, which means "everything allowed".
+    {"seed_url": "https://realpython.github.io/fake-jobs/", "max_depth": 1, "max_pages": 120},
+    # Dynamic site: our JavaScript job board, rendered in headless Chromium by the worker.
+    # 66 jobs, 15 per listing page: each "next page" link is one level deeper, so the jobs on
+    # page 5 are at depth 5. max_depth 6 reaches them all.
+    {"seed_url": "http://mock-site/", "max_depth": 6, "max_pages": 120},
+]
+
+
+def env_value(key: str, default: str) -> str:
+    """Read one value from the repo's .env (same file docker compose uses)."""
+    env = ROOT / ".env"
+    if env.exists():
+        for line in env.read_text(encoding="utf-8").splitlines():
+            if line.startswith(key + "="):
+                return line.split("=", 1)[1].strip()
+    return default
+
+
+def get_json(api: httpx.Client, path: str, **params):
+    """GET with one retry: uvicorn closes an idle keep-alive connection after 5 s, and a request sent
+    at that exact moment fails with "Server disconnected". Retrying on a fresh connection is safe for a read."""
+    try:
+        return api.get(path, params=params).raise_for_status().json()
+    except httpx.TransportError:
+        return api.get(path, params=params).raise_for_status().json()
+
+
+def wait_for_tasks(api: httpx.Client, timeout_s: int = 1200) -> list[dict]:
+    """Poll until no task is queued or running. Crawls queue match tasks, uploads queue parse tasks.
+    Polls every 2 s: shorter than the server's 5 s keep-alive, so the connection stays open."""
+    start = time.time()
+    while time.time() - start < timeout_s:
+        items = get_json(api, "/tasks", limit=100)["items"]
+        busy = [t for t in items if t["status"] in ("queued", "running")]
+        if not busy:
+            return items
+        status = ", ".join("{} {}/{}".format(t["type"], t["progress_done"], t["progress_total"] or "?") for t in busy)
+        print("  waiting: " + status, flush=True)
+        time.sleep(2)
+    raise SystemExit("Tasks did not finish in time")
+
+
+def populate(api: httpx.Client) -> None:
+    for body in CRAWLS:
+        r = api.post("/tasks/crawl", json=body)
+        r.raise_for_status()
+        print(f"Crawl queued: {body['seed_url']}")
+    files = [("files", (p.name, p.read_bytes(), "application/pdf")) for p in sorted((SAMPLES / "resumes").glob("*.pdf"))]
+    r = api.post("/resumes/upload", files=files)
+    r.raise_for_status()
+    up = r.json()
+    print(f"Uploaded {len(up['accepted'])} resumes; rejected {len(up['rejected'])}:")
+    for rej in up["rejected"]:
+        print(f"  - {rej['filename']}: {rej['reason']}")
+    tasks = wait_for_tasks(api)
+    failed = [t for t in tasks if t["status"] == "failed"]
+    if failed:
+        raise SystemExit(f"{len(failed)} task(s) failed: {[t['error'] for t in failed]}")
+    for t in reversed(tasks):
+        print(f"  {t['type']:<6} {t['status']}: {json.dumps(t.get('result'))[:150]}")
+
+
+def export(api: httpx.Client) -> None:
+    files = {
+        "jobs": ("/export/jobs", {}),
+        "candidates": ("/export/candidates", {}),
+        "matches_top10": ("/export/matches", {"top": 10}),
+    }
+    for name, (path, params) in files.items():
+        for fmt in ("csv", "json"):
+            r = api.get(path, params={**params, "format": fmt})
+            r.raise_for_status()
+            target = SAMPLES / f"{name}.{fmt}"
+            target.write_bytes(r.content)  # exactly what the API returns (CSV has a BOM for Excel)
+            print(f"Wrote {target.relative_to(ROOT)} ({len(r.content) // 1024} KB)")
+    write_match_table(json.loads((SAMPLES / "matches_top10.json").read_text(encoding="utf-8")))
+
+
+def write_match_table(rows: list[dict]) -> None:
+    lines = ["# Match table: top 10 jobs per candidate", "",
+             "Generated by `scripts/export_samples.py` from `matches_top10.json` (same data as `matches_top10.csv`).",
+             "Score 0-100 = 70 required skills + 15 nice-to-have + 10 experience + 5 location.", ""]
+    by_candidate: dict[str, list[dict]] = {}
+    for row in rows:
+        by_candidate.setdefault(row["candidate_name"] or row["candidate_id"], []).append(row)
+    for name, matches in by_candidate.items():
+        lines += [f"## {name}", "", "| # | Score | Job | Company | Location | Missing required skills |",
+                  "|---|---|---|---|---|---|"]
+        for m in matches:
+            missing = ", ".join(m["missing_skills"]) or "none"
+            lines.append(f"| {m['rank']} | {m['score']:.1f} | {m['job_title']} | {m['company']} | "
+                         f"{m['location'] or ''} | {missing} |")
+        lines.append("")
+    (SAMPLES / "match_table.md").write_text("\n".join(lines), encoding="utf-8")
+    print(f"Wrote samples/match_table.md ({len(by_candidate)} candidates)")
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--api", default="http://localhost:8000", help="API base URL")
+    parser.add_argument("--export-only", action="store_true", help="skip crawling and uploading")
+    args = parser.parse_args()
+
+    api = httpx.Client(base_url=args.api, timeout=300)
+    login = api.post("/auth/login", data={"username": env_value("SEED_RECRUITER_EMAIL", "recruiter@example.com"),
+                                          "password": env_value("SEED_RECRUITER_PASSWORD", "recruiter123")})
+    if login.status_code != 200:
+        sys.exit(f"Login failed ({login.status_code}). Is the stack running (docker compose up)?")
+    api.headers["Authorization"] = "Bearer " + login.json()["access_token"]
+    if not args.export_only:
+        populate(api)
+    export(api)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,185 @@
+{
+  "about": "20 hand-written job ads with hand labels, for skill-extraction evaluation (scripts/eval.py). Each ad tests one or two hard cases (the 'tests' field). Labels list the skills a recruiter would read from the ad: 'required', 'nice' (nice-to-have) and 'min_years' (null = not stated). Labels were written before running the extractor on these ads. Skill names are normalised through the taxonomy when compared, so 'k8s' and 'Kubernetes' are the same; a label the taxonomy doesn't know (e.g. 'ArgoCD') stays as written and can only be missed - that measures taxonomy coverage honestly.",
+  "ads": [
+    {
+      "id": "go_backend",
+      "tests": "'go big' / 'on the go' wording; AWS only under Benefits",
+      "title": "Senior Backend Engineer (Go)",
+      "text": "About the role:\nWe're a fintech team and we're ready to go big this year.\nWhat you'll need:\n- 4+ years building backend services in Go\n- Solid PostgreSQL and Redis\n- Experience running services on Kubernetes\nNice to have:\n- gRPC, Kafka\nBenefits:\n- Free AWS certification courses\n- Gym on the go",
+      "required": ["Go", "PostgreSQL", "Redis", "Kubernetes"],
+      "nice": ["gRPC", "Apache Kafka"],
+      "min_years": 4
+    },
+    {
+      "id": "r_language",
+      "tests": "single-letter language R; 'R&D'; inline 'is a plus'",
+      "title": "Data Scientist - Healthcare",
+      "text": "You will build statistical models for clinical trials and present findings to doctors.\nRequirements:\n- 3+ years of experience with R or Python\n- Strong statistics background\n- SQL for pulling data\n- Experience with Tableau or similar BI tools is a plus\nOur R&D team publishes regularly.",
+      "required": ["R", "Python", "Statistics", "SQL"],
+      "nice": ["Tableau"],
+      "min_years": 3
+    },
+    {
+      "id": "excel_verb",
+      "tests": "'excel at' (verb, not Excel) and 'go the extra mile' (not Go) in a non-tech job",
+      "title": "Customer Success Manager",
+      "text": "You will excel at building relationships with enterprise clients.\nRequirements:\n- 2+ years in customer success or account management\n- Excellent communication skills\n- Experience with Jira and Confluence\nWe go the extra mile for our customers.",
+      "required": ["Communication", "Jira", "Confluence"],
+      "nice": [],
+      "min_years": 2
+    },
+    {
+      "id": "perks_trap",
+      "tests": "cloud and Python/Docker words only under 'Perks' must be ignored",
+      "title": "Frontend Developer",
+      "text": "Requirements:\n- 2+ years with React and TypeScript\n- Good CSS skills, including responsive design\n- Unit testing with Jest\nPerks:\n- $500 yearly budget for AWS and Google Cloud credits\n- Free Python and Docker courses",
+      "required": ["React", "TypeScript", "CSS", "Responsive Design", "Unit Testing", "Jest"],
+      "nice": [],
+      "min_years": 2
+    },
+    {
+      "id": "negation",
+      "tests": "'No Java or PHP experience needed' - negated skills are not required",
+      "title": "Python Backend Developer",
+      "text": "Requirements:\n- 3+ years of Python with Django or FastAPI\n- Building REST APIs\n- PostgreSQL\nNo Java or PHP experience needed - we're a pure Python shop.",
+      "required": ["Python", "Django", "FastAPI", "REST API", "PostgreSQL"],
+      "nice": [],
+      "min_years": 3
+    },
+    {
+      "id": "react_native",
+      "tests": "React Native must not also count as React; 'Bonus points' header",
+      "title": "Mobile Developer",
+      "text": "We build our apps with React Native.\nRequirements:\n- 2+ years of React Native\n- JavaScript or TypeScript\n- Publishing apps to the App Store and Google Play\nBonus points:\n- Native iOS (Swift) or Android (Kotlin) experience",
+      "required": ["React Native", "JavaScript", "TypeScript"],
+      "nice": ["iOS", "Swift", "Android", "Kotlin"],
+      "min_years": 2
+    },
+    {
+      "id": "synonyms",
+      "tests": "k8s, IaC, Postgres, 'Nice to have:' inline header, '3 to 5 years', a tool the taxonomy lacks (ArgoCD)",
+      "title": "DevOps Engineer",
+      "text": "Must have:\n- k8s and Helm in production\n- Terraform (IaC)\n- CI/CD with GitHub Actions\n- Postgres administration\n- Bash scripting\nNice to have: Prometheus/Grafana, ArgoCD\n3 to 5 years of experience.",
+      "required": ["Kubernetes", "Helm", "Terraform", "Infrastructure as Code", "CI/CD", "GitHub Actions", "PostgreSQL", "Bash"],
+      "nice": ["Prometheus", "Grafana", "ArgoCD"],
+      "min_years": 3
+    },
+    {
+      "id": "inline_plus",
+      "tests": "nice-to-haves mixed into the requirements list ('is a plus', 'preferred')",
+      "title": "Java Developer",
+      "text": "Requirements:\n- 5+ years of Java and Spring Boot\n- Microservices and REST APIs\n- Kafka is a plus\n- MySQL or Oracle\n- Docker, AWS knowledge preferred",
+      "required": ["Java", "Spring Boot", "Microservices", "REST API", "MySQL", "Oracle Database"],
+      "nice": ["Apache Kafka", "Docker", "AWS"],
+      "min_years": 5
+    },
+    {
+      "id": "prose_only",
+      "tests": "no headers or bullets at all; number written as a word",
+      "title": "Data Engineer",
+      "text": "We are looking for a data engineer who loves building pipelines in Apache Spark and Airflow on AWS. You'll write a lot of SQL and Python, and model data in Snowflake with dbt. At least two years of experience required.",
+      "required": ["Apache Spark", "Apache Airflow", "AWS", "SQL", "Python", "Snowflake", "dbt"],
+      "nice": [],
+      "min_years": 2
+    },
+    {
+      "id": "big_tech_style",
+      "tests": "'Minimum qualifications' / 'Preferred qualifications' headers; skill in the title",
+      "title": "Software Engineer, Machine Learning",
+      "text": "Minimum qualifications:\n- Bachelor's degree or equivalent practical experience\n- 2 years of experience with Python or C++\n- Experience with TensorFlow or PyTorch\nPreferred qualifications:\n- Master's degree in Computer Science\n- Experience with large language models\n- Experience with Kubernetes",
+      "required": ["Machine Learning", "Python", "C++", "TensorFlow", "PyTorch"],
+      "nice": ["Large Language Models", "Kubernetes"],
+      "min_years": 2
+    },
+    {
+      "id": "go_trap_analyst",
+      "tests": "'Ready to go?' in a job that needs no Go; no years stated (graduates)",
+      "title": "Junior Data Analyst",
+      "text": "Ready to go? Join our growing analytics team.\nWhat you'll do:\n- Build dashboards in Power BI\n- Write SQL queries against our warehouse\n- Clean data in Excel\nGraduates are welcome; no experience required.",
+      "required": ["Data Analysis", "Power BI", "SQL", "Excel"],
+      "nice": [],
+      "min_years": null
+    },
+    {
+      "id": "dotnet",
+      "tests": "C# and .NET Core (not the language C); 'Good to have' header; a tool the taxonomy lacks (Entity Framework)",
+      "title": "Senior .NET Developer",
+      "text": "Requirements:\n- 6+ years with C# and .NET Core\n- Microsoft SQL Server\n- Azure (App Service, Functions)\n- Entity Framework\nGood to have:\n- Angular or React",
+      "required": ["C#", ".NET", "Microsoft SQL Server", "Azure", "Entity Framework"],
+      "nice": ["Angular", "React"],
+      "min_years": 6
+    },
+    {
+      "id": "responsibilities",
+      "tests": "tools named under 'Responsibilities'; '1-3 years'",
+      "title": "QA Engineer",
+      "text": "Responsibilities:\n- Write automated UI tests with Selenium or Cypress\n- Test APIs with Postman\n- Run load tests before every release\nRequirements:\n- 1-3 years in QA\n- Basic Python or JavaScript",
+      "required": ["Test Automation", "Selenium", "Cypress", "Postman", "Load Testing", "Python", "JavaScript"],
+      "nice": [],
+      "min_years": 1
+    },
+    {
+      "id": "years_multi",
+      "tests": "two year requirements (5+ overall, 2+ for one tool) - the overall bar is 5",
+      "title": "Platform Engineer",
+      "text": "Requirements:\n- 5+ years of software engineering, 2+ years with Kubernetes\n- Strong Linux and networking knowledge\n- Go or Python\nNice to have: Rust",
+      "required": ["Kubernetes", "Linux", "Go", "Python"],
+      "nice": ["Rust"],
+      "min_years": 5
+    },
+    {
+      "id": "ios",
+      "tests": "Apple frameworks the taxonomy lacks (Core Data, Combine)",
+      "title": "iOS Developer",
+      "text": "Requirements:\n- 3+ years building iOS apps with Swift and SwiftUI\n- Core Data, Combine\n- Git and a code review culture",
+      "required": ["iOS", "Swift", "SwiftUI", "Core Data", "Combine", "Git", "Code Review"],
+      "nice": [],
+      "min_years": 3
+    },
+    {
+      "id": "nlp",
+      "tests": "abbreviations NLP / LLMs / MLflow",
+      "title": "NLP Engineer",
+      "text": "Requirements:\n- 3+ years in machine learning, with a focus on NLP\n- Hugging Face Transformers, PyTorch\n- Shipping models with MLOps tooling (MLflow)\nNice to have:\n- Experience with LangChain and LLMs\n- Docker",
+      "required": ["Natural Language Processing", "Machine Learning", "Hugging Face", "PyTorch", "MLOps"],
+      "nice": ["LangChain", "Large Language Models", "Docker"],
+      "min_years": 3
+    },
+    {
+      "id": "tech_stack_line",
+      "tests": "'Tech stack:' inline header; 'Preferred:' header; Node/React in the title",
+      "title": "Full Stack Engineer (Node/React)",
+      "text": "Tech stack: Node.js, Express, React, MongoDB, AWS\nRequirements:\n- 4+ years of full stack development\n- TypeScript\n- Writing tests with Jest or Mocha\nPreferred:\n- GraphQL, Next.js",
+      "required": ["Node.js", "Express", "React", "MongoDB", "AWS", "TypeScript", "Jest", "Mocha"],
+      "nice": ["GraphQL", "Next.js"],
+      "min_years": 4
+    },
+    {
+      "id": "security",
+      "tests": "multi-word skills (identity and access management, penetration testing); 'Desirable:' inline",
+      "title": "Security Engineer",
+      "text": "Requirements:\n- 3+ years in application security\n- Penetration testing and the OWASP Top 10\n- Identity and access management, OAuth, JWT\n- Scripting in Python or Bash\nDesirable: AWS security certifications",
+      "required": ["Penetration Testing", "OWASP", "Identity and Access Management", "OAuth", "JWT", "Python", "Bash"],
+      "nice": ["AWS"],
+      "min_years": 3
+    },
+    {
+      "id": "salary_and_leave",
+      "tests": "'Salary:' and 'Benefits:' inline headers; '30 days of leave' is not years; Spark Streaming",
+      "title": "Data Engineer",
+      "text": "Salary: 25-30 LPA\nRequirements:\n- 3-5 years of experience\n- Kafka, Spark Streaming\n- Scala or Java\n- Cassandra or DynamoDB\nBenefits: 30 days of leave, Python course credits",
+      "required": ["Apache Kafka", "Apache Spark", "Scala", "Java", "Cassandra", "DynamoDB"],
+      "nice": [],
+      "min_years": 3
+    },
+    {
+      "id": "short_letters",
+      "tests": "one-letter language C in a list; 'yrs'; inline 'is a plus'",
+      "title": "Backend Engineer",
+      "text": "We use Rust, C, and some Lua for scripting. Experience with embedded Linux is a plus.\n2+ yrs experience.",
+      "required": ["Rust", "C", "Lua"],
+      "nice": ["Linux"],
+      "min_years": 2
+    }
+  ]
+}

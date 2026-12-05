@@ -1,0 +1,304 @@
+[
+  {
+    "candidate_id": "b7015ba1f6e14c008993499be25cd63a",
+    "name": "Adya Smith",
+    "email": "a***@example.net",
+    "phone": "***05",
+    "city": "Delhi",
+    "current_title": "Senior Full Stack Developer",
+    "skills": [
+      "Node.js",
+      "React",
+      "MongoDB",
+      "TypeScript",
+      "Express",
+      "AWS"
+    ],
+    "years_experience": 5.2,
+    "education": [
+      "M.Sc in Data Science, University of Edinburgh, 2021"
+    ],
+    "summary": "Full stack developer comfortable from database to browser. 5+ years of experience working with Node.js, ReactJS, MongoDB.",
+    "parsed_with_ocr": false,
+    "source_file": "11_adya_smith_two_column.pdf",
+    "updated_at": "2026-12-05T07:51:59.570490Z"
+  },
+  {
+    "candidate_id": "fceb91d322e343e8ada49b52e16b6d7e",
+    "name": "Anamika Terry",
+    "email": "a***@example.com",
+    "phone": "***03",
+    "city": "Delhi",
+    "current_title": "Senior Java Developer",
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "Microservices",
+      "MySQL",
+      "Apache Kafka",
+      "Docker",
+      "JUnit"
+    ],
+    "years_experience": 5.5,
+    "education": [
+      "B.Sc in Mathematics, Delhi University, 2020"
+    ],
+    "summary": "Java developer building high-throughput backend services. 5+ years of experience working with Java, Spring Boot, Microservices.",
+    "parsed_with_ocr": true,
+    "source_file": "07_anamika_terry_scanned.pdf",
+    "updated_at": "2026-12-05T07:51:59.481630Z"
+  },
+  {
+    "candidate_id": "885e49a9b911423593a8075de03eb697",
+    "name": "Brian Harvey",
+    "email": "b***@example.org",
+    "phone": "***94",
+    "city": "Chennai",
+    "current_title": "Senior Frontend Engineer",
+    "skills": [
+      "JavaScript",
+      "React",
+      "TypeScript",
+      "HTML",
+      "CSS",
+      "Redux",
+      "Jest",
+      "Figma"
+    ],
+    "years_experience": 5.0,
+    "education": [
+      "MCA, Anna University, 2020"
+    ],
+    "summary": "Frontend engineer focused on fast, accessible React interfaces. 5+ years of experience working with JavaScript, ReactJS, TypeScript.",
+    "parsed_with_ocr": false,
+    "source_file": "02_brian_harvey_two_column.pdf",
+    "updated_at": "2026-12-05T07:51:58.671384Z"
+  },
+  {
+    "candidate_id": "82521b1944274310846166a185f5f128",
+    "name": "Chelsea Dalal",
+    "email": "c***@example.com",
+    "phone": "***28",
+    "city": "Delhi",
+    "current_title": "Machine Learning Engineer",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "scikit-learn",
+      "Pandas",
+      "Natural Language Processing",
+      "SQL",
+      "Docker",
+      "MLOps",
+      "Machine Learning"
+    ],
+    "years_experience": 1.8,
+    "education": [
+      "B.E. in Information Technology, Pune University, 2024"
+    ],
+    "summary": "ML engineer taking models from notebooks to production. 1+ years of experience working with Python, PyTorch, sklearn.",
+    "parsed_with_ocr": false,
+    "source_file": "05_chelsea_dalal_one_column.pdf",
+    "updated_at": "2026-12-05T07:51:58.714223Z"
+  },
+  {
+    "candidate_id": "484d1db10e24489babcdd67ab6945573",
+    "name": "Drew Morar",
+    "email": "d***@example.com",
+    "phone": "***74",
+    "city": "Berlin",
+    "current_title": "Senior Data Engineer",
+    "skills": [
+      "Python",
+      "SQL",
+      "Apache Spark",
+      "Apache Airflow",
+      "Apache Kafka",
+      "AWS",
+      "Snowflake",
+      "ETL"
+    ],
+    "years_experience": 5.9,
+    "education": [
+      "M.Sc in Data Science, University of Edinburgh, 2020"
+    ],
+    "summary": "Data engineer building reliable batch and streaming pipelines. 5+ years of experience working with Python, SQL, PySpark.",
+    "parsed_with_ocr": false,
+    "source_file": "03_drew_morar_table.pdf",
+    "updated_at": "2026-12-05T07:51:58.686699Z"
+  },
+  {
+    "candidate_id": "7452974acefe49d79e7e40ea179aad32",
+    "name": "Jackson Brown",
+    "email": "j***@example.net",
+    "phone": "***50",
+    "city": "Mumbai",
+    "current_title": "Senior Android Developer",
+    "skills": [
+      "Kotlin",
+      "Android",
+      "Java",
+      "Firebase",
+      "REST API",
+      "Git",
+      "ETL"
+    ],
+    "years_experience": 5.6,
+    "education": [
+      "MCA, Anna University, 2020"
+    ],
+    "summary": "Android developer shipping apps used by millions. 5+ years of experience working with Kotlin, Android, Java.",
+    "parsed_with_ocr": false,
+    "source_file": "08_jackson_brown_two_column.pdf",
+    "updated_at": "2026-12-05T07:51:59.506881Z"
+  },
+  {
+    "candidate_id": "6693a872495d40849502c4307a8a6c80",
+    "name": "Jessica Dora",
+    "email": "j***@example.net",
+    "phone": "***02",
+    "city": "Pune",
+    "current_title": "Senior Go Developer",
+    "skills": [
+      "Go",
+      "Docker",
+      "Kubernetes",
+      "PostgreSQL",
+      "gRPC",
+      "Microservices"
+    ],
+    "years_experience": 5.8,
+    "education": [
+      "B.Sc in Mathematics, Delhi University, 2020"
+    ],
+    "summary": "Go developer writing low-latency distributed services. 5+ years of experience working with Golang, Docker, Kubernetes.",
+    "parsed_with_ocr": false,
+    "source_file": "10_jessica_dora_table.pdf",
+    "updated_at": "2026-12-05T07:51:59.550602Z"
+  },
+  {
+    "candidate_id": "6cbb210562744e3ea6f17102eb9ebf69",
+    "name": "Ricky Sani",
+    "email": "r***@example.org",
+    "phone": "***37",
+    "city": "Chennai",
+    "current_title": "QA Automation Engineer",
+    "skills": [
+      "Selenium",
+      "Python",
+      "Test Automation",
+      "Jenkins",
+      "Postman",
+      "Playwright"
+    ],
+    "years_experience": 1.9,
+    "education": [
+      "M.Sc in Data Science, University of Edinburgh, 2024"
+    ],
+    "summary": "QA engineer who builds automated test suites that catch bugs early. 1+ years of experience working with Selenium, Python, Test Automation.",
+    "parsed_with_ocr": false,
+    "source_file": "09_ricky_sani_one_column.pdf",
+    "updated_at": "2026-12-05T07:51:59.529220Z"
+  },
+  {
+    "candidate_id": "a1b90778fdd241e58cc053056e434371",
+    "name": "Robert Hamilton",
+    "email": "r***@example.com",
+    "phone": "***10",
+    "city": "Mumbai",
+    "current_title": "Senior Data Analyst",
+    "skills": [
+      "SQL",
+      "Excel",
+      "Tableau",
+      "Power BI",
+      "Python",
+      "Statistics"
+    ],
+    "years_experience": 5.9,
+    "education": [
+      "B.Sc in Mathematics, Delhi University, 2021"
+    ],
+    "summary": "Data analyst turning messy data into clear business decisions. 5+ years of experience working with SQL, Excel, Tableau.",
+    "parsed_with_ocr": false,
+    "source_file": "06_robert_hamilton_table.pdf",
+    "updated_at": "2026-12-05T07:51:58.728270Z"
+  },
+  {
+    "candidate_id": "b331d408cede480287af6d8556c99782",
+    "name": "Stacey Waters",
+    "email": "s***@example.org",
+    "phone": "***32",
+    "city": "Toronto",
+    "current_title": "Senior DevOps Engineer",
+    "skills": [
+      "Linux",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "AWS",
+      "Jenkins",
+      "Prometheus",
+      "Ansible",
+      "CI/CD",
+      "ETL"
+    ],
+    "years_experience": 6.7,
+    "education": [
+      "B.Sc in Mathematics, Delhi University, 2019"
+    ],
+    "summary": "DevOps engineer automating infrastructure and CI/CD pipelines. 6+ years of experience working with Linux, Docker, k8s.",
+    "parsed_with_ocr": false,
+    "source_file": "04_stacey_waters_two_column.pdf",
+    "updated_at": "2026-12-05T07:51:58.701077Z"
+  },
+  {
+    "candidate_id": "a8b19640d8a4491e86439c0ee07a65ca",
+    "name": "Stacie Curtis",
+    "email": "s***@example.com",
+    "phone": "***81",
+    "city": "London",
+    "current_title": "Backend Developer",
+    "skills": [
+      "Python",
+      "Django",
+      "PostgreSQL",
+      "REST API",
+      "Docker",
+      "Git",
+      "Redis",
+      "Celery"
+    ],
+    "years_experience": 3.7,
+    "education": [
+      "B.E. in Information Technology, Pune University, 2023"
+    ],
+    "summary": "Backend developer who designs and scales Python services and APIs. 3+ years of experience working with Python, Django, PostgreSQL.",
+    "parsed_with_ocr": false,
+    "source_file": "01_stacie_curtis_one_column.pdf",
+    "updated_at": "2026-12-05T07:51:58.654114Z"
+  },
+  {
+    "candidate_id": "7034142275874f89a570abe960db8882",
+    "name": "Vasatika Matthews",
+    "email": "v***@example.com",
+    "phone": "***02",
+    "city": "Toronto",
+    "current_title": "Junior Data Analyst",
+    "skills": [
+      "Excel",
+      "SQL",
+      "Python",
+      "Power BI",
+      "Data Analysis"
+    ],
+    "years_experience": 0.0,
+    "education": [
+      "B.Sc in Mathematics, Delhi University, 2025"
+    ],
+    "summary": "Recent graduate eager to start a career in analytics. Strong academic projects working with Excel, SQL, Python.",
+    "parsed_with_ocr": true,
+    "source_file": "12_vasatika_matthews_scanned.pdf",
+    "updated_at": "2026-12-05T07:52:00.087692Z"
+  }
+]

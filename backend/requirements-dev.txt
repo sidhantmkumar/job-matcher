@@ -1,0 +1,6 @@
+-r requirements.txt
+pytest==8.3.4
+httpx==0.28.1
+# only for scripts/generate_resumes.py (test PDFs are committed, so tests don't need these)
+faker==33.1.0
+reportlab==4.2.5

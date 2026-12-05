@@ -1,0 +1,60 @@
+{
+  "parsing": {
+    "files": 12,
+    "field_accuracy": 1.0,
+    "skills_precision": 0.9418604651162791,
+    "skills_recall": 1.0,
+    "broken_files_rejected": 3,
+    "ocr_available": true
+  },
+  "skills_hand": {
+    "ads": 20,
+    "any_precision": 1.0,
+    "any_recall": 0.946969696969697,
+    "any_f1": 0.9727626459143969,
+    "required_f1": 0.9711538461538461,
+    "nice_f1": 0.9795918367346939,
+    "min_years_accuracy": 1.0
+  },
+  "skills_devboard_desc": {
+    "ads": 66,
+    "any_precision": 0.9908256880733946,
+    "any_recall": 1.0,
+    "any_f1": 0.9953917050691244,
+    "required_f1": 0.9867674858223062,
+    "nice_f1": 0.9911504424778761,
+    "min_years_accuracy": 1.0
+  },
+  "skills_devboard": {
+    "ads": 66,
+    "any_precision": 0.9863013698630136,
+    "any_recall": 1.0,
+    "any_f1": 0.993103448275862,
+    "required_f1": 0.9812030075187969,
+    "nice_f1": 0.9881656804733728,
+    "min_years_accuracy": 1.0,
+    "full_f1": 0.993103448275862
+  },
+  "ranking": {
+    "parsed": {
+      "precision_at_3": 0.9722222222222222,
+      "ndcg_at_10": 0.9494497974890065,
+      "overlap_precision_at_3": 0.9722222222222222,
+      "overlap_ndcg_at_10": 0.9364141178758887,
+      "random_precision_at_3": 0.08705555555555561,
+      "random_ndcg_at_10": 0.14755544992965522
+    },
+    "truth": {
+      "precision_at_3": 0.9444444444444445,
+      "ndcg_at_10": 0.9478078652450889,
+      "overlap_precision_at_3": 0.9722222222222222,
+      "overlap_ndcg_at_10": 0.9243647342240693,
+      "random_precision_at_3": 0.08705555555555561,
+      "random_ndcg_at_10": 0.14755544992965522
+    },
+    "job_best_candidate_accuracy": 1.0,
+    "jobs_judged": 64,
+    "candidates": 12,
+    "jobs": 66
+  }
+}

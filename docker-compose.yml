@@ -1,0 +1,66 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-matcher}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-matcher}
+      POSTGRES_DB: ${POSTGRES_DB:-matcher}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-matcher}"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  # api and worker share ONE image (same build + same name): it is built once, not twice.
+  # (Without "build" on the worker, compose would first try to pull this name from Docker Hub.)
+  api:
+    build: ./backend
+    image: job-matcher-backend
+    env_file: .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - uploads:/data/uploads
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+
+  worker:
+    build: ./backend          # same build + same image name as api -> compose builds it once
+    image: job-matcher-backend
+    command: ["python", "-m", "app.worker"]
+    env_file: .env
+    volumes:
+      - uploads:/data/uploads
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+
+  # Our JavaScript-rendered demo job board ("DevBoard"). Crawl it at http://mock-site/
+  # from the worker; open http://localhost:8080/ in your browser to see it.
+  mock-site:
+    image: nginx:1.27-alpine
+    volumes:
+      - ./mock_site/public:/usr/share/nginx/html:ro
+    ports:
+      - "8080:80"
+
+  # The web UI: static HTML/JS + nginx, which forwards /api/* to the api service.
+  # Open http://localhost:3000/ in your browser.
+  ui:
+    image: nginx:1.27-alpine
+    volumes:
+      - ./ui/public:/usr/share/nginx/html:ro
+      - ./ui/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    ports:
+      - "3000:80"
+    depends_on:
+      - api
+
+volumes:
+  pgdata:
+  uploads:

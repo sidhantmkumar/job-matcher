@@ -1,0 +1,2475 @@
+[
+  {
+    "candidate_id": "b7015ba1f6e14c008993499be25cd63a",
+    "candidate_name": "Adya Smith",
+    "rank": 1,
+    "score": 88.1,
+    "previous_score": null,
+    "job_id": "009a3db32efc4130a4652d75f1ee713e",
+    "job_title": "Full Stack Engineer (Node/React)",
+    "company": "Saffron Retail",
+    "location": "Remote",
+    "matched_skills": [
+      "MongoDB",
+      "JavaScript (implied by Express)",
+      "Node.js",
+      "React",
+      "AWS",
+      "TypeScript"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 88.1/100. Has 4 of 4 required skills (MongoDB, JavaScript (implied by Express), Node.js, React). Has 2 of 4 nice-to-have skills (AWS, TypeScript). Experience: 5.2 years vs 3 required. Location: remote job."
+  },
+  {
+    "candidate_id": "b7015ba1f6e14c008993499be25cd63a",
+    "candidate_name": "Adya Smith",
+    "rank": 2,
+    "score": 85.0,
+    "previous_score": null,
+    "job_id": "a4ec3ff79f0344c199f78014fd8537f1",
+    "job_title": "Full Stack Developer",
+    "company": "Lumen Health",
+    "location": "Pune",
+    "matched_skills": [
+      "Node.js",
+      "React",
+      "MongoDB",
+      "AWS"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 85/100. Has 3 of 3 required skills (Node.js, React, MongoDB). Has 1 of 3 nice-to-have skills (AWS). Experience: 5.2 years vs 1 required. Location: different city."
+  },
+  {
+    "candidate_id": "b7015ba1f6e14c008993499be25cd63a",
+    "candidate_name": "Adya Smith",
+    "rank": 3,
+    "score": 84.3,
+    "previous_score": null,
+    "job_id": "76a0a4dc4850441fb441cdbc25fabe76",
+    "job_title": "Senior Full Stack Developer",
+    "company": "Orbital Pay",
+    "location": "Mumbai",
+    "matched_skills": [
+      "React",
+      "MongoDB",
+      "JavaScript (implied by Express)",
+      "Node.js",
+      "TypeScript",
+      "AWS"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 84.3/100. Has 4 of 4 required skills (React, MongoDB, JavaScript (implied by Express), Node.js). Has 2 of 3 nice-to-have skills (TypeScript, AWS). Experience: 5.2 years vs 6 required. Location: different city."
+  },
+  {
+    "candidate_id": "b7015ba1f6e14c008993499be25cd63a",
+    "candidate_name": "Adya Smith",
+    "rank": 4,
+    "score": 81.8,
+    "previous_score": null,
+    "job_id": "d978e2261b024e81a59c0d29f6c1ed9d",
+    "job_title": "Senior Full Stack Engineer (Node/React)",
+    "company": "Orbital Pay",
+    "location": "Berlin",
+    "matched_skills": [
+      "JavaScript (implied by Express)",
+      "MongoDB",
+      "Node.js",
+      "React",
+      "TypeScript",
+      "AWS"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 81.8/100. Has 4 of 4 required skills (JavaScript (implied by Express), MongoDB, Node.js, React). Has 2 of 4 nice-to-have skills (TypeScript, AWS). Experience: 5.2 years vs 6 required. Location: different city."
+  },
+  {
+    "candidate_id": "b7015ba1f6e14c008993499be25cd63a",
+    "candidate_name": "Adya Smith",
+    "rank": 5,
+    "score": 75.6,
+    "previous_score": null,
+    "job_id": "99ffa6dbf58d43d4a8dff5e912156fe7",
+    "job_title": "Full Stack Developer",
+    "company": "Helix Bio",
+    "location": "Bengaluru",
+    "matched_skills": [
+      "React",
+      "JavaScript (implied by Express)",
+      "MongoDB",
+      "Node.js"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 75.6/100. Has 4 of 4 required skills (React, JavaScript (implied by Express), MongoDB, Node.js). Has 0 of 1 nice-to-have skills. Experience: 5.2 years vs 3 required. Location: different city."
+  },
+  {
+    "candidate_id": "b7015ba1f6e14c008993499be25cd63a",
+    "candidate_name": "Adya Smith",
+    "rank": 6,
+    "score": 75.6,
+    "previous_score": null,
+    "job_id": "cd4a2edcce1a449392494dd05b574d00",
+    "job_title": "Full Stack Developer",
+    "company": "Lumen Health",
+    "location": "Toronto",
+    "matched_skills": [
+      "Node.js",
+      "React",
+      "JavaScript (implied by Express)",
+      "MongoDB"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 75.6/100. Has 4 of 4 required skills (Node.js, React, JavaScript (implied by Express), MongoDB). Has 0 of 1 nice-to-have skills. No minimum experience stated. Location: different city."
+  },
+  {
+    "candidate_id": "b7015ba1f6e14c008993499be25cd63a",
+    "candidate_name": "Adya Smith",
+    "rank": 7,
+    "score": 53.5,
+    "previous_score": null,
+    "job_id": "c92c5ff68edd47988287fca93e4e93b3",
+    "job_title": "Senior Frontend Developer",
+    "company": "Tidewater Logistics",
+    "location": "Delhi",
+    "matched_skills": [
+      "TypeScript",
+      "JavaScript (implied by Express)",
+      "React"
+    ],
+    "missing_skills": [
+      "CSS",
+      "HTML"
+    ],
+    "explanation": "Score 53.5/100. Has 3 of 5 required skills (TypeScript, JavaScript (implied by Express), React); missing CSS, HTML. Has 0 of 1 nice-to-have skills. Experience: 5.2 years vs 3 required. Location: same city."
+  },
+  {
+    "candidate_id": "b7015ba1f6e14c008993499be25cd63a",
+    "candidate_name": "Adya Smith",
+    "rank": 8,
+    "score": 48.5,
+    "previous_score": null,
+    "job_id": "80f53eaa3a024194b9cd71cc100c015a",
+    "job_title": "React Developer",
+    "company": "Saffron Retail",
+    "location": "Chennai",
+    "matched_skills": [
+      "TypeScript",
+      "React",
+      "JavaScript (implied by Express)"
+    ],
+    "missing_skills": [
+      "HTML",
+      "Figma"
+    ],
+    "explanation": "Score 48.5/100. Has 3 of 5 required skills (TypeScript, React, JavaScript (implied by Express)); missing HTML, Figma. Has 0 of 1 nice-to-have skills. Experience: 5.2 years vs 1 required. Location: different city."
+  },
+  {
+    "candidate_id": "b7015ba1f6e14c008993499be25cd63a",
+    "candidate_name": "Adya Smith",
+    "rank": 9,
+    "score": 42.1,
+    "previous_score": null,
+    "job_id": "4566c52020044903a432ab04a7fb74b3",
+    "job_title": "Frontend Engineer (React)",
+    "company": "Northwind Labs",
+    "location": "Toronto",
+    "matched_skills": [
+      "TypeScript",
+      "React",
+      "JavaScript (implied by Express)"
+    ],
+    "missing_skills": [
+      "HTML",
+      "CSS",
+      "Figma"
+    ],
+    "explanation": "Score 42.1/100. Has 3 of 6 required skills (TypeScript, React, JavaScript (implied by Express)); missing HTML, CSS, Figma. Has 0 of 2 nice-to-have skills. Experience: 5.2 years vs 3 required. Location: different city."
+  },
+  {
+    "candidate_id": "b7015ba1f6e14c008993499be25cd63a",
+    "candidate_name": "Adya Smith",
+    "rank": 10,
+    "score": 42.1,
+    "previous_score": null,
+    "job_id": "fa9624647707417d88161d5c8df38014",
+    "job_title": "Frontend Engineer (React)",
+    "company": "GreenGrid Energy",
+    "location": "Berlin",
+    "matched_skills": [
+      "JavaScript (implied by Express)",
+      "React",
+      "TypeScript"
+    ],
+    "missing_skills": [
+      "HTML",
+      "CSS",
+      "Figma"
+    ],
+    "explanation": "Score 42.1/100. Has 3 of 6 required skills (JavaScript (implied by Express), React, TypeScript); missing HTML, CSS, Figma. Has 0 of 3 nice-to-have skills. Experience: 5.2 years vs 3 required. Location: different city."
+  },
+  {
+    "candidate_id": "fceb91d322e343e8ada49b52e16b6d7e",
+    "candidate_name": "Anamika Terry",
+    "rank": 1,
+    "score": 100.0,
+    "previous_score": null,
+    "job_id": "b71ddf8f863b48c8b9fb560e5981cbae",
+    "job_title": "Senior Java Engineer",
+    "company": "GreenGrid Energy",
+    "location": "Remote",
+    "matched_skills": [
+      "Microservices",
+      "Spring Boot",
+      "MySQL",
+      "Java",
+      "Docker",
+      "Apache Kafka"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 100/100. Has 4 of 4 required skills (Microservices, Spring Boot, MySQL, Java). Has 2 of 2 nice-to-have skills (Docker, Apache Kafka). Experience: 5.5 years vs 2 required. Location: remote job."
+  },
+  {
+    "candidate_id": "fceb91d322e343e8ada49b52e16b6d7e",
+    "candidate_name": "Anamika Terry",
+    "rank": 2,
+    "score": 92.5,
+    "previous_score": null,
+    "job_id": "0e210f2503ce429b92a2639b12f246dc",
+    "job_title": "Java Backend Developer",
+    "company": "Mosaic Learning",
+    "location": "Remote",
+    "matched_skills": [
+      "Java",
+      "Microservices",
+      "Spring Boot",
+      "MySQL",
+      "Apache Kafka"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 92.5/100. Has 4 of 4 required skills (Java, Microservices, Spring Boot, MySQL). Has 1 of 2 nice-to-have skills (Apache Kafka). Experience: 5.5 years vs 4 required. Location: remote job."
+  },
+  {
+    "candidate_id": "fceb91d322e343e8ada49b52e16b6d7e",
+    "candidate_name": "Anamika Terry",
+    "rank": 3,
+    "score": 90.0,
+    "previous_score": null,
+    "job_id": "0a7cc5c415784e138ae84172109f006b",
+    "job_title": "Senior Java Engineer",
+    "company": "Nimbus Cloudworks",
+    "location": "Berlin",
+    "matched_skills": [
+      "Microservices",
+      "Java",
+      "MySQL",
+      "Apache Kafka",
+      "Docker"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 90/100. Has 3 of 3 required skills (Microservices, Java, MySQL). Has 2 of 3 nice-to-have skills (Apache Kafka, Docker). Experience: 5.5 years vs 2 required. Location: different city."
+  },
+  {
+    "candidate_id": "fceb91d322e343e8ada49b52e16b6d7e",
+    "candidate_name": "Anamika Terry",
+    "rank": 4,
+    "score": 87.5,
+    "previous_score": null,
+    "job_id": "2e4410aa7b154686905d2442c6772ca4",
+    "job_title": "Java Backend Developer",
+    "company": "Kite Mobility",
+    "location": "Toronto",
+    "matched_skills": [
+      "MySQL",
+      "Microservices",
+      "Java",
+      "Spring Boot",
+      "Apache Kafka",
+      "Docker"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 87.5/100. Has 4 of 4 required skills (MySQL, Microservices, Java, Spring Boot). Has 2 of 4 nice-to-have skills (Apache Kafka, Docker). Experience: 5.5 years vs 2 required. Location: different city."
+  },
+  {
+    "candidate_id": "fceb91d322e343e8ada49b52e16b6d7e",
+    "candidate_name": "Anamika Terry",
+    "rank": 5,
+    "score": 87.5,
+    "previous_score": null,
+    "job_id": "636d1d7d03f942b3b3836613d9a30cd2",
+    "job_title": "Java Backend Developer",
+    "company": "Orbital Pay",
+    "location": "Hyderabad",
+    "matched_skills": [
+      "Spring Boot",
+      "Java",
+      "MySQL",
+      "Microservices",
+      "Apache Kafka",
+      "Docker"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 87.5/100. Has 4 of 4 required skills (Spring Boot, Java, MySQL, Microservices). Has 2 of 4 nice-to-have skills (Apache Kafka, Docker). Experience: 5.5 years vs 4 required. Location: different city."
+  },
+  {
+    "candidate_id": "fceb91d322e343e8ada49b52e16b6d7e",
+    "candidate_name": "Anamika Terry",
+    "rank": 6,
+    "score": 87.5,
+    "previous_score": null,
+    "job_id": "b8c8524d7492454ab9322d00ed9c5b13",
+    "job_title": "Senior Java Engineer",
+    "company": "Northwind Labs",
+    "location": "Chennai",
+    "matched_skills": [
+      "Java",
+      "Microservices",
+      "MySQL",
+      "Spring Boot",
+      "Docker"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 87.5/100. Has 4 of 4 required skills (Java, Microservices, MySQL, Spring Boot). Has 1 of 2 nice-to-have skills (Docker). Experience: 5.5 years vs 5 required. Location: different city."
+  },
+  {
+    "candidate_id": "fceb91d322e343e8ada49b52e16b6d7e",
+    "candidate_name": "Anamika Terry",
+    "rank": 7,
+    "score": 60.4,
+    "previous_score": null,
+    "job_id": "e1c8a9672a5141a39d7597e6d4b5b613",
+    "job_title": "Platform Engineer (Go)",
+    "company": "Nimbus Cloudworks",
+    "location": "New York",
+    "matched_skills": [
+      "Microservices",
+      "Docker",
+      "Apache Kafka"
+    ],
+    "missing_skills": [
+      "Go"
+    ],
+    "explanation": "Score 60.4/100. Has 2 of 3 required skills (Microservices, Docker); missing Go. Has 1 of 4 nice-to-have skills (Apache Kafka). Experience: 5.5 years vs 2 required. Location: different city."
+  },
+  {
+    "candidate_id": "fceb91d322e343e8ada49b52e16b6d7e",
+    "candidate_name": "Anamika Terry",
+    "rank": 8,
+    "score": 56.7,
+    "previous_score": null,
+    "job_id": "7db1a489120b4462b0d3f02c9888901c",
+    "job_title": "Senior Platform Engineer (Go)",
+    "company": "Orbital Pay",
+    "location": "Hyderabad",
+    "matched_skills": [
+      "Microservices",
+      "Docker"
+    ],
+    "missing_skills": [
+      "Go"
+    ],
+    "explanation": "Score 56.7/100. Has 2 of 3 required skills (Microservices, Docker); missing Go. Has 0 of 1 nice-to-have skills. Experience: 5.5 years vs 5 required. Location: different city."
+  },
+  {
+    "candidate_id": "fceb91d322e343e8ada49b52e16b6d7e",
+    "candidate_name": "Anamika Terry",
+    "rank": 9,
+    "score": 52.5,
+    "previous_score": null,
+    "job_id": "9ab2645640a24b8c8f3d4b2eb8ad993e",
+    "job_title": "Senior Platform Engineer (Go)",
+    "company": "Nimbus Cloudworks",
+    "location": "London",
+    "matched_skills": [
+      "Microservices",
+      "Docker",
+      "Apache Kafka"
+    ],
+    "missing_skills": [
+      "PostgreSQL",
+      "Go"
+    ],
+    "explanation": "Score 52.5/100. Has 2 of 4 required skills (Microservices, Docker); missing PostgreSQL, Go. Has 1 of 2 nice-to-have skills (Apache Kafka). Experience: 5.5 years vs 5 required. Location: different city."
+  },
+  {
+    "candidate_id": "fceb91d322e343e8ada49b52e16b6d7e",
+    "candidate_name": "Anamika Terry",
+    "rank": 10,
+    "score": 50.0,
+    "previous_score": null,
+    "job_id": "5e4c2c3607684022b133b7c838464ef7",
+    "job_title": "Platform Engineer (Go)",
+    "company": "GreenGrid Energy",
+    "location": "Pune",
+    "matched_skills": [
+      "Microservices",
+      "Docker",
+      "Apache Kafka"
+    ],
+    "missing_skills": [
+      "PostgreSQL",
+      "Go"
+    ],
+    "explanation": "Score 50/100. Has 2 of 4 required skills (Microservices, Docker); missing PostgreSQL, Go. Has 1 of 3 nice-to-have skills (Apache Kafka). Experience: 5.5 years vs 3 required. Location: different city."
+  },
+  {
+    "candidate_id": "885e49a9b911423593a8075de03eb697",
+    "candidate_name": "Brian Harvey",
+    "rank": 1,
+    "score": 95.0,
+    "previous_score": null,
+    "job_id": "025a1812589d4222ad6a659b3e9d4e00",
+    "job_title": "Senior Frontend Developer",
+    "company": "Bluepeak Analytics",
+    "location": "Chennai",
+    "matched_skills": [
+      "TypeScript",
+      "CSS",
+      "JavaScript",
+      "HTML",
+      "Figma",
+      "Redux"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 95/100. Has 4 of 4 required skills (TypeScript, CSS, JavaScript, HTML). Has 2 of 3 nice-to-have skills (Figma, Redux). Experience: 5 years vs 2 required. Location: same city."
+  },
+  {
+    "candidate_id": "885e49a9b911423593a8075de03eb697",
+    "candidate_name": "Brian Harvey",
+    "rank": 2,
+    "score": 95.0,
+    "previous_score": null,
+    "job_id": "c92c5ff68edd47988287fca93e4e93b3",
+    "job_title": "Senior Frontend Developer",
+    "company": "Tidewater Logistics",
+    "location": "Delhi",
+    "matched_skills": [
+      "CSS",
+      "HTML",
+      "TypeScript",
+      "JavaScript",
+      "React",
+      "Figma"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 95/100. Has 5 of 5 required skills (CSS, HTML, TypeScript, JavaScript, React). Has 1 of 1 nice-to-have skills (Figma). Experience: 5 years vs 3 required. Location: different city."
+  },
+  {
+    "candidate_id": "885e49a9b911423593a8075de03eb697",
+    "candidate_name": "Brian Harvey",
+    "rank": 3,
+    "score": 90.0,
+    "previous_score": null,
+    "job_id": "fa9624647707417d88161d5c8df38014",
+    "job_title": "Frontend Engineer (React)",
+    "company": "GreenGrid Energy",
+    "location": "Berlin",
+    "matched_skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "TypeScript",
+      "Figma",
+      "Jest",
+      "Redux"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 90/100. Has 6 of 6 required skills (HTML, CSS, JavaScript, React, TypeScript, Figma). Has 2 of 3 nice-to-have skills (Jest, Redux). Experience: 5 years vs 3 required. Location: different city."
+  },
+  {
+    "candidate_id": "885e49a9b911423593a8075de03eb697",
+    "candidate_name": "Brian Harvey",
+    "rank": 4,
+    "score": 87.5,
+    "previous_score": null,
+    "job_id": "4566c52020044903a432ab04a7fb74b3",
+    "job_title": "Frontend Engineer (React)",
+    "company": "Northwind Labs",
+    "location": "Toronto",
+    "matched_skills": [
+      "TypeScript",
+      "React",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Figma",
+      "Redux"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 87.5/100. Has 6 of 6 required skills (TypeScript, React, HTML, CSS, JavaScript, Figma). Has 1 of 2 nice-to-have skills (Redux). Experience: 5 years vs 3 required. Location: different city."
+  },
+  {
+    "candidate_id": "885e49a9b911423593a8075de03eb697",
+    "candidate_name": "Brian Harvey",
+    "rank": 5,
+    "score": 85.0,
+    "previous_score": null,
+    "job_id": "80f53eaa3a024194b9cd71cc100c015a",
+    "job_title": "React Developer",
+    "company": "Saffron Retail",
+    "location": "Chennai",
+    "matched_skills": [
+      "TypeScript",
+      "React",
+      "HTML",
+      "JavaScript",
+      "Figma"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 85/100. Has 5 of 5 required skills (TypeScript, React, HTML, JavaScript, Figma). Has 0 of 1 nice-to-have skills. Experience: 5 years vs 1 required. Location: same city."
+  },
+  {
+    "candidate_id": "885e49a9b911423593a8075de03eb697",
+    "candidate_name": "Brian Harvey",
+    "rank": 6,
+    "score": 83.3,
+    "previous_score": null,
+    "job_id": "2e16217b718d46849a9000f7cbe4ac3f",
+    "job_title": "Senior Frontend Engineer (React)",
+    "company": "Northwind Labs",
+    "location": "Chennai",
+    "matched_skills": [
+      "React",
+      "Figma",
+      "CSS",
+      "JavaScript",
+      "HTML"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 83.3/100. Has 5 of 5 required skills (React, Figma, CSS, JavaScript, HTML). Has 0 of 1 nice-to-have skills. Experience: 5 years vs 6 required. Location: same city."
+  },
+  {
+    "candidate_id": "885e49a9b911423593a8075de03eb697",
+    "candidate_name": "Brian Harvey",
+    "rank": 7,
+    "score": 53.8,
+    "previous_score": null,
+    "job_id": "009a3db32efc4130a4652d75f1ee713e",
+    "job_title": "Full Stack Engineer (Node/React)",
+    "company": "Saffron Retail",
+    "location": "Remote",
+    "matched_skills": [
+      "JavaScript",
+      "React",
+      "TypeScript"
+    ],
+    "missing_skills": [
+      "MongoDB",
+      "Node.js"
+    ],
+    "explanation": "Score 53.8/100. Has 2 of 4 required skills (JavaScript, React); missing MongoDB, Node.js. Has 1 of 4 nice-to-have skills (TypeScript). Experience: 5 years vs 3 required. Location: remote job."
+  },
+  {
+    "candidate_id": "885e49a9b911423593a8075de03eb697",
+    "candidate_name": "Brian Harvey",
+    "rank": 8,
+    "score": 48.3,
+    "previous_score": null,
+    "job_id": "76a0a4dc4850441fb441cdbc25fabe76",
+    "job_title": "Senior Full Stack Developer",
+    "company": "Orbital Pay",
+    "location": "Mumbai",
+    "matched_skills": [
+      "React",
+      "JavaScript",
+      "TypeScript"
+    ],
+    "missing_skills": [
+      "MongoDB",
+      "Node.js"
+    ],
+    "explanation": "Score 48.3/100. Has 2 of 4 required skills (React, JavaScript); missing MongoDB, Node.js. Has 1 of 3 nice-to-have skills (TypeScript). Experience: 5 years vs 6 required. Location: different city."
+  },
+  {
+    "candidate_id": "885e49a9b911423593a8075de03eb697",
+    "candidate_name": "Brian Harvey",
+    "rank": 9,
+    "score": 47.1,
+    "previous_score": null,
+    "job_id": "d978e2261b024e81a59c0d29f6c1ed9d",
+    "job_title": "Senior Full Stack Engineer (Node/React)",
+    "company": "Orbital Pay",
+    "location": "Berlin",
+    "matched_skills": [
+      "JavaScript",
+      "React",
+      "TypeScript"
+    ],
+    "missing_skills": [
+      "MongoDB",
+      "Node.js"
+    ],
+    "explanation": "Score 47.1/100. Has 2 of 4 required skills (JavaScript, React); missing MongoDB, Node.js. Has 1 of 4 nice-to-have skills (TypeScript). Experience: 5 years vs 6 required. Location: different city."
+  },
+  {
+    "candidate_id": "885e49a9b911423593a8075de03eb697",
+    "candidate_name": "Brian Harvey",
+    "rank": 10,
+    "score": 45.0,
+    "previous_score": null,
+    "job_id": "99ffa6dbf58d43d4a8dff5e912156fe7",
+    "job_title": "Full Stack Developer",
+    "company": "Helix Bio",
+    "location": "Bengaluru",
+    "matched_skills": [
+      "React",
+      "JavaScript"
+    ],
+    "missing_skills": [
+      "MongoDB",
+      "Node.js"
+    ],
+    "explanation": "Score 45/100. Has 2 of 4 required skills (React, JavaScript); missing MongoDB, Node.js. Has 0 of 1 nice-to-have skills. Experience: 5 years vs 3 required. Location: different city."
+  },
+  {
+    "candidate_id": "82521b1944274310846166a185f5f128",
+    "candidate_name": "Chelsea Dalal",
+    "rank": 1,
+    "score": 94.0,
+    "previous_score": null,
+    "job_id": "085b82da18a44dfaa4224a90e10988f7",
+    "job_title": "Applied Scientist",
+    "company": "Helix Bio",
+    "location": "Chennai",
+    "matched_skills": [
+      "Python",
+      "PyTorch",
+      "scikit-learn",
+      "Machine Learning",
+      "SQL",
+      "Natural Language Processing",
+      "MLOps"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 94/100. Has 5 of 5 required skills (Python, PyTorch, scikit-learn, Machine Learning, SQL). Has 2 of 2 nice-to-have skills (Natural Language Processing, MLOps). Experience: 1.8 years vs 2 required. Location: different city."
+  },
+  {
+    "candidate_id": "82521b1944274310846166a185f5f128",
+    "candidate_name": "Chelsea Dalal",
+    "rank": 2,
+    "score": 91.0,
+    "previous_score": null,
+    "job_id": "5fde83180f28418caf868e7d0db613ab",
+    "job_title": "Machine Learning Engineer",
+    "company": "Mosaic Learning",
+    "location": "New York",
+    "matched_skills": [
+      "Machine Learning",
+      "scikit-learn",
+      "SQL",
+      "Python",
+      "Docker",
+      "MLOps",
+      "Natural Language Processing"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 91/100. Has 4 of 4 required skills (Machine Learning, scikit-learn, SQL, Python). Has 3 of 3 nice-to-have skills (Docker, MLOps, Natural Language Processing). Experience: 1.8 years vs 3 required. Location: different city."
+  },
+  {
+    "candidate_id": "82521b1944274310846166a185f5f128",
+    "candidate_name": "Chelsea Dalal",
+    "rank": 3,
+    "score": 89.0,
+    "previous_score": null,
+    "job_id": "dd7e61abfb8044d49837f551d55839be",
+    "job_title": "Machine Learning Engineer",
+    "company": "Helix Bio",
+    "location": "New York",
+    "matched_skills": [
+      "Machine Learning",
+      "scikit-learn",
+      "SQL",
+      "PyTorch",
+      "Python",
+      "MLOps",
+      "Docker"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 89/100. Has 5 of 5 required skills (Machine Learning, scikit-learn, SQL, PyTorch, Python). Has 2 of 3 nice-to-have skills (MLOps, Docker). Experience: 1.8 years vs 2 required. Location: different city."
+  },
+  {
+    "candidate_id": "82521b1944274310846166a185f5f128",
+    "candidate_name": "Chelsea Dalal",
+    "rank": 4,
+    "score": 88.0,
+    "previous_score": null,
+    "job_id": "12bc05357ed948f9bb400719b749fad3",
+    "job_title": "Senior Applied Scientist",
+    "company": "Mosaic Learning",
+    "location": "New York",
+    "matched_skills": [
+      "scikit-learn",
+      "PyTorch",
+      "Machine Learning",
+      "SQL",
+      "Natural Language Processing"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 88/100. Has 4 of 4 required skills (scikit-learn, PyTorch, Machine Learning, SQL). Has 1 of 1 nice-to-have skills (Natural Language Processing). Experience: 1.8 years vs 6 required. Location: different city."
+  },
+  {
+    "candidate_id": "82521b1944274310846166a185f5f128",
+    "candidate_name": "Chelsea Dalal",
+    "rank": 5,
+    "score": 87.2,
+    "previous_score": null,
+    "job_id": "9a4d326ffb0c4af4a5c489a84eae032e",
+    "job_title": "Machine Learning Engineer",
+    "company": "GreenGrid Energy",
+    "location": "London",
+    "matched_skills": [
+      "Python",
+      "scikit-learn",
+      "SQL",
+      "PyTorch",
+      "Machine Learning",
+      "Docker",
+      "Natural Language Processing",
+      "MLOps"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 87.2/100. Has 5 of 5 required skills (Python, scikit-learn, SQL, PyTorch, Machine Learning). Has 3 of 4 nice-to-have skills (Docker, Natural Language Processing, MLOps). Experience: 1.8 years vs 3 required. Location: different city."
+  },
+  {
+    "candidate_id": "82521b1944274310846166a185f5f128",
+    "candidate_name": "Chelsea Dalal",
+    "rank": 6,
+    "score": 76.0,
+    "previous_score": null,
+    "job_id": "adb5e813551c4a3b98f9509ccf8f7c10",
+    "job_title": "ML Engineer (NLP)",
+    "company": "Nimbus Cloudworks",
+    "location": "New York",
+    "matched_skills": [
+      "SQL",
+      "PyTorch",
+      "scikit-learn",
+      "Python",
+      "Machine Learning",
+      "Natural Language Processing"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 76/100. Has 6 of 6 required skills (SQL, PyTorch, scikit-learn, Python, Machine Learning, Natural Language Processing). Has 0 of 1 nice-to-have skills. Experience: 1.8 years vs 3 required. Location: different city."
+  },
+  {
+    "candidate_id": "82521b1944274310846166a185f5f128",
+    "candidate_name": "Chelsea Dalal",
+    "rank": 7,
+    "score": 50.0,
+    "previous_score": null,
+    "job_id": "818222426073477c86e37490e06ee054",
+    "job_title": "Data Engineer",
+    "company": "Saffron Retail",
+    "location": "Remote",
+    "matched_skills": [
+      "SQL",
+      "Python"
+    ],
+    "missing_skills": [
+      "Apache Spark",
+      "ETL"
+    ],
+    "explanation": "Score 50/100. Has 2 of 4 required skills (SQL, Python); missing Apache Spark, ETL. Has 0 of 4 nice-to-have skills. No minimum experience stated. Location: remote job."
+  },
+  {
+    "candidate_id": "82521b1944274310846166a185f5f128",
+    "candidate_name": "Chelsea Dalal",
+    "rank": 8,
+    "score": 43.3,
+    "previous_score": null,
+    "job_id": "b21600b4e3284fffa049e1f882535dfe",
+    "job_title": "Senior Python Developer",
+    "company": "Helix Bio",
+    "location": "Delhi",
+    "matched_skills": [
+      "Python",
+      "Docker"
+    ],
+    "missing_skills": [
+      "REST API",
+      "PostgreSQL"
+    ],
+    "explanation": "Score 43.3/100. Has 1 of 3 required skills (Python); missing REST API, PostgreSQL. Has 1 of 3 nice-to-have skills (Docker). Experience: 1.8 years vs 1 required. Location: same city."
+  },
+  {
+    "candidate_id": "82521b1944274310846166a185f5f128",
+    "candidate_name": "Chelsea Dalal",
+    "rank": 9,
+    "score": 42.0,
+    "previous_score": null,
+    "job_id": "084b921c1c604f1cae390f78fc61160d",
+    "job_title": "Business Intelligence Analyst",
+    "company": "Mosaic Learning",
+    "location": "Remote",
+    "matched_skills": [
+      "SQL",
+      "Python"
+    ],
+    "missing_skills": [
+      "Data Analysis",
+      "Excel",
+      "Tableau"
+    ],
+    "explanation": "Score 42/100. Has 1 of 4 required skills (SQL); missing Data Analysis, Excel, Tableau. Has 1 of 1 nice-to-have skills (Python). Experience: 1.8 years vs 4 required. Location: remote job."
+  },
+  {
+    "candidate_id": "82521b1944274310846166a185f5f128",
+    "candidate_name": "Chelsea Dalal",
+    "rank": 10,
+    "score": 39.0,
+    "previous_score": null,
+    "job_id": "79aeb722a32d4b30ab634eb175d98cfe",
+    "job_title": "Data Engineer",
+    "company": "Mosaic Learning",
+    "location": "Remote",
+    "matched_skills": [
+      "Python",
+      "SQL"
+    ],
+    "missing_skills": [
+      "Apache Spark",
+      "ETL",
+      "Apache Airflow"
+    ],
+    "explanation": "Score 39/100. Has 2 of 5 required skills (Python, SQL); missing Apache Spark, ETL, Apache Airflow. Has 0 of 2 nice-to-have skills. Experience: 1.8 years vs 3 required. Location: remote job."
+  },
+  {
+    "candidate_id": "484d1db10e24489babcdd67ab6945573",
+    "candidate_name": "Drew Morar",
+    "rank": 1,
+    "score": 96.2,
+    "previous_score": null,
+    "job_id": "818222426073477c86e37490e06ee054",
+    "job_title": "Data Engineer",
+    "company": "Saffron Retail",
+    "location": "Remote",
+    "matched_skills": [
+      "SQL",
+      "Apache Spark",
+      "Python",
+      "ETL",
+      "Apache Kafka",
+      "AWS",
+      "Snowflake"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 96.2/100. Has 4 of 4 required skills (SQL, Apache Spark, Python, ETL). Has 3 of 4 nice-to-have skills (Apache Kafka, AWS, Snowflake). No minimum experience stated. Location: remote job."
+  },
+  {
+    "candidate_id": "484d1db10e24489babcdd67ab6945573",
+    "candidate_name": "Drew Morar",
+    "rank": 2,
+    "score": 95.0,
+    "previous_score": null,
+    "job_id": "00958b4ab4374089b69025e30b17a01a",
+    "job_title": "Senior Data Engineer",
+    "company": "Bluepeak Analytics",
+    "location": "Chennai",
+    "matched_skills": [
+      "SQL",
+      "Apache Spark",
+      "Apache Airflow",
+      "ETL",
+      "Python",
+      "AWS"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 95/100. Has 5 of 5 required skills (SQL, Apache Spark, Apache Airflow, ETL, Python). Has 1 of 1 nice-to-have skills (AWS). No minimum experience stated. Location: different city."
+  },
+  {
+    "candidate_id": "484d1db10e24489babcdd67ab6945573",
+    "candidate_name": "Drew Morar",
+    "rank": 3,
+    "score": 95.0,
+    "previous_score": null,
+    "job_id": "4d0a18766f1f448faf68fb5381bd65a3",
+    "job_title": "Data Engineer",
+    "company": "Kite Mobility",
+    "location": "Berlin",
+    "matched_skills": [
+      "Apache Airflow",
+      "Apache Spark",
+      "Python",
+      "ETL",
+      "Snowflake",
+      "AWS"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 95/100. Has 4 of 4 required skills (Apache Airflow, Apache Spark, Python, ETL). Has 2 of 3 nice-to-have skills (Snowflake, AWS). Experience: 5.9 years vs 2 required. Location: same city."
+  },
+  {
+    "candidate_id": "484d1db10e24489babcdd67ab6945573",
+    "candidate_name": "Drew Morar",
+    "rank": 4,
+    "score": 92.5,
+    "previous_score": null,
+    "job_id": "79aeb722a32d4b30ab634eb175d98cfe",
+    "job_title": "Data Engineer",
+    "company": "Mosaic Learning",
+    "location": "Remote",
+    "matched_skills": [
+      "Python",
+      "Apache Spark",
+      "ETL",
+      "Apache Airflow",
+      "SQL",
+      "Apache Kafka"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 92.5/100. Has 5 of 5 required skills (Python, Apache Spark, ETL, Apache Airflow, SQL). Has 1 of 2 nice-to-have skills (Apache Kafka). Experience: 5.9 years vs 3 required. Location: remote job."
+  },
+  {
+    "candidate_id": "484d1db10e24489babcdd67ab6945573",
+    "candidate_name": "Drew Morar",
+    "rank": 5,
+    "score": 91.2,
+    "previous_score": null,
+    "job_id": "9339661dfd474c5b8fbc493e342ff6ff",
+    "job_title": "Senior Big Data Engineer",
+    "company": "Lumen Health",
+    "location": "New York",
+    "matched_skills": [
+      "ETL",
+      "Apache Spark",
+      "SQL",
+      "Apache Airflow",
+      "Snowflake",
+      "AWS",
+      "Apache Kafka"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 91.2/100. Has 4 of 4 required skills (ETL, Apache Spark, SQL, Apache Airflow). Has 3 of 4 nice-to-have skills (Snowflake, AWS, Apache Kafka). Experience: 5.9 years vs 5 required. Location: different city."
+  },
+  {
+    "candidate_id": "484d1db10e24489babcdd67ab6945573",
+    "candidate_name": "Drew Morar",
+    "rank": 6,
+    "score": 87.5,
+    "previous_score": null,
+    "job_id": "bba0622f061a4a56b38fd28b99a616ce",
+    "job_title": "Senior Data Engineer",
+    "company": "Arcadia Games",
+    "location": "Toronto",
+    "matched_skills": [
+      "Apache Airflow",
+      "ETL",
+      "Apache Spark",
+      "Python",
+      "SQL",
+      "Apache Kafka"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 87.5/100. Has 5 of 5 required skills (Apache Airflow, ETL, Apache Spark, Python, SQL). Has 1 of 2 nice-to-have skills (Apache Kafka). No minimum experience stated. Location: different city."
+  },
+  {
+    "candidate_id": "484d1db10e24489babcdd67ab6945573",
+    "candidate_name": "Drew Morar",
+    "rank": 7,
+    "score": 47.5,
+    "previous_score": null,
+    "job_id": "084b921c1c604f1cae390f78fc61160d",
+    "job_title": "Business Intelligence Analyst",
+    "company": "Mosaic Learning",
+    "location": "Remote",
+    "matched_skills": [
+      "SQL",
+      "Python"
+    ],
+    "missing_skills": [
+      "Data Analysis",
+      "Excel",
+      "Tableau"
+    ],
+    "explanation": "Score 47.5/100. Has 1 of 4 required skills (SQL); missing Data Analysis, Excel, Tableau. Has 1 of 1 nice-to-have skills (Python). Experience: 5.9 years vs 4 required. Location: remote job."
+  },
+  {
+    "candidate_id": "484d1db10e24489babcdd67ab6945573",
+    "candidate_name": "Drew Morar",
+    "rank": 8,
+    "score": 45.0,
+    "previous_score": null,
+    "job_id": "5fde83180f28418caf868e7d0db613ab",
+    "job_title": "Machine Learning Engineer",
+    "company": "Mosaic Learning",
+    "location": "New York",
+    "matched_skills": [
+      "SQL",
+      "Python"
+    ],
+    "missing_skills": [
+      "Machine Learning",
+      "scikit-learn"
+    ],
+    "explanation": "Score 45/100. Has 2 of 4 required skills (SQL, Python); missing Machine Learning, scikit-learn. Has 0 of 3 nice-to-have skills. Experience: 5.9 years vs 3 required. Location: different city."
+  },
+  {
+    "candidate_id": "484d1db10e24489babcdd67ab6945573",
+    "candidate_name": "Drew Morar",
+    "rank": 9,
+    "score": 44.0,
+    "previous_score": null,
+    "job_id": "d9d4dd47f61241039eb773a65425bb82",
+    "job_title": "Backend Developer (Python)",
+    "company": "Northwind Labs",
+    "location": "Remote",
+    "matched_skills": [
+      "Python",
+      "AWS"
+    ],
+    "missing_skills": [
+      "PostgreSQL",
+      "Django",
+      "Git",
+      "REST API"
+    ],
+    "explanation": "Score 44/100. Has 1 of 5 required skills (Python); missing PostgreSQL, Django, Git, REST API. Has 1 of 1 nice-to-have skills (AWS). Experience: 5.9 years vs 1 required. Location: remote job."
+  },
+  {
+    "candidate_id": "484d1db10e24489babcdd67ab6945573",
+    "candidate_name": "Drew Morar",
+    "rank": 10,
+    "score": 38.3,
+    "previous_score": null,
+    "job_id": "2b7f0cf42198488b991a1c8c902ddd82",
+    "job_title": "Business Intelligence Analyst",
+    "company": "Mosaic Learning",
+    "location": "Remote",
+    "matched_skills": [
+      "SQL"
+    ],
+    "missing_skills": [
+      "Tableau",
+      "Data Analysis"
+    ],
+    "explanation": "Score 38.3/100. Has 1 of 3 required skills (SQL); missing Tableau, Data Analysis. Has 0 of 1 nice-to-have skills. Experience: 5.9 years vs 3 required. Location: remote job."
+  },
+  {
+    "candidate_id": "7452974acefe49d79e7e40ea179aad32",
+    "candidate_name": "Jackson Brown",
+    "rank": 1,
+    "score": 100.0,
+    "previous_score": null,
+    "job_id": "d0dad43a87994bb18c28cfce5025ff96",
+    "job_title": "Android Developer",
+    "company": "Northwind Labs",
+    "location": "Remote",
+    "matched_skills": [
+      "REST API",
+      "Android",
+      "Kotlin",
+      "Java"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 100/100. Has 3 of 3 required skills (REST API, Android, Kotlin). Has 1 of 1 nice-to-have skills (Java). Experience: 5.6 years vs 3 required. Location: remote job."
+  },
+  {
+    "candidate_id": "7452974acefe49d79e7e40ea179aad32",
+    "candidate_name": "Jackson Brown",
+    "rank": 2,
+    "score": 95.0,
+    "previous_score": null,
+    "job_id": "99cfa845bea84e09899b8251c656fefa",
+    "job_title": "Android Developer",
+    "company": "Saffron Retail",
+    "location": "London",
+    "matched_skills": [
+      "Android",
+      "REST API",
+      "Kotlin",
+      "Java",
+      "Firebase"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 95/100. Has 3 of 3 required skills (Android, REST API, Kotlin). Has 2 of 2 nice-to-have skills (Java, Firebase). Experience: 5.6 years vs 4 required. Location: different city."
+  },
+  {
+    "candidate_id": "7452974acefe49d79e7e40ea179aad32",
+    "candidate_name": "Jackson Brown",
+    "rank": 3,
+    "score": 90.0,
+    "previous_score": null,
+    "job_id": "589c29eeab114715beec6c2d50594c96",
+    "job_title": "Mobile Engineer (Android)",
+    "company": "Cobalt Systems",
+    "location": "Bengaluru",
+    "matched_skills": [
+      "Kotlin",
+      "REST API",
+      "Android",
+      "Firebase",
+      "Java"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 90/100. Has 3 of 3 required skills (Kotlin, REST API, Android). Has 2 of 3 nice-to-have skills (Firebase, Java). Experience: 5.6 years vs 3 required. Location: different city."
+  },
+  {
+    "candidate_id": "7452974acefe49d79e7e40ea179aad32",
+    "candidate_name": "Jackson Brown",
+    "rank": 4,
+    "score": 90.0,
+    "previous_score": null,
+    "job_id": "5b62f14fb2f2469da967c6959bce3aac",
+    "job_title": "Senior Android Developer",
+    "company": "Cobalt Systems",
+    "location": "Delhi",
+    "matched_skills": [
+      "Android",
+      "REST API",
+      "Kotlin",
+      "Java",
+      "Firebase"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 90/100. Has 3 of 3 required skills (Android, REST API, Kotlin). Has 2 of 3 nice-to-have skills (Java, Firebase). Experience: 5.6 years vs 5 required. Location: different city."
+  },
+  {
+    "candidate_id": "7452974acefe49d79e7e40ea179aad32",
+    "candidate_name": "Jackson Brown",
+    "rank": 5,
+    "score": 90.0,
+    "previous_score": null,
+    "job_id": "8259968bb29c453cafd66f19f2e392eb",
+    "job_title": "Mobile Engineer (Android)",
+    "company": "Mosaic Learning",
+    "location": "Delhi",
+    "matched_skills": [
+      "Android",
+      "Kotlin",
+      "REST API",
+      "Firebase",
+      "Java"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 90/100. Has 3 of 3 required skills (Android, Kotlin, REST API). Has 2 of 3 nice-to-have skills (Firebase, Java). Experience: 5.6 years vs 4 required. Location: different city."
+  },
+  {
+    "candidate_id": "7452974acefe49d79e7e40ea179aad32",
+    "candidate_name": "Jackson Brown",
+    "rank": 6,
+    "score": 90.0,
+    "previous_score": null,
+    "job_id": "86ef8802df9044258a85c7a9d3913405",
+    "job_title": "Android Developer",
+    "company": "Arcadia Games",
+    "location": "London",
+    "matched_skills": [
+      "REST API",
+      "Android",
+      "Kotlin",
+      "Java",
+      "Firebase"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 90/100. Has 3 of 3 required skills (REST API, Android, Kotlin). Has 2 of 3 nice-to-have skills (Java, Firebase). Experience: 5.6 years vs 1 required. Location: different city."
+  },
+  {
+    "candidate_id": "7452974acefe49d79e7e40ea179aad32",
+    "candidate_name": "Jackson Brown",
+    "rank": 7,
+    "score": 43.0,
+    "previous_score": null,
+    "job_id": "d9d4dd47f61241039eb773a65425bb82",
+    "job_title": "Backend Developer (Python)",
+    "company": "Northwind Labs",
+    "location": "Remote",
+    "matched_skills": [
+      "Git",
+      "REST API"
+    ],
+    "missing_skills": [
+      "PostgreSQL",
+      "Django",
+      "Python"
+    ],
+    "explanation": "Score 43/100. Has 2 of 5 required skills (Git, REST API); missing PostgreSQL, Django, Python. Has 0 of 1 nice-to-have skills. Experience: 5.6 years vs 1 required. Location: remote job."
+  },
+  {
+    "candidate_id": "7452974acefe49d79e7e40ea179aad32",
+    "candidate_name": "Jackson Brown",
+    "rank": 8,
+    "score": 38.3,
+    "previous_score": null,
+    "job_id": "43876fd02cdb41ab9e5657b3028672e4",
+    "job_title": "Python Programmer (Entry-Level)",
+    "company": "Mathews Inc",
+    "location": "Robertborough, AP",
+    "matched_skills": [
+      "Java"
+    ],
+    "missing_skills": [
+      "Python",
+      "HTML"
+    ],
+    "explanation": "Score 38.3/100. Has 1 of 3 required skills (Java); missing Python, HTML. No minimum experience stated. Location: different city."
+  },
+  {
+    "candidate_id": "7452974acefe49d79e7e40ea179aad32",
+    "candidate_name": "Jackson Brown",
+    "rank": 9,
+    "score": 38.3,
+    "previous_score": null,
+    "job_id": "db1fde78c83d44698a1501caaa5a0240",
+    "job_title": "Software Developer (Python)",
+    "company": "Adams-Brewer",
+    "location": "Brockburgh, AE",
+    "matched_skills": [
+      "Java"
+    ],
+    "missing_skills": [
+      "Python",
+      "HTML"
+    ],
+    "explanation": "Score 38.3/100. Has 1 of 3 required skills (Java); missing Python, HTML. No minimum experience stated. Location: different city."
+  },
+  {
+    "candidate_id": "7452974acefe49d79e7e40ea179aad32",
+    "candidate_name": "Jackson Brown",
+    "rank": 10,
+    "score": 38.0,
+    "previous_score": null,
+    "job_id": "1d8347b62fee493d9849a2fbae9c0701",
+    "job_title": "Python Backend Engineer",
+    "company": "Bluepeak Analytics",
+    "location": "Toronto",
+    "matched_skills": [
+      "REST API",
+      "Git"
+    ],
+    "missing_skills": [
+      "Python",
+      "Django",
+      "PostgreSQL"
+    ],
+    "explanation": "Score 38/100. Has 2 of 5 required skills (REST API, Git); missing Python, Django, PostgreSQL. Has 0 of 4 nice-to-have skills. Experience: 5.6 years vs 4 required. Location: different city."
+  },
+  {
+    "candidate_id": "6693a872495d40849502c4307a8a6c80",
+    "candidate_name": "Jessica Dora",
+    "rank": 1,
+    "score": 100.0,
+    "previous_score": null,
+    "job_id": "9cf52110df1643cc889b0b6e3567325d",
+    "job_title": "Senior Go Backend Engineer",
+    "company": "Helix Bio",
+    "location": "Remote",
+    "matched_skills": [
+      "Microservices",
+      "Docker",
+      "Go",
+      "PostgreSQL",
+      "gRPC"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 100/100. Has 4 of 4 required skills (Microservices, Docker, Go, PostgreSQL). Has 1 of 1 nice-to-have skills (gRPC). Experience: 5.8 years vs 5 required. Location: remote job."
+  },
+  {
+    "candidate_id": "6693a872495d40849502c4307a8a6c80",
+    "candidate_name": "Jessica Dora",
+    "rank": 2,
+    "score": 95.0,
+    "previous_score": null,
+    "job_id": "7db1a489120b4462b0d3f02c9888901c",
+    "job_title": "Senior Platform Engineer (Go)",
+    "company": "Orbital Pay",
+    "location": "Hyderabad",
+    "matched_skills": [
+      "Microservices",
+      "Docker",
+      "Go",
+      "gRPC"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 95/100. Has 3 of 3 required skills (Microservices, Docker, Go). Has 1 of 1 nice-to-have skills (gRPC). Experience: 5.8 years vs 5 required. Location: different city."
+  },
+  {
+    "candidate_id": "6693a872495d40849502c4307a8a6c80",
+    "candidate_name": "Jessica Dora",
+    "rank": 3,
+    "score": 92.2,
+    "previous_score": null,
+    "job_id": "8435587e6b394f4694000826ea43c33d",
+    "job_title": "Senior Go Backend Engineer",
+    "company": "Tidewater Logistics",
+    "location": "Pune",
+    "matched_skills": [
+      "Go",
+      "Microservices",
+      "PostgreSQL",
+      "Docker",
+      "Kubernetes",
+      "gRPC"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 92.2/100. Has 4 of 4 required skills (Go, Microservices, PostgreSQL, Docker). Has 2 of 4 nice-to-have skills (Kubernetes, gRPC). Experience: 5.8 years vs 6 required. Location: same city."
+  },
+  {
+    "candidate_id": "6693a872495d40849502c4307a8a6c80",
+    "candidate_name": "Jessica Dora",
+    "rank": 4,
+    "score": 90.0,
+    "previous_score": null,
+    "job_id": "5e4c2c3607684022b133b7c838464ef7",
+    "job_title": "Platform Engineer (Go)",
+    "company": "GreenGrid Energy",
+    "location": "Pune",
+    "matched_skills": [
+      "Microservices",
+      "Docker",
+      "PostgreSQL",
+      "Go",
+      "gRPC"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 90/100. Has 4 of 4 required skills (Microservices, Docker, PostgreSQL, Go). Has 1 of 3 nice-to-have skills (gRPC). Experience: 5.8 years vs 3 required. Location: same city."
+  },
+  {
+    "candidate_id": "6693a872495d40849502c4307a8a6c80",
+    "candidate_name": "Jessica Dora",
+    "rank": 5,
+    "score": 87.5,
+    "previous_score": null,
+    "job_id": "9ab2645640a24b8c8f3d4b2eb8ad993e",
+    "job_title": "Senior Platform Engineer (Go)",
+    "company": "Nimbus Cloudworks",
+    "location": "London",
+    "matched_skills": [
+      "PostgreSQL",
+      "Go",
+      "Microservices",
+      "Docker",
+      "gRPC"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 87.5/100. Has 4 of 4 required skills (PostgreSQL, Go, Microservices, Docker). Has 1 of 2 nice-to-have skills (gRPC). Experience: 5.8 years vs 5 required. Location: different city."
+  },
+  {
+    "candidate_id": "6693a872495d40849502c4307a8a6c80",
+    "candidate_name": "Jessica Dora",
+    "rank": 6,
+    "score": 87.5,
+    "previous_score": null,
+    "job_id": "e1c8a9672a5141a39d7597e6d4b5b613",
+    "job_title": "Platform Engineer (Go)",
+    "company": "Nimbus Cloudworks",
+    "location": "New York",
+    "matched_skills": [
+      "Microservices",
+      "Docker",
+      "Go",
+      "gRPC",
+      "Kubernetes"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 87.5/100. Has 3 of 3 required skills (Microservices, Docker, Go). Has 2 of 4 nice-to-have skills (gRPC, Kubernetes). Experience: 5.8 years vs 2 required. Location: different city."
+  },
+  {
+    "candidate_id": "6693a872495d40849502c4307a8a6c80",
+    "candidate_name": "Jessica Dora",
+    "rank": 7,
+    "score": 48.0,
+    "previous_score": null,
+    "job_id": "0de50693985a498eb9136a9a008be7a0",
+    "job_title": "Site Reliability Engineer",
+    "company": "Quillstack",
+    "location": "London",
+    "matched_skills": [
+      "Kubernetes",
+      "Docker",
+      "Go"
+    ],
+    "missing_skills": [
+      "Linux",
+      "Terraform"
+    ],
+    "explanation": "Score 48/100. Has 2 of 4 required skills (Kubernetes, Docker); missing Linux, Terraform. Has 1 of 5 nice-to-have skills (Go). Experience: 5.8 years vs 1 required. Location: different city."
+  },
+  {
+    "candidate_id": "6693a872495d40849502c4307a8a6c80",
+    "candidate_name": "Jessica Dora",
+    "rank": 8,
+    "score": 46.0,
+    "previous_score": null,
+    "job_id": "4a7e9fff38644abab9aebfa6dc91c76c",
+    "job_title": "Site Reliability Engineer",
+    "company": "GreenGrid Energy",
+    "location": "Pune",
+    "matched_skills": [
+      "Docker",
+      "Kubernetes",
+      "Go"
+    ],
+    "missing_skills": [
+      "Terraform",
+      "CI/CD",
+      "Linux"
+    ],
+    "explanation": "Score 46/100. Has 2 of 5 required skills (Docker, Kubernetes); missing Terraform, CI/CD, Linux. Has 1 of 5 nice-to-have skills (Go). Experience: 5.8 years vs 1 required. Location: same city."
+  },
+  {
+    "candidate_id": "6693a872495d40849502c4307a8a6c80",
+    "candidate_name": "Jessica Dora",
+    "rank": 9,
+    "score": 43.0,
+    "previous_score": null,
+    "job_id": "036c3c7ae9e04ae48a68b02757166832",
+    "job_title": "Cloud Infrastructure Engineer",
+    "company": "GreenGrid Energy",
+    "location": "Mumbai",
+    "matched_skills": [
+      "Docker",
+      "Kubernetes",
+      "Go"
+    ],
+    "missing_skills": [
+      "Terraform",
+      "CI/CD",
+      "Linux"
+    ],
+    "explanation": "Score 43/100. Has 2 of 5 required skills (Docker, Kubernetes); missing Terraform, CI/CD, Linux. Has 1 of 3 nice-to-have skills (Go). Experience: 5.8 years vs 3 required. Location: different city."
+  },
+  {
+    "candidate_id": "6693a872495d40849502c4307a8a6c80",
+    "candidate_name": "Jessica Dora",
+    "rank": 10,
+    "score": 40.0,
+    "previous_score": null,
+    "job_id": "b71ddf8f863b48c8b9fb560e5981cbae",
+    "job_title": "Senior Java Engineer",
+    "company": "GreenGrid Energy",
+    "location": "Remote",
+    "matched_skills": [
+      "Microservices",
+      "Docker"
+    ],
+    "missing_skills": [
+      "Spring Boot",
+      "MySQL",
+      "Java"
+    ],
+    "explanation": "Score 40/100. Has 1 of 4 required skills (Microservices); missing Spring Boot, MySQL, Java. Has 1 of 2 nice-to-have skills (Docker). Experience: 5.8 years vs 2 required. Location: remote job."
+  },
+  {
+    "candidate_id": "6cbb210562744e3ea6f17102eb9ebf69",
+    "candidate_name": "Ricky Sani",
+    "rank": 1,
+    "score": 90.6,
+    "previous_score": null,
+    "job_id": "99e2cfc4c0414c78af63db8ee67f5059",
+    "job_title": "QA Automation Engineer",
+    "company": "Cobalt Systems",
+    "location": "New York",
+    "matched_skills": [
+      "Selenium",
+      "Test Automation",
+      "CI/CD (implied by Jenkins)",
+      "Python",
+      "Playwright",
+      "Postman"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 90.6/100. Has 4 of 4 required skills (Selenium, Test Automation, CI/CD (implied by Jenkins), Python). Has 2 of 2 nice-to-have skills (Playwright, Postman). No minimum experience stated. Location: different city."
+  },
+  {
+    "candidate_id": "6cbb210562744e3ea6f17102eb9ebf69",
+    "candidate_name": "Ricky Sani",
+    "rank": 2,
+    "score": 88.2,
+    "previous_score": null,
+    "job_id": "0c9fe99a7f3a400ea0ec3e9da4cf12d3",
+    "job_title": "QA Automation Engineer",
+    "company": "Bluepeak Analytics",
+    "location": "Chennai",
+    "matched_skills": [
+      "Test Automation",
+      "Python",
+      "CI/CD (implied by Jenkins)",
+      "Selenium",
+      "Playwright",
+      "Postman",
+      "Jenkins"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 88.2/100. Has 4 of 4 required skills (Test Automation, Python, CI/CD (implied by Jenkins), Selenium). Has 3 of 4 nice-to-have skills (Playwright, Postman, Jenkins). Experience: 1.9 years vs 3 required. Location: same city."
+  },
+  {
+    "candidate_id": "6cbb210562744e3ea6f17102eb9ebf69",
+    "candidate_name": "Ricky Sani",
+    "rank": 3,
+    "score": 85.5,
+    "previous_score": null,
+    "job_id": "62c771da9e854232b61d749a8d8345a9",
+    "job_title": "QA Automation Engineer",
+    "company": "Orbital Pay",
+    "location": "Pune",
+    "matched_skills": [
+      "Selenium",
+      "Test Automation",
+      "CI/CD (implied by Jenkins)",
+      "Jenkins",
+      "Playwright"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 85.5/100. Has 3 of 3 required skills (Selenium, Test Automation, CI/CD (implied by Jenkins)). Has 2 of 2 nice-to-have skills (Jenkins, Playwright). Experience: 1.9 years vs 3 required. Location: different city."
+  },
+  {
+    "candidate_id": "6cbb210562744e3ea6f17102eb9ebf69",
+    "candidate_name": "Ricky Sani",
+    "rank": 4,
+    "score": 84.5,
+    "previous_score": null,
+    "job_id": "28616402f6be4b0fbccf3d4a6ca7c4e6",
+    "job_title": "SDET",
+    "company": "Bluepeak Analytics",
+    "location": "Remote",
+    "matched_skills": [
+      "Test Automation",
+      "Python",
+      "CI/CD (implied by Jenkins)",
+      "Selenium",
+      "Jenkins"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 84.5/100. Has 4 of 4 required skills (Test Automation, Python, CI/CD (implied by Jenkins), Selenium). Has 1 of 2 nice-to-have skills (Jenkins). Experience: 1.9 years vs 3 required. Location: remote job."
+  },
+  {
+    "candidate_id": "6cbb210562744e3ea6f17102eb9ebf69",
+    "candidate_name": "Ricky Sani",
+    "rank": 5,
+    "score": 80.0,
+    "previous_score": null,
+    "job_id": "6da8b30363ba4054a9aa45d36dad67fd",
+    "job_title": "QA Automation Engineer",
+    "company": "Quillstack",
+    "location": "Berlin",
+    "matched_skills": [
+      "Selenium",
+      "Python",
+      "Test Automation"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 80/100. Has 3 of 3 required skills (Selenium, Python, Test Automation). Has 0 of 1 nice-to-have skills. Experience: 1.9 years vs 1 required. Location: different city."
+  },
+  {
+    "candidate_id": "6cbb210562744e3ea6f17102eb9ebf69",
+    "candidate_name": "Ricky Sani",
+    "rank": 6,
+    "score": 69.4,
+    "previous_score": null,
+    "job_id": "1bd2162162854d0e80508e9fcc30836e",
+    "job_title": "Senior QA Automation Engineer",
+    "company": "Lumen Health",
+    "location": "New York",
+    "matched_skills": [
+      "CI/CD (implied by Jenkins)",
+      "Selenium",
+      "Test Automation",
+      "Python"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 69.4/100. Has 4 of 4 required skills (CI/CD (implied by Jenkins), Selenium, Test Automation, Python). Has 0 of 1 nice-to-have skills. Experience: 1.9 years vs 5 required. Location: different city."
+  },
+  {
+    "candidate_id": "6cbb210562744e3ea6f17102eb9ebf69",
+    "candidate_name": "Ricky Sani",
+    "rank": 7,
+    "score": 38.3,
+    "previous_score": null,
+    "job_id": "32838ea42b13479282512c388bc974fb",
+    "job_title": "Python Programmer (Entry-Level)",
+    "company": "Cooper and Sons",
+    "location": "West Victor, AE",
+    "matched_skills": [
+      "Python"
+    ],
+    "missing_skills": [
+      "Agile",
+      "CSS"
+    ],
+    "explanation": "Score 38.3/100. Has 1 of 3 required skills (Python); missing Agile, CSS. No minimum experience stated. Location: different city."
+  },
+  {
+    "candidate_id": "6cbb210562744e3ea6f17102eb9ebf69",
+    "candidate_name": "Ricky Sani",
+    "rank": 8,
+    "score": 38.3,
+    "previous_score": null,
+    "job_id": "43876fd02cdb41ab9e5657b3028672e4",
+    "job_title": "Python Programmer (Entry-Level)",
+    "company": "Mathews Inc",
+    "location": "Robertborough, AP",
+    "matched_skills": [
+      "Python"
+    ],
+    "missing_skills": [
+      "HTML",
+      "Java"
+    ],
+    "explanation": "Score 38.3/100. Has 1 of 3 required skills (Python); missing HTML, Java. No minimum experience stated. Location: different city."
+  },
+  {
+    "candidate_id": "6cbb210562744e3ea6f17102eb9ebf69",
+    "candidate_name": "Ricky Sani",
+    "rank": 9,
+    "score": 38.3,
+    "previous_score": null,
+    "job_id": "b3d3c1204f714a9d9aad89c8ad1f01b9",
+    "job_title": "Software Developer (Python)",
+    "company": "Moreno-Rodriguez",
+    "location": "Martinezburgh, AE",
+    "matched_skills": [
+      "Python"
+    ],
+    "missing_skills": [
+      "Django",
+      "HTML"
+    ],
+    "explanation": "Score 38.3/100. Has 1 of 3 required skills (Python); missing Django, HTML. No minimum experience stated. Location: different city."
+  },
+  {
+    "candidate_id": "6cbb210562744e3ea6f17102eb9ebf69",
+    "candidate_name": "Ricky Sani",
+    "rank": 10,
+    "score": 38.3,
+    "previous_score": null,
+    "job_id": "ba61eddb56524e56821330da3548ae06",
+    "job_title": "Python Backend Engineer",
+    "company": "Bluepeak Analytics",
+    "location": "Chennai",
+    "matched_skills": [
+      "Python"
+    ],
+    "missing_skills": [
+      "REST API",
+      "Django"
+    ],
+    "explanation": "Score 38.3/100. Has 1 of 3 required skills (Python); missing REST API, Django. Has 0 of 4 nice-to-have skills. No minimum experience stated. Location: same city."
+  },
+  {
+    "candidate_id": "a1b90778fdd241e58cc053056e434371",
+    "candidate_name": "Robert Hamilton",
+    "rank": 1,
+    "score": 95.6,
+    "previous_score": null,
+    "job_id": "084b921c1c604f1cae390f78fc61160d",
+    "job_title": "Business Intelligence Analyst",
+    "company": "Mosaic Learning",
+    "location": "Remote",
+    "matched_skills": [
+      "Data Analysis (implied by Power BI)",
+      "Excel",
+      "SQL",
+      "Tableau",
+      "Python"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 95.6/100. Has 4 of 4 required skills (Data Analysis (implied by Power BI), Excel, SQL, Tableau). Has 1 of 1 nice-to-have skills (Python). Experience: 5.9 years vs 4 required. Location: remote job."
+  },
+  {
+    "candidate_id": "a1b90778fdd241e58cc053056e434371",
+    "candidate_name": "Robert Hamilton",
+    "rank": 2,
+    "score": 90.6,
+    "previous_score": null,
+    "job_id": "3a56c30deea94f8cb085030b8afe455d",
+    "job_title": "Business Intelligence Analyst",
+    "company": "GreenGrid Energy",
+    "location": "Chennai",
+    "matched_skills": [
+      "Excel",
+      "Tableau",
+      "SQL",
+      "Data Analysis (implied by Power BI)",
+      "Power BI"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 90.6/100. Has 4 of 4 required skills (Excel, Tableau, SQL, Data Analysis (implied by Power BI)). Has 1 of 1 nice-to-have skills (Power BI). Experience: 5.9 years vs 1 required. Location: different city."
+  },
+  {
+    "candidate_id": "a1b90778fdd241e58cc053056e434371",
+    "candidate_name": "Robert Hamilton",
+    "rank": 3,
+    "score": 86.9,
+    "previous_score": null,
+    "job_id": "04c2fa02be6d4a8f991de18e785754d2",
+    "job_title": "Senior Product Analyst",
+    "company": "Bluepeak Analytics",
+    "location": "Chennai",
+    "matched_skills": [
+      "Data Analysis (implied by Power BI)",
+      "Excel",
+      "Tableau",
+      "SQL",
+      "Statistics",
+      "Power BI",
+      "Python"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 86.9/100. Has 4 of 4 required skills (Data Analysis (implied by Power BI), Excel, Tableau, SQL). Has 3 of 4 nice-to-have skills (Statistics, Power BI, Python). Experience: 5.9 years vs 5 required. Location: different city."
+  },
+  {
+    "candidate_id": "a1b90778fdd241e58cc053056e434371",
+    "candidate_name": "Robert Hamilton",
+    "rank": 4,
+    "score": 86.9,
+    "previous_score": null,
+    "job_id": "1ad5b568c18340d282be773d8193eda4",
+    "job_title": "Data Analyst",
+    "company": "Northwind Labs",
+    "location": "Bengaluru",
+    "matched_skills": [
+      "SQL",
+      "Excel",
+      "Tableau",
+      "Data Analysis (implied by Power BI)",
+      "Power BI",
+      "Statistics",
+      "Python"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 86.9/100. Has 4 of 4 required skills (SQL, Excel, Tableau, Data Analysis (implied by Power BI)). Has 3 of 4 nice-to-have skills (Power BI, Statistics, Python). Experience: 5.9 years vs 3 required. Location: different city."
+  },
+  {
+    "candidate_id": "a1b90778fdd241e58cc053056e434371",
+    "candidate_name": "Robert Hamilton",
+    "rank": 5,
+    "score": 86.9,
+    "previous_score": null,
+    "job_id": "6341be318de847c68b817b903f9baf95",
+    "job_title": "Product Analyst",
+    "company": "Quillstack",
+    "location": "Berlin",
+    "matched_skills": [
+      "Excel",
+      "SQL",
+      "Data Analysis (implied by Power BI)",
+      "Tableau",
+      "Python",
+      "Power BI",
+      "Statistics"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 86.9/100. Has 4 of 4 required skills (Excel, SQL, Data Analysis (implied by Power BI), Tableau). Has 3 of 4 nice-to-have skills (Python, Power BI, Statistics). Experience: 5.9 years vs 2 required. Location: different city."
+  },
+  {
+    "candidate_id": "a1b90778fdd241e58cc053056e434371",
+    "candidate_name": "Robert Hamilton",
+    "rank": 6,
+    "score": 79.2,
+    "previous_score": null,
+    "job_id": "2b7f0cf42198488b991a1c8c902ddd82",
+    "job_title": "Business Intelligence Analyst",
+    "company": "Mosaic Learning",
+    "location": "Remote",
+    "matched_skills": [
+      "SQL",
+      "Tableau",
+      "Data Analysis (implied by Power BI)"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 79.2/100. Has 3 of 3 required skills (SQL, Tableau, Data Analysis (implied by Power BI)). Has 0 of 1 nice-to-have skills. Experience: 5.9 years vs 3 required. Location: remote job."
+  },
+  {
+    "candidate_id": "a1b90778fdd241e58cc053056e434371",
+    "candidate_name": "Robert Hamilton",
+    "rank": 7,
+    "score": 50.0,
+    "previous_score": null,
+    "job_id": "818222426073477c86e37490e06ee054",
+    "job_title": "Data Engineer",
+    "company": "Saffron Retail",
+    "location": "Remote",
+    "matched_skills": [
+      "SQL",
+      "Python"
+    ],
+    "missing_skills": [
+      "Apache Spark",
+      "ETL"
+    ],
+    "explanation": "Score 50/100. Has 2 of 4 required skills (SQL, Python); missing Apache Spark, ETL. Has 0 of 4 nice-to-have skills. No minimum experience stated. Location: remote job."
+  },
+  {
+    "candidate_id": "a1b90778fdd241e58cc053056e434371",
+    "candidate_name": "Robert Hamilton",
+    "rank": 8,
+    "score": 45.0,
+    "previous_score": null,
+    "job_id": "5fde83180f28418caf868e7d0db613ab",
+    "job_title": "Machine Learning Engineer",
+    "company": "Mosaic Learning",
+    "location": "New York",
+    "matched_skills": [
+      "SQL",
+      "Python"
+    ],
+    "missing_skills": [
+      "Machine Learning",
+      "scikit-learn"
+    ],
+    "explanation": "Score 45/100. Has 2 of 4 required skills (SQL, Python); missing Machine Learning, scikit-learn. Has 0 of 3 nice-to-have skills. Experience: 5.9 years vs 3 required. Location: different city."
+  },
+  {
+    "candidate_id": "a1b90778fdd241e58cc053056e434371",
+    "candidate_name": "Robert Hamilton",
+    "rank": 9,
+    "score": 43.0,
+    "previous_score": null,
+    "job_id": "79aeb722a32d4b30ab634eb175d98cfe",
+    "job_title": "Data Engineer",
+    "company": "Mosaic Learning",
+    "location": "Remote",
+    "matched_skills": [
+      "Python",
+      "SQL"
+    ],
+    "missing_skills": [
+      "Apache Spark",
+      "ETL",
+      "Apache Airflow"
+    ],
+    "explanation": "Score 43/100. Has 2 of 5 required skills (Python, SQL); missing Apache Spark, ETL, Apache Airflow. Has 0 of 2 nice-to-have skills. Experience: 5.9 years vs 3 required. Location: remote job."
+  },
+  {
+    "candidate_id": "a1b90778fdd241e58cc053056e434371",
+    "candidate_name": "Robert Hamilton",
+    "rank": 10,
+    "score": 38.3,
+    "previous_score": null,
+    "job_id": "32838ea42b13479282512c388bc974fb",
+    "job_title": "Python Programmer (Entry-Level)",
+    "company": "Cooper and Sons",
+    "location": "West Victor, AE",
+    "matched_skills": [
+      "Python"
+    ],
+    "missing_skills": [
+      "Agile",
+      "CSS"
+    ],
+    "explanation": "Score 38.3/100. Has 1 of 3 required skills (Python); missing Agile, CSS. No minimum experience stated. Location: different city."
+  },
+  {
+    "candidate_id": "b331d408cede480287af6d8556c99782",
+    "candidate_name": "Stacey Waters",
+    "rank": 1,
+    "score": 95.0,
+    "previous_score": null,
+    "job_id": "2d446c2ba80941b88a1a2d6d7029e18f",
+    "job_title": "Senior Site Reliability Engineer",
+    "company": "Kite Mobility",
+    "location": "Berlin",
+    "matched_skills": [
+      "Linux",
+      "CI/CD",
+      "Terraform",
+      "Ansible",
+      "AWS"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 95/100. Has 3 of 3 required skills (Linux, CI/CD, Terraform). Has 2 of 2 nice-to-have skills (Ansible, AWS). Experience: 6.7 years vs 6 required. Location: different city."
+  },
+  {
+    "candidate_id": "b331d408cede480287af6d8556c99782",
+    "candidate_name": "Stacey Waters",
+    "rank": 2,
+    "score": 91.2,
+    "previous_score": null,
+    "job_id": "678359eaa44b4dc180d8bae1aad6d0dc",
+    "job_title": "Site Reliability Engineer",
+    "company": "Arcadia Games",
+    "location": "Mumbai",
+    "matched_skills": [
+      "Terraform",
+      "Docker",
+      "Linux",
+      "Kubernetes",
+      "CI/CD",
+      "AWS",
+      "Prometheus",
+      "Ansible"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 91.2/100. Has 5 of 5 required skills (Terraform, Docker, Linux, Kubernetes, CI/CD). Has 3 of 4 nice-to-have skills (AWS, Prometheus, Ansible). Experience: 6.7 years vs 1 required. Location: different city."
+  },
+  {
+    "candidate_id": "b331d408cede480287af6d8556c99782",
+    "candidate_name": "Stacey Waters",
+    "rank": 3,
+    "score": 90.0,
+    "previous_score": null,
+    "job_id": "036c3c7ae9e04ae48a68b02757166832",
+    "job_title": "Cloud Infrastructure Engineer",
+    "company": "GreenGrid Energy",
+    "location": "Mumbai",
+    "matched_skills": [
+      "Terraform",
+      "Docker",
+      "CI/CD",
+      "Kubernetes",
+      "Linux",
+      "Ansible",
+      "Prometheus"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 90/100. Has 5 of 5 required skills (Terraform, Docker, CI/CD, Kubernetes, Linux). Has 2 of 3 nice-to-have skills (Ansible, Prometheus). Experience: 6.7 years vs 3 required. Location: different city."
+  },
+  {
+    "candidate_id": "b331d408cede480287af6d8556c99782",
+    "candidate_name": "Stacey Waters",
+    "rank": 4,
+    "score": 89.0,
+    "previous_score": null,
+    "job_id": "0de50693985a498eb9136a9a008be7a0",
+    "job_title": "Site Reliability Engineer",
+    "company": "Quillstack",
+    "location": "London",
+    "matched_skills": [
+      "Kubernetes",
+      "Linux",
+      "Docker",
+      "Terraform",
+      "AWS",
+      "Prometheus",
+      "Ansible"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 89/100. Has 4 of 4 required skills (Kubernetes, Linux, Docker, Terraform). Has 3 of 5 nice-to-have skills (AWS, Prometheus, Ansible). Experience: 6.7 years vs 1 required. Location: different city."
+  },
+  {
+    "candidate_id": "b331d408cede480287af6d8556c99782",
+    "candidate_name": "Stacey Waters",
+    "rank": 5,
+    "score": 89.0,
+    "previous_score": null,
+    "job_id": "4a7e9fff38644abab9aebfa6dc91c76c",
+    "job_title": "Site Reliability Engineer",
+    "company": "GreenGrid Energy",
+    "location": "Pune",
+    "matched_skills": [
+      "Terraform",
+      "Docker",
+      "CI/CD",
+      "Linux",
+      "Kubernetes",
+      "Ansible",
+      "Prometheus",
+      "AWS"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 89/100. Has 5 of 5 required skills (Terraform, Docker, CI/CD, Linux, Kubernetes). Has 3 of 5 nice-to-have skills (Ansible, Prometheus, AWS). Experience: 6.7 years vs 1 required. Location: different city."
+  },
+  {
+    "candidate_id": "b331d408cede480287af6d8556c99782",
+    "candidate_name": "Stacey Waters",
+    "rank": 6,
+    "score": 80.0,
+    "previous_score": null,
+    "job_id": "143144d7ee4c4933af423b53c4a7f53a",
+    "job_title": "Site Reliability Engineer",
+    "company": "Bluepeak Analytics",
+    "location": "London",
+    "matched_skills": [
+      "CI/CD",
+      "Linux",
+      "Kubernetes",
+      "Docker",
+      "Terraform"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 80/100. Has 5 of 5 required skills (CI/CD, Linux, Kubernetes, Docker, Terraform). Has 0 of 1 nice-to-have skills. Experience: 6.7 years vs 4 required. Location: different city."
+  },
+  {
+    "candidate_id": "b331d408cede480287af6d8556c99782",
+    "candidate_name": "Stacey Waters",
+    "rank": 7,
+    "score": 40.8,
+    "previous_score": null,
+    "job_id": "62c771da9e854232b61d749a8d8345a9",
+    "job_title": "QA Automation Engineer",
+    "company": "Orbital Pay",
+    "location": "Pune",
+    "matched_skills": [
+      "CI/CD",
+      "Jenkins"
+    ],
+    "missing_skills": [
+      "Selenium",
+      "Test Automation"
+    ],
+    "explanation": "Score 40.8/100. Has 1 of 3 required skills (CI/CD); missing Selenium, Test Automation. Has 1 of 2 nice-to-have skills (Jenkins). Experience: 6.7 years vs 3 required. Location: different city."
+  },
+  {
+    "candidate_id": "b331d408cede480287af6d8556c99782",
+    "candidate_name": "Stacey Waters",
+    "rank": 8,
+    "score": 40.0,
+    "previous_score": null,
+    "job_id": "28616402f6be4b0fbccf3d4a6ca7c4e6",
+    "job_title": "SDET",
+    "company": "Bluepeak Analytics",
+    "location": "Remote",
+    "matched_skills": [
+      "CI/CD",
+      "Jenkins"
+    ],
+    "missing_skills": [
+      "Test Automation",
+      "Python",
+      "Selenium"
+    ],
+    "explanation": "Score 40/100. Has 1 of 4 required skills (CI/CD); missing Test Automation, Python, Selenium. Has 1 of 2 nice-to-have skills (Jenkins). Experience: 6.7 years vs 3 required. Location: remote job."
+  },
+  {
+    "candidate_id": "b331d408cede480287af6d8556c99782",
+    "candidate_name": "Stacey Waters",
+    "rank": 9,
+    "score": 39.0,
+    "previous_score": null,
+    "job_id": "00958b4ab4374089b69025e30b17a01a",
+    "job_title": "Senior Data Engineer",
+    "company": "Bluepeak Analytics",
+    "location": "Chennai",
+    "matched_skills": [
+      "ETL",
+      "AWS"
+    ],
+    "missing_skills": [
+      "SQL",
+      "Apache Spark",
+      "Apache Airflow",
+      "Python"
+    ],
+    "explanation": "Score 39/100. Has 1 of 5 required skills (ETL); missing SQL, Apache Spark, Apache Airflow, Python. Has 1 of 1 nice-to-have skills (AWS). No minimum experience stated. Location: different city."
+  },
+  {
+    "candidate_id": "b331d408cede480287af6d8556c99782",
+    "candidate_name": "Stacey Waters",
+    "rank": 10,
+    "score": 37.1,
+    "previous_score": null,
+    "job_id": "e1c8a9672a5141a39d7597e6d4b5b613",
+    "job_title": "Platform Engineer (Go)",
+    "company": "Nimbus Cloudworks",
+    "location": "New York",
+    "matched_skills": [
+      "Docker",
+      "Kubernetes"
+    ],
+    "missing_skills": [
+      "Microservices",
+      "Go"
+    ],
+    "explanation": "Score 37.1/100. Has 1 of 3 required skills (Docker); missing Microservices, Go. Has 1 of 4 nice-to-have skills (Kubernetes). Experience: 6.7 years vs 2 required. Location: different city."
+  },
+  {
+    "candidate_id": "a8b19640d8a4491e86439c0ee07a65ca",
+    "candidate_name": "Stacie Curtis",
+    "rank": 1,
+    "score": 97.4,
+    "previous_score": null,
+    "job_id": "4a809d0c90e14e4bb22f542ecbf527bd",
+    "job_title": "Senior Python Developer",
+    "company": "Helix Bio",
+    "location": "London",
+    "matched_skills": [
+      "Django",
+      "Python",
+      "PostgreSQL",
+      "REST API",
+      "Git",
+      "Docker"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 97.4/100. Has 5 of 5 required skills (Django, Python, PostgreSQL, REST API, Git). Has 1 of 1 nice-to-have skills (Docker). Experience: 3.7 years vs 5 required. Location: same city."
+  },
+  {
+    "candidate_id": "a8b19640d8a4491e86439c0ee07a65ca",
+    "candidate_name": "Stacie Curtis",
+    "rank": 2,
+    "score": 95.0,
+    "previous_score": null,
+    "job_id": "b21600b4e3284fffa049e1f882535dfe",
+    "job_title": "Senior Python Developer",
+    "company": "Helix Bio",
+    "location": "Delhi",
+    "matched_skills": [
+      "REST API",
+      "Python",
+      "PostgreSQL",
+      "Celery",
+      "Redis",
+      "Docker"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 95/100. Has 3 of 3 required skills (REST API, Python, PostgreSQL). Has 3 of 3 nice-to-have skills (Celery, Redis, Docker). Experience: 3.7 years vs 1 required. Location: different city."
+  },
+  {
+    "candidate_id": "a8b19640d8a4491e86439c0ee07a65ca",
+    "candidate_name": "Stacie Curtis",
+    "rank": 3,
+    "score": 94.2,
+    "previous_score": null,
+    "job_id": "5f9852ba36ee43c8b3e5f1c48310216a",
+    "job_title": "Senior Python Developer",
+    "company": "Quillstack",
+    "location": "London",
+    "matched_skills": [
+      "Python",
+      "PostgreSQL",
+      "REST API",
+      "Django",
+      "Git",
+      "Celery",
+      "Docker"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 94.2/100. Has 5 of 5 required skills (Python, PostgreSQL, REST API, Django, Git). Has 2 of 3 nice-to-have skills (Celery, Docker). Experience: 3.7 years vs 4 required. Location: same city."
+  },
+  {
+    "candidate_id": "a8b19640d8a4491e86439c0ee07a65ca",
+    "candidate_name": "Stacie Curtis",
+    "rank": 4,
+    "score": 91.2,
+    "previous_score": null,
+    "job_id": "ba61eddb56524e56821330da3548ae06",
+    "job_title": "Python Backend Engineer",
+    "company": "Bluepeak Analytics",
+    "location": "Chennai",
+    "matched_skills": [
+      "Python",
+      "REST API",
+      "Django",
+      "Redis",
+      "Celery",
+      "Docker"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 91.2/100. Has 3 of 3 required skills (Python, REST API, Django). Has 3 of 4 nice-to-have skills (Redis, Celery, Docker). No minimum experience stated. Location: different city."
+  },
+  {
+    "candidate_id": "a8b19640d8a4491e86439c0ee07a65ca",
+    "candidate_name": "Stacie Curtis",
+    "rank": 5,
+    "score": 90.5,
+    "previous_score": null,
+    "job_id": "1d8347b62fee493d9849a2fbae9c0701",
+    "job_title": "Python Backend Engineer",
+    "company": "Bluepeak Analytics",
+    "location": "Toronto",
+    "matched_skills": [
+      "Python",
+      "REST API",
+      "Git",
+      "Django",
+      "PostgreSQL",
+      "Redis",
+      "Celery",
+      "Docker"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 90.5/100. Has 5 of 5 required skills (Python, REST API, Git, Django, PostgreSQL). Has 3 of 4 nice-to-have skills (Redis, Celery, Docker). Experience: 3.7 years vs 4 required. Location: different city."
+  },
+  {
+    "candidate_id": "a8b19640d8a4491e86439c0ee07a65ca",
+    "candidate_name": "Stacie Curtis",
+    "rank": 6,
+    "score": 85.0,
+    "previous_score": null,
+    "job_id": "d9d4dd47f61241039eb773a65425bb82",
+    "job_title": "Backend Developer (Python)",
+    "company": "Northwind Labs",
+    "location": "Remote",
+    "matched_skills": [
+      "PostgreSQL",
+      "Django",
+      "Python",
+      "Git",
+      "REST API"
+    ],
+    "missing_skills": [],
+    "explanation": "Score 85/100. Has 5 of 5 required skills (PostgreSQL, Django, Python, Git, REST API). Has 0 of 1 nice-to-have skills. Experience: 3.7 years vs 1 required. Location: remote job."
+  },
+  {
+    "candidate_id": "a8b19640d8a4491e86439c0ee07a65ca",
+    "candidate_name": "Stacie Curtis",
+    "rank": 7,
+    "score": 66.7,
+    "previous_score": null,
+    "job_id": "b3d3c1204f714a9d9aad89c8ad1f01b9",
+    "job_title": "Software Developer (Python)",
+    "company": "Moreno-Rodriguez",
+    "location": "Martinezburgh, AE",
+    "matched_skills": [
+      "Python",
+      "Django"
+    ],
+    "missing_skills": [
+      "HTML"
+    ],
+    "explanation": "Score 66.7/100. Has 2 of 3 required skills (Python, Django); missing HTML. No minimum experience stated. Location: different city."
+  },
+  {
+    "candidate_id": "a8b19640d8a4491e86439c0ee07a65ca",
+    "candidate_name": "Stacie Curtis",
+    "rank": 8,
+    "score": 52.5,
+    "previous_score": null,
+    "job_id": "05c28a7ee312445bb693246d9179bea5",
+    "job_title": "Back-End Web Developer (Python, Django)",
+    "company": "Jackson, Ali and Mckee",
+    "location": "New Elizabethside, AA",
+    "matched_skills": [
+      "Python",
+      "Django"
+    ],
+    "missing_skills": [
+      "Agile",
+      "CSS"
+    ],
+    "explanation": "Score 52.5/100. Has 2 of 4 required skills (Python, Django); missing Agile, CSS. No minimum experience stated. Location: different city."
+  },
+  {
+    "candidate_id": "a8b19640d8a4491e86439c0ee07a65ca",
+    "candidate_name": "Stacie Curtis",
+    "rank": 9,
+    "score": 52.5,
+    "previous_score": null,
+    "job_id": "944b6d0b856d4f16b997fa7f74b1f792",
+    "job_title": "Python Developer",
+    "company": "Rivera and Sons",
+    "location": "East Michaelfort, AA",
+    "matched_skills": [
+      "Python",
+      "Django"
+    ],
+    "missing_skills": [
+      "CSS",
+      "Java"
+    ],
+    "explanation": "Score 52.5/100. Has 2 of 4 required skills (Python, Django); missing CSS, Java. No minimum experience stated. Location: different city."
+  },
+  {
+    "candidate_id": "a8b19640d8a4491e86439c0ee07a65ca",
+    "candidate_name": "Stacie Curtis",
+    "rank": 10,
+    "score": 47.4,
+    "previous_score": null,
+    "job_id": "9ab2645640a24b8c8f3d4b2eb8ad993e",
+    "job_title": "Senior Platform Engineer (Go)",
+    "company": "Nimbus Cloudworks",
+    "location": "London",
+    "matched_skills": [
+      "PostgreSQL",
+      "Docker"
+    ],
+    "missing_skills": [
+      "Go",
+      "Microservices"
+    ],
+    "explanation": "Score 47.4/100. Has 2 of 4 required skills (PostgreSQL, Docker); missing Go, Microservices. Has 0 of 2 nice-to-have skills. Experience: 3.7 years vs 5 required. Location: same city."
+  },
+  {
+    "candidate_id": "7034142275874f89a570abe960db8882",
+    "candidate_name": "Vasatika Matthews",
+    "rank": 1,
+    "score": 72.5,
+    "previous_score": null,
+    "job_id": "084b921c1c604f1cae390f78fc61160d",
+    "job_title": "Business Intelligence Analyst",
+    "company": "Mosaic Learning",
+    "location": "Remote",
+    "matched_skills": [
+      "Data Analysis",
+      "Excel",
+      "SQL",
+      "Python"
+    ],
+    "missing_skills": [
+      "Tableau"
+    ],
+    "explanation": "Score 72.5/100. Has 3 of 4 required skills (Data Analysis, Excel, SQL); missing Tableau. Has 1 of 1 nice-to-have skills (Python). Experience: 0 years vs 4 required. Location: remote job."
+  },
+  {
+    "candidate_id": "7034142275874f89a570abe960db8882",
+    "candidate_name": "Vasatika Matthews",
+    "rank": 2,
+    "score": 67.5,
+    "previous_score": null,
+    "job_id": "3a56c30deea94f8cb085030b8afe455d",
+    "job_title": "Business Intelligence Analyst",
+    "company": "GreenGrid Energy",
+    "location": "Chennai",
+    "matched_skills": [
+      "Excel",
+      "SQL",
+      "Data Analysis",
+      "Power BI"
+    ],
+    "missing_skills": [
+      "Tableau"
+    ],
+    "explanation": "Score 67.5/100. Has 3 of 4 required skills (Excel, SQL, Data Analysis); missing Tableau. Has 1 of 1 nice-to-have skills (Power BI). Experience: 0 years vs 1 required. Location: different city."
+  },
+  {
+    "candidate_id": "7034142275874f89a570abe960db8882",
+    "candidate_name": "Vasatika Matthews",
+    "rank": 3,
+    "score": 60.0,
+    "previous_score": null,
+    "job_id": "04c2fa02be6d4a8f991de18e785754d2",
+    "job_title": "Senior Product Analyst",
+    "company": "Bluepeak Analytics",
+    "location": "Chennai",
+    "matched_skills": [
+      "Data Analysis",
+      "Excel",
+      "SQL",
+      "Power BI",
+      "Python"
+    ],
+    "missing_skills": [
+      "Tableau"
+    ],
+    "explanation": "Score 60/100. Has 3 of 4 required skills (Data Analysis, Excel, SQL); missing Tableau. Has 2 of 4 nice-to-have skills (Power BI, Python). Experience: 0 years vs 5 required. Location: different city."
+  },
+  {
+    "candidate_id": "7034142275874f89a570abe960db8882",
+    "candidate_name": "Vasatika Matthews",
+    "rank": 4,
+    "score": 60.0,
+    "previous_score": null,
+    "job_id": "1ad5b568c18340d282be773d8193eda4",
+    "job_title": "Data Analyst",
+    "company": "Northwind Labs",
+    "location": "Bengaluru",
+    "matched_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Power BI",
+      "Python"
+    ],
+    "missing_skills": [
+      "Tableau"
+    ],
+    "explanation": "Score 60/100. Has 3 of 4 required skills (SQL, Excel, Data Analysis); missing Tableau. Has 2 of 4 nice-to-have skills (Power BI, Python). Experience: 0 years vs 3 required. Location: different city."
+  },
+  {
+    "candidate_id": "7034142275874f89a570abe960db8882",
+    "candidate_name": "Vasatika Matthews",
+    "rank": 5,
+    "score": 60.0,
+    "previous_score": null,
+    "job_id": "6341be318de847c68b817b903f9baf95",
+    "job_title": "Product Analyst",
+    "company": "Quillstack",
+    "location": "Berlin",
+    "matched_skills": [
+      "Excel",
+      "SQL",
+      "Data Analysis",
+      "Python",
+      "Power BI"
+    ],
+    "missing_skills": [
+      "Tableau"
+    ],
+    "explanation": "Score 60/100. Has 3 of 4 required skills (Excel, SQL, Data Analysis); missing Tableau. Has 2 of 4 nice-to-have skills (Python, Power BI). Experience: 0 years vs 2 required. Location: different city."
+  },
+  {
+    "candidate_id": "7034142275874f89a570abe960db8882",
+    "candidate_name": "Vasatika Matthews",
+    "rank": 6,
+    "score": 51.7,
+    "previous_score": null,
+    "job_id": "2b7f0cf42198488b991a1c8c902ddd82",
+    "job_title": "Business Intelligence Analyst",
+    "company": "Mosaic Learning",
+    "location": "Remote",
+    "matched_skills": [
+      "SQL",
+      "Data Analysis"
+    ],
+    "missing_skills": [
+      "Tableau"
+    ],
+    "explanation": "Score 51.7/100. Has 2 of 3 required skills (SQL, Data Analysis); missing Tableau. Has 0 of 1 nice-to-have skills. Experience: 0 years vs 3 required. Location: remote job."
+  },
+  {
+    "candidate_id": "7034142275874f89a570abe960db8882",
+    "candidate_name": "Vasatika Matthews",
+    "rank": 7,
+    "score": 50.0,
+    "previous_score": null,
+    "job_id": "818222426073477c86e37490e06ee054",
+    "job_title": "Data Engineer",
+    "company": "Saffron Retail",
+    "location": "Remote",
+    "matched_skills": [
+      "SQL",
+      "Python"
+    ],
+    "missing_skills": [
+      "Apache Spark",
+      "ETL"
+    ],
+    "explanation": "Score 50/100. Has 2 of 4 required skills (SQL, Python); missing Apache Spark, ETL. Has 0 of 4 nice-to-have skills. No minimum experience stated. Location: remote job."
+  },
+  {
+    "candidate_id": "7034142275874f89a570abe960db8882",
+    "candidate_name": "Vasatika Matthews",
+    "rank": 8,
+    "score": 43.0,
+    "previous_score": null,
+    "job_id": "bba0622f061a4a56b38fd28b99a616ce",
+    "job_title": "Senior Data Engineer",
+    "company": "Arcadia Games",
+    "location": "Toronto",
+    "matched_skills": [
+      "Python",
+      "SQL"
+    ],
+    "missing_skills": [
+      "Apache Airflow",
+      "ETL",
+      "Apache Spark"
+    ],
+    "explanation": "Score 43/100. Has 2 of 5 required skills (Python, SQL); missing Apache Airflow, ETL, Apache Spark. Has 0 of 2 nice-to-have skills. No minimum experience stated. Location: same city."
+  },
+  {
+    "candidate_id": "7034142275874f89a570abe960db8882",
+    "candidate_name": "Vasatika Matthews",
+    "rank": 9,
+    "score": 38.3,
+    "previous_score": null,
+    "job_id": "32838ea42b13479282512c388bc974fb",
+    "job_title": "Python Programmer (Entry-Level)",
+    "company": "Cooper and Sons",
+    "location": "West Victor, AE",
+    "matched_skills": [
+      "Python"
+    ],
+    "missing_skills": [
+      "Agile",
+      "CSS"
+    ],
+    "explanation": "Score 38.3/100. Has 1 of 3 required skills (Python); missing Agile, CSS. No minimum experience stated. Location: different city."
+  },
+  {
+    "candidate_id": "7034142275874f89a570abe960db8882",
+    "candidate_name": "Vasatika Matthews",
+    "rank": 10,
+    "score": 38.3,
+    "previous_score": null,
+    "job_id": "43876fd02cdb41ab9e5657b3028672e4",
+    "job_title": "Python Programmer (Entry-Level)",
+    "company": "Mathews Inc",
+    "location": "Robertborough, AP",
+    "matched_skills": [
+      "Python"
+    ],
+    "missing_skills": [
+      "HTML",
+      "Java"
+    ],
+    "explanation": "Score 38.3/100. Has 1 of 3 required skills (Python); missing HTML, Java. No minimum experience stated. Location: different city."
+  }
+]

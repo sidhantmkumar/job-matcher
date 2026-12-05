@@ -1,0 +1,3793 @@
+[
+ {
+  "id": 1,
+  "title": "Backend Developer (Python)",
+  "company": "Northwind Labs",
+  "location": "Remote",
+  "job_type": "Full-time",
+  "salary": "9-17 LPA",
+  "posted": "November 19, 2026",
+  "tags": [
+   "PostgreSQL",
+   "Django",
+   "Python",
+   "Git",
+   "REST API"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Northwind Labs is hiring! You will improve query performance on large PostgreSQL tables and own services end to end, from design to on-call."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "1+ years of professional experience",
+     "Strong knowledge of PostgreSQL",
+     "Hands-on experience with Django",
+     "Strong knowledge of Python",
+     "Hands-on experience with Git",
+     "Strong knowledge of REST API"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Nice to have"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with AWS"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "title": "Senior Frontend Developer",
+  "company": "Bluepeak Analytics",
+  "location": "Chennai",
+  "job_type": "Full-time",
+  "salary": "15-23 LPA",
+  "posted": "November 24, 2026",
+  "tags": [
+   "Typescript",
+   "CSS",
+   "ES6",
+   "HTML"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Bluepeak Analytics is hiring! You will build accessible, fast user interfaces and build accessible, fast user interfaces."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "2+ years of professional experience",
+     "Strong knowledge of TypeScript",
+     "Hands-on experience with CSS",
+     "Strong knowledge of JavaScript",
+     "Hands-on experience with HTML"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Bonus points"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Next.js",
+     "Familiarity with Figma",
+     "Familiarity with Redux"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "title": "Full Stack Developer",
+  "company": "Lumen Health",
+  "location": "Pune",
+  "job_type": "Full-time",
+  "salary": "10-15 LPA",
+  "posted": "2026-11-02",
+  "tags": [],
+  "description": [
+   {
+    "type": "p",
+    "text": "Lumen Health is hiring! You will ship features across the stack and maintain our Node.js APIs and React frontend."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "1+ years of professional experience",
+     "Strong knowledge of MongoDB",
+     "Hands-on experience with Node.js",
+     "Strong knowledge of React"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Nice to have"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Docker",
+     "Familiarity with GraphQL",
+     "Familiarity with AWS"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "title": "Data Engineer",
+  "company": "Kite Mobility",
+  "location": "Berlin",
+  "job_type": "Full-time",
+  "salary": "EUR 64,000 - 79,000 a year",
+  "posted": "November 16, 2026",
+  "tags": [
+   "Apache Airflow",
+   "Apache Spark",
+   "Python",
+   "ETL"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Kite Mobility is hiring! You will model data for analytics teams and model data for analytics teams."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "2+ years of professional experience",
+     "Strong knowledge of Apache Airflow",
+     "Hands-on experience with Apache Spark",
+     "Strong knowledge of Python",
+     "Hands-on experience with ETL"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Nice to have"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Snowflake",
+     "Familiarity with dbt",
+     "Familiarity with AWS"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "title": "Senior Site Reliability Engineer",
+  "company": "Kite Mobility",
+  "location": "Berlin",
+  "job_type": "Internship",
+  "salary": "EUR 92,000 - 107,000 a year",
+  "posted": "October 27, 2026",
+  "tags": [
+   "Linux",
+   "CI/CD",
+   "Terraform"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Kite Mobility is hiring! You will improve deployment pipelines and observability and improve deployment pipelines and observability."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "6+ years of professional experience",
+     "Strong knowledge of Linux",
+     "Hands-on experience with CI/CD",
+     "Strong knowledge of Terraform"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Preferred"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Ansible",
+     "Familiarity with AWS"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "title": "Machine Learning Engineer",
+  "company": "Mosaic Learning",
+  "location": "New York",
+  "job_type": "Full-time",
+  "salary": null,
+  "posted": "2026-11-21",
+  "tags": [],
+  "description": [
+   {
+    "type": "p",
+    "text": "Mosaic Learning is hiring! You will train and deploy models to production and design experiments and evaluate models."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "3+ years of professional experience",
+     "Strong knowledge of scikit-learn",
+     "Hands-on experience with Machine Learning",
+     "Strong knowledge of SQL",
+     "Hands-on experience with Python"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Nice to have"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Docker",
+     "Familiarity with MLOps",
+     "Familiarity with Natural Language Processing"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "title": "Business Intelligence Analyst",
+  "company": "Mosaic Learning",
+  "location": "Remote",
+  "job_type": "Full-time",
+  "salary": null,
+  "posted": "November 01, 2026",
+  "tags": [
+   "SQL",
+   "Tableau",
+   "Data Analysis"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Mosaic Learning is hiring! You will answer product questions with data and build dashboards for business teams."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "3+ years of professional experience",
+     "Strong knowledge of SQL",
+     "Hands-on experience with Tableau",
+     "Strong knowledge of Data Analysis"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Preferred"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with A/B Testing"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "title": "Senior Java Engineer",
+  "company": "GreenGrid Energy",
+  "location": "Remote",
+  "job_type": "Full-time",
+  "salary": "$104k - $134k per year",
+  "posted": "today",
+  "tags": [
+   "Microservices",
+   "Spring Boot",
+   "MySQL",
+   "Java"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "GreenGrid Energy is hiring! You will build high-throughput payment services and build high-throughput payment services."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "2+ years of professional experience",
+     "Strong knowledge of Microservices",
+     "Hands-on experience with Spring Boot",
+     "Strong knowledge of MySQL",
+     "Hands-on experience with Java"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Bonus points"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Docker",
+     "Familiarity with Apache Kafka"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "title": "Android Developer",
+  "company": "Arcadia Games",
+  "location": "London",
+  "job_type": "Full-time",
+  "salary": null,
+  "posted": "2026-11-04",
+  "tags": [
+   "REST API",
+   "Android",
+   "Kotlin"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Arcadia Games is hiring! You will build features for an app with 2M users and build features for an app with 2M users."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "1+ years of professional experience",
+     "Strong knowledge of REST API",
+     "Hands-on experience with Android",
+     "Strong knowledge of Kotlin"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Experience with Java is a plus."
+   },
+   {
+    "type": "h3",
+    "text": "Preferred"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Firebase",
+     "Familiarity with CI/CD"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "title": "QA Automation Engineer",
+  "company": "Orbital Pay",
+  "location": "Pune",
+  "job_type": "Part-time",
+  "salary": "19-23 LPA",
+  "posted": "2026-11-28",
+  "tags": [
+   "Selenium",
+   "Test Automation",
+   "CICD"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Orbital Pay is hiring! You will build our automated test suites and build our automated test suites."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "3+ years of professional experience",
+     "Strong knowledge of Selenium",
+     "Hands-on experience with Test Automation",
+     "Strong knowledge of CI/CD"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Bonus points"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Jenkins",
+     "Familiarity with Playwright"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "title": "Platform Engineer (Go)",
+  "company": "Nimbus Cloudworks",
+  "location": "New York",
+  "job_type": "Part-time",
+  "salary": null,
+  "posted": "18 days ago",
+  "tags": [
+   "Microservices",
+   "Docker",
+   "Go"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Nimbus Cloudworks is hiring! You will build low-latency services in Go and design APIs used by other teams."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "2+ years of professional experience",
+     "Strong knowledge of Microservices",
+     "Hands-on experience with Docker",
+     "Strong knowledge of Go"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Experience with Apache Kafka is a plus."
+   },
+   {
+    "type": "h3",
+    "text": "Preferred"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with gRPC",
+     "Familiarity with Google Cloud",
+     "Familiarity with Kubernetes"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "title": "Senior Python Developer",
+  "company": "Helix Bio",
+  "location": "London",
+  "job_type": "Full-time",
+  "salary": "£85,000 - £105,000 per year",
+  "posted": "36 days ago",
+  "tags": [
+   "Django",
+   "Python",
+   "PostgreSQL",
+   "REST API",
+   "Git"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Helix Bio is hiring! You will improve query performance on large PostgreSQL tables and improve query performance on large PostgreSQL tables."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "5+ years of professional experience",
+     "Strong knowledge of Django",
+     "Hands-on experience with Python",
+     "Strong knowledge of PostgreSQL",
+     "Hands-on experience with REST API",
+     "Strong knowledge of Git"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Bonus points"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Docker"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "title": "Frontend Engineer (React)",
+  "company": "Northwind Labs",
+  "location": "Toronto",
+  "job_type": "Full-time",
+  "salary": null,
+  "posted": "2026-11-18",
+  "tags": [
+   "TS",
+   "React",
+   "HTML",
+   "CSS",
+   "JS"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Northwind Labs is hiring! You will work closely with designers in Figma and turn product ideas into polished features."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "3+ years of professional experience",
+     "Strong knowledge of TypeScript",
+     "Hands-on experience with React",
+     "Strong knowledge of HTML",
+     "Hands-on experience with CSS",
+     "Strong knowledge of JavaScript"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Preferred"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Figma",
+     "Familiarity with Redux",
+     "Familiarity with Next.js"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "title": "Senior Full Stack Developer",
+  "company": "Orbital Pay",
+  "location": "Mumbai",
+  "job_type": "Full-time",
+  "salary": "26-34 LPA",
+  "posted": "31 days ago",
+  "tags": [],
+  "description": [
+   {
+    "type": "p",
+    "text": "Orbital Pay is hiring! You will ship features across the stack and ship features across the stack."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "6+ years of professional experience",
+     "Strong knowledge of React",
+     "Hands-on experience with MongoDB",
+     "Strong knowledge of JavaScript",
+     "Hands-on experience with Node.js"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Bonus points"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with TypeScript",
+     "Familiarity with GraphQL",
+     "Familiarity with AWS"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "title": "Data Engineer",
+  "company": "Saffron Retail",
+  "location": "Remote",
+  "job_type": "Full-time",
+  "salary": "6-12 LPA",
+  "posted": "November 08, 2026",
+  "tags": [],
+  "description": [
+   {
+    "type": "p",
+    "text": "Saffron Retail is hiring! You will build reliable batch and streaming pipelines and model data for analytics teams."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Open to graduates",
+     "Strong knowledge of SQL",
+     "Hands-on experience with Apache Spark",
+     "Strong knowledge of Python",
+     "Hands-on experience with ETL"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Experience with Apache Kafka is a plus."
+   },
+   {
+    "type": "h3",
+    "text": "Nice to have"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with AWS",
+     "Familiarity with dbt",
+     "Familiarity with Snowflake"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "title": "Site Reliability Engineer",
+  "company": "Arcadia Games",
+  "location": "Mumbai",
+  "job_type": "Full-time",
+  "salary": null,
+  "posted": "2026-11-25",
+  "tags": [
+   "Terraform",
+   "Docker",
+   "Linux",
+   "k8s",
+   "CI/CD"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Arcadia Games is hiring! You will automate infrastructure with Terraform and automate infrastructure with Terraform."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "1+ years of professional experience",
+     "Strong knowledge of Terraform",
+     "Hands-on experience with Docker",
+     "Strong knowledge of Linux",
+     "Hands-on experience with Kubernetes",
+     "Strong knowledge of CI/CD"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Nice to have"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with AWS",
+     "Familiarity with Prometheus",
+     "Familiarity with Grafana",
+     "Familiarity with Ansible"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "title": "Machine Learning Engineer",
+  "company": "Helix Bio",
+  "location": "New York",
+  "job_type": "Full-time",
+  "salary": "$104k - $134k per year",
+  "posted": "November 24, 2026",
+  "tags": [
+   "machine learning",
+   "sklearn",
+   "SQL",
+   "PyTorch",
+   "Python"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Helix Bio is hiring! You will design experiments and evaluate models and design experiments and evaluate models."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "2+ years of professional experience",
+     "Strong knowledge of Machine Learning",
+     "Hands-on experience with scikit-learn",
+     "Strong knowledge of SQL",
+     "Hands-on experience with PyTorch",
+     "Strong knowledge of Python"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Preferred"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with MLOps",
+     "Familiarity with Hugging Face",
+     "Familiarity with Docker"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "title": "Business Intelligence Analyst",
+  "company": "GreenGrid Energy",
+  "location": "Chennai",
+  "job_type": "Full-time",
+  "salary": "9-18 LPA",
+  "posted": "2026-11-12",
+  "tags": [
+   "Excel",
+   "Tableau",
+   "SQL",
+   "Data Analysis"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "GreenGrid Energy is hiring! You will answer product questions with data and answer product questions with data."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "1+ years of professional experience",
+     "Strong knowledge of Excel",
+     "Hands-on experience with Tableau",
+     "Strong knowledge of SQL",
+     "Hands-on experience with Data Analysis"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Preferred"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Power BI"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "title": "Java Backend Developer",
+  "company": "Kite Mobility",
+  "location": "Toronto",
+  "job_type": "Full-time",
+  "salary": "$104k - $134k per year",
+  "posted": "2026-11-03",
+  "tags": [
+   "MySQL",
+   "Microservices",
+   "Java",
+   "Spring Boot"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Kite Mobility is hiring! You will build high-throughput payment services and build high-throughput payment services."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "2+ years of professional experience",
+     "Strong knowledge of MySQL",
+     "Hands-on experience with Microservices",
+     "Strong knowledge of Java",
+     "Hands-on experience with Spring Boot"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Preferred"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Apache Kafka",
+     "Familiarity with Docker",
+     "Familiarity with Kubernetes",
+     "Familiarity with AWS"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "title": "Android Developer",
+  "company": "Northwind Labs",
+  "location": "Remote",
+  "job_type": "Full-time",
+  "salary": "EUR 71,000 - 86,000 a year",
+  "posted": "2026-10-22",
+  "tags": [
+   "REST API",
+   "Android",
+   "Kotlin"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Northwind Labs is hiring! You will improve app performance and stability and improve app performance and stability."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "3+ years of professional experience",
+     "Strong knowledge of REST API",
+     "Hands-on experience with Android",
+     "Strong knowledge of Kotlin"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Nice to have"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Java"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "title": "QA Automation Engineer",
+  "company": "Cobalt Systems",
+  "location": "New York",
+  "job_type": "Full-time",
+  "salary": "$80k - $110k per year",
+  "posted": "2026-11-03",
+  "tags": [
+   "Selenium",
+   "Test Automation",
+   "CI/CD",
+   "Python"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Cobalt Systems is hiring! You will build our automated test suites and work with developers to prevent regressions."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Open to graduates",
+     "Strong knowledge of Selenium",
+     "Hands-on experience with Test Automation",
+     "Strong knowledge of CI/CD",
+     "Hands-on experience with Python"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Nice to have"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Playwright",
+     "Familiarity with Postman"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "title": "Platform Engineer (Go)",
+  "company": "GreenGrid Energy",
+  "location": "Pune",
+  "job_type": "Full-time",
+  "salary": null,
+  "posted": "2026-11-07",
+  "tags": [
+   "Microservices",
+   "Docker",
+   "PostgreSQL",
+   "Golang"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "GreenGrid Energy is hiring! You will design APIs used by other teams and build low-latency services in Go."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "3+ years of professional experience",
+     "Strong knowledge of Microservices",
+     "Hands-on experience with Docker",
+     "Strong knowledge of PostgreSQL",
+     "Hands-on experience with Go"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Experience with gRPC is a plus."
+   },
+   {
+    "type": "h3",
+    "text": "Bonus points"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Google Cloud",
+     "Familiarity with Apache Kafka"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "title": "Senior Python Developer",
+  "company": "Quillstack",
+  "location": "London",
+  "job_type": "Part-time",
+  "salary": null,
+  "posted": "2026-11-10",
+  "tags": [],
+  "description": [
+   {
+    "type": "p",
+    "text": "Quillstack is hiring! You will improve query performance on large PostgreSQL tables and design and build REST APIs used by our mobile and web apps."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "4+ years of professional experience",
+     "Strong knowledge of Python",
+     "Hands-on experience with REST API",
+     "Strong knowledge of Django",
+     "Hands-on experience with Git",
+     "Strong knowledge of PostgreSQL"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Nice to have"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with AWS",
+     "Familiarity with Celery",
+     "Familiarity with Docker"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "title": "Senior Frontend Engineer (React)",
+  "company": "Northwind Labs",
+  "location": "Chennai",
+  "job_type": "Full-time",
+  "salary": "26-36 LPA",
+  "posted": "24 days ago",
+  "tags": [],
+  "description": [
+   {
+    "type": "p",
+    "text": "Northwind Labs is hiring! You will work closely with designers in Figma and work closely with designers in Figma."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "6+ years of professional experience",
+     "Strong knowledge of CSS",
+     "Hands-on experience with JavaScript",
+     "Strong knowledge of HTML",
+     "Hands-on experience with React"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Bonus points"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Figma",
+     "Familiarity with Next.js"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "title": "Full Stack Developer",
+  "company": "Lumen Health",
+  "location": "Toronto",
+  "job_type": "Internship",
+  "salary": null,
+  "posted": "2026-11-24",
+  "tags": [
+   "Node",
+   "react",
+   "JavaScript",
+   "MongoDB"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Lumen Health is hiring! You will ship features across the stack and ship features across the stack."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Open to graduates",
+     "Strong knowledge of Node.js",
+     "Hands-on experience with React",
+     "Strong knowledge of JavaScript",
+     "Hands-on experience with MongoDB"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Nice to have"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Docker"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "title": "Senior Data Engineer",
+  "company": "Arcadia Games",
+  "location": "Toronto",
+  "job_type": "Full-time",
+  "salary": "$80k - $110k per year",
+  "posted": "2026-11-04",
+  "tags": [
+   "Apache Airflow",
+   "ETL",
+   "Apache Spark",
+   "Python",
+   "SQL"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Arcadia Games is hiring! You will model data for analytics teams and build reliable batch and streaming pipelines."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Open to graduates",
+     "Strong knowledge of Apache Airflow",
+     "Hands-on experience with ETL",
+     "Strong knowledge of Apache Spark",
+     "Hands-on experience with Python",
+     "Strong knowledge of SQL"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Bonus points"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Apache Kafka",
+     "Familiarity with dbt"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "title": "Site Reliability Engineer",
+  "company": "GreenGrid Energy",
+  "location": "Pune",
+  "job_type": "Full-time",
+  "salary": "10-20 LPA",
+  "posted": "2026-11-02",
+  "tags": [
+   "Terraform",
+   "Docker",
+   "CI/CD",
+   "Linux"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "GreenGrid Energy is hiring! You will automate infrastructure with Terraform and run our Kubernetes platform."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "1+ years of professional experience",
+     "Strong knowledge of Terraform",
+     "Hands-on experience with Docker",
+     "Strong knowledge of CI/CD",
+     "Hands-on experience with Linux"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Bonus points"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Grafana",
+     "Familiarity with Ansible",
+     "Familiarity with Prometheus",
+     "Familiarity with Go",
+     "Familiarity with AWS"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "title": "ML Engineer (NLP)",
+  "company": "Nimbus Cloudworks",
+  "location": "New York",
+  "job_type": "Full-time",
+  "salary": "$116k - $146k per year",
+  "posted": "2026-10-31",
+  "tags": [
+   "SQL",
+   "PyTorch",
+   "sklearn",
+   "Python"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Nimbus Cloudworks is hiring! You will train and deploy models to production and design experiments and evaluate models."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "3+ years of professional experience",
+     "Strong knowledge of SQL",
+     "Hands-on experience with PyTorch",
+     "Strong knowledge of scikit-learn",
+     "Hands-on experience with Python"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Bonus points"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Natural Language Processing",
+     "Familiarity with Hugging Face"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "title": "Senior Product Analyst",
+  "company": "Bluepeak Analytics",
+  "location": "Chennai",
+  "job_type": "Full-time",
+  "salary": "22-27 LPA",
+  "posted": "November 18, 2026",
+  "tags": [
+   "Data Analysis",
+   "Excel",
+   "Tableau",
+   "SQL"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Bluepeak Analytics is hiring! You will answer product questions with data and build dashboards for business teams."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "5+ years of professional experience",
+     "Strong knowledge of Data Analysis",
+     "Hands-on experience with Excel",
+     "Strong knowledge of Tableau",
+     "Hands-on experience with SQL"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Bonus points"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Statistics",
+     "Familiarity with Power BI",
+     "Familiarity with A/B Testing",
+     "Familiarity with Python"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "title": "Senior Java Engineer",
+  "company": "Nimbus Cloudworks",
+  "location": "Berlin",
+  "job_type": "Full-time",
+  "salary": "EUR 64,000 - 79,000 a year",
+  "posted": "36 days ago",
+  "tags": [
+   "Microservices",
+   "Java",
+   "MySQL"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Nimbus Cloudworks is hiring! You will break a monolith into microservices and build high-throughput payment services."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "2+ years of professional experience",
+     "Strong knowledge of Microservices",
+     "Hands-on experience with Java",
+     "Strong knowledge of MySQL"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Bonus points"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Apache Kafka",
+     "Familiarity with AWS",
+     "Familiarity with Docker"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "title": "Senior Android Developer",
+  "company": "Cobalt Systems",
+  "location": "Delhi",
+  "job_type": "Full-time",
+  "salary": "21-29 LPA",
+  "posted": "2026-11-05",
+  "tags": [],
+  "description": [
+   {
+    "type": "p",
+    "text": "Cobalt Systems is hiring! You will build features for an app with 2M users and improve app performance and stability."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "5+ years of professional experience",
+     "Strong knowledge of Android",
+     "Hands-on experience with REST API",
+     "Strong knowledge of Kotlin"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Bonus points"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with CI/CD",
+     "Familiarity with Java",
+     "Familiarity with Firebase"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "title": "SDET",
+  "company": "Bluepeak Analytics",
+  "location": "Remote",
+  "job_type": "Internship",
+  "salary": null,
+  "posted": "2026-12-01",
+  "tags": [
+   "Test Automation",
+   "Python",
+   "CICD",
+   "Selenium"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Bluepeak Analytics is hiring! You will build our automated test suites and work with developers to prevent regressions."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "3+ years of professional experience",
+     "Strong knowledge of Test Automation",
+     "Hands-on experience with Python",
+     "Strong knowledge of CI/CD",
+     "Hands-on experience with Selenium"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Preferred"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Load Testing",
+     "Familiarity with Jenkins"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "title": "Senior Go Backend Engineer",
+  "company": "Helix Bio",
+  "location": "Remote",
+  "job_type": "Full-time",
+  "salary": null,
+  "posted": "November 21, 2026",
+  "tags": [
+   "Microservices",
+   "Docker",
+   "Go",
+   "PostgreSQL"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Helix Bio is hiring! You will design APIs used by other teams and build low-latency services in Go."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "5+ years of professional experience",
+     "Strong knowledge of Microservices",
+     "Hands-on experience with Docker",
+     "Strong knowledge of Go",
+     "Hands-on experience with PostgreSQL"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Bonus points"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with gRPC"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "title": "Python Backend Engineer",
+  "company": "Bluepeak Analytics",
+  "location": "Toronto",
+  "job_type": "Full-time",
+  "salary": "$128k - $158k per year",
+  "posted": "2026-11-14",
+  "tags": [],
+  "description": [
+   {
+    "type": "p",
+    "text": "Bluepeak Analytics is hiring! You will design and build REST APIs used by our mobile and web apps and own services end to end, from design to on-call."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "4+ years of professional experience",
+     "Strong knowledge of Git",
+     "Hands-on experience with REST API",
+     "Strong knowledge of Django",
+     "Hands-on experience with Python",
+     "Strong knowledge of PostgreSQL"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Bonus points"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Redis",
+     "Familiarity with AWS",
+     "Familiarity with Celery",
+     "Familiarity with Docker"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "title": "Frontend Engineer (React)",
+  "company": "GreenGrid Energy",
+  "location": "Berlin",
+  "job_type": "Full-time",
+  "salary": "EUR 71,000 - 86,000 a year",
+  "posted": "November 06, 2026",
+  "tags": [
+   "HTML",
+   "CSS",
+   "Javascript",
+   "ReactJS",
+   "TypeScript"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "GreenGrid Energy is hiring! You will work closely with designers in Figma and turn product ideas into polished features."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "3+ years of professional experience",
+     "Strong knowledge of HTML",
+     "Hands-on experience with CSS",
+     "Strong knowledge of JavaScript",
+     "Hands-on experience with React",
+     "Strong knowledge of TypeScript"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Nice to have"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Jest",
+     "Familiarity with Redux",
+     "Familiarity with Next.js",
+     "Familiarity with Figma"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "title": "Senior Full Stack Engineer (Node/React)",
+  "company": "Orbital Pay",
+  "location": "Berlin",
+  "job_type": "Full-time",
+  "salary": null,
+  "posted": "2026-10-22",
+  "tags": [
+   "ES6",
+   "MongoDB",
+   "Node",
+   "ReactJS"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Orbital Pay is hiring! You will maintain our Node.js APIs and React frontend and ship features across the stack."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "6+ years of professional experience",
+     "Strong knowledge of JavaScript",
+     "Hands-on experience with MongoDB",
+     "Strong knowledge of Node.js",
+     "Hands-on experience with React"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Nice to have"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with TypeScript",
+     "Familiarity with GraphQL",
+     "Familiarity with Docker",
+     "Familiarity with AWS"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "title": "Senior Big Data Engineer",
+  "company": "Lumen Health",
+  "location": "New York",
+  "job_type": "Full-time",
+  "salary": "$140k - $170k per year",
+  "posted": "November 14, 2026",
+  "tags": [],
+  "description": [
+   {
+    "type": "p",
+    "text": "Lumen Health is hiring! You will model data for analytics teams and model data for analytics teams."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "5+ years of professional experience",
+     "Strong knowledge of ETL",
+     "Hands-on experience with Apache Spark",
+     "Strong knowledge of SQL",
+     "Hands-on experience with Apache Airflow"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Bonus points"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Snowflake",
+     "Familiarity with AWS",
+     "Familiarity with Apache Kafka",
+     "Familiarity with dbt"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "title": "Cloud Infrastructure Engineer",
+  "company": "GreenGrid Energy",
+  "location": "Mumbai",
+  "job_type": "Contract",
+  "salary": "18-22 LPA",
+  "posted": "November 11, 2026",
+  "tags": [
+   "Terraform",
+   "Docker",
+   "CI/CD",
+   "k8s",
+   "Linux"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "GreenGrid Energy is hiring! You will automate infrastructure with Terraform and run our Kubernetes platform."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "3+ years of professional experience",
+     "Strong knowledge of Terraform",
+     "Hands-on experience with Docker",
+     "Strong knowledge of CI/CD",
+     "Hands-on experience with Kubernetes",
+     "Strong knowledge of Linux"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Experience with Go is a plus."
+   },
+   {
+    "type": "h3",
+    "text": "Preferred"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Ansible",
+     "Familiarity with Prometheus"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "title": "Machine Learning Engineer",
+  "company": "GreenGrid Energy",
+  "location": "London",
+  "job_type": "Full-time",
+  "salary": "£69,000 - £89,000 per year",
+  "posted": "2026-10-28",
+  "tags": [
+   "Python",
+   "scikit-learn",
+   "SQL",
+   "PyTorch"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "GreenGrid Energy is hiring! You will design experiments and evaluate models and train and deploy models to production."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "3+ years of professional experience",
+     "Strong knowledge of Python",
+     "Hands-on experience with scikit-learn",
+     "Strong knowledge of SQL",
+     "Hands-on experience with PyTorch"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Nice to have"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Docker",
+     "Familiarity with Natural Language Processing",
+     "Familiarity with Hugging Face",
+     "Familiarity with MLOps"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 40,
+  "title": "Data Analyst",
+  "company": "Northwind Labs",
+  "location": "Bengaluru",
+  "job_type": "Full-time",
+  "salary": "18-23 LPA",
+  "posted": "2026-11-16",
+  "tags": [
+   "SQL",
+   "Excel",
+   "Tableau",
+   "Data Analysis"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Northwind Labs is hiring! You will build dashboards for business teams and build dashboards for business teams."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "3+ years of professional experience",
+     "Strong knowledge of SQL",
+     "Hands-on experience with Excel",
+     "Strong knowledge of Tableau",
+     "Hands-on experience with Data Analysis"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Experience with Power BI is a plus."
+   },
+   {
+    "type": "h3",
+    "text": "Preferred"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Statistics",
+     "Familiarity with A/B Testing",
+     "Familiarity with Python"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 41,
+  "title": "Java Backend Developer",
+  "company": "Orbital Pay",
+  "location": "Hyderabad",
+  "job_type": "Full-time",
+  "salary": "20-28 LPA",
+  "posted": "2026-11-12",
+  "tags": [
+   "Spring Boot",
+   "Java",
+   "MySQL",
+   "Microservices"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Orbital Pay is hiring! You will break a monolith into microservices and break a monolith into microservices."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "4+ years of professional experience",
+     "Strong knowledge of Spring Boot",
+     "Hands-on experience with Java",
+     "Strong knowledge of MySQL",
+     "Hands-on experience with Microservices"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Nice to have"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Kubernetes",
+     "Familiarity with AWS",
+     "Familiarity with Apache Kafka",
+     "Familiarity with Docker"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "title": "Mobile Engineer (Android)",
+  "company": "Mosaic Learning",
+  "location": "Delhi",
+  "job_type": "Full-time",
+  "salary": "18-26 LPA",
+  "posted": "October 31, 2026",
+  "tags": [],
+  "description": [
+   {
+    "type": "p",
+    "text": "Mosaic Learning is hiring! You will build features for an app with 2M users and improve app performance and stability."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "4+ years of professional experience",
+     "Strong knowledge of Kotlin",
+     "Hands-on experience with Android",
+     "Strong knowledge of REST API"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Experience with Firebase is a plus."
+   },
+   {
+    "type": "h3",
+    "text": "Nice to have"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with CI/CD",
+     "Familiarity with Java"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "title": "QA Automation Engineer",
+  "company": "Bluepeak Analytics",
+  "location": "Chennai",
+  "job_type": "Contract",
+  "salary": null,
+  "posted": "November 23, 2026",
+  "tags": [],
+  "description": [
+   {
+    "type": "p",
+    "text": "Bluepeak Analytics is hiring! You will work with developers to prevent regressions and work with developers to prevent regressions."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "3+ years of professional experience",
+     "Strong knowledge of Test Automation",
+     "Hands-on experience with Python",
+     "Strong knowledge of CI/CD",
+     "Hands-on experience with Selenium"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Bonus points"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Playwright",
+     "Familiarity with Load Testing",
+     "Familiarity with Postman",
+     "Familiarity with Jenkins"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "title": "Senior Platform Engineer (Go)",
+  "company": "Nimbus Cloudworks",
+  "location": "London",
+  "job_type": "Internship",
+  "salary": "£85,000 - £105,000 per year",
+  "posted": "25 days ago",
+  "tags": [
+   "psql",
+   "Go",
+   "Microservices",
+   "Docker"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Nimbus Cloudworks is hiring! You will design APIs used by other teams and design APIs used by other teams."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "5+ years of professional experience",
+     "Strong knowledge of PostgreSQL",
+     "Hands-on experience with Go",
+     "Strong knowledge of Microservices",
+     "Hands-on experience with Docker"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Bonus points"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with gRPC",
+     "Familiarity with Apache Kafka"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "title": "Senior Python Developer",
+  "company": "Helix Bio",
+  "location": "Delhi",
+  "job_type": "Contract",
+  "salary": null,
+  "posted": "November 29, 2026",
+  "tags": [
+   "REST API",
+   "Python",
+   "Postgres"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Helix Bio is hiring! You will design and build REST APIs used by our mobile and web apps and improve query performance on large PostgreSQL tables."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "1+ years of professional experience",
+     "Strong knowledge of REST API",
+     "Hands-on experience with Python",
+     "Strong knowledge of PostgreSQL"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Experience with Celery is a plus."
+   },
+   {
+    "type": "h3",
+    "text": "Bonus points"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Redis",
+     "Familiarity with Docker"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "title": "Senior Frontend Developer",
+  "company": "Tidewater Logistics",
+  "location": "Delhi",
+  "job_type": "Full-time",
+  "salary": "16-23 LPA",
+  "posted": "November 03, 2026",
+  "tags": [],
+  "description": [
+   {
+    "type": "p",
+    "text": "Tidewater Logistics is hiring! You will build accessible, fast user interfaces and turn product ideas into polished features."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "3+ years of professional experience",
+     "Strong knowledge of CSS",
+     "Hands-on experience with HTML",
+     "Strong knowledge of TypeScript",
+     "Hands-on experience with JavaScript",
+     "Strong knowledge of React"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Preferred"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Figma"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "title": "Full Stack Developer",
+  "company": "Helix Bio",
+  "location": "Bengaluru",
+  "job_type": "Full-time",
+  "salary": "16-21 LPA",
+  "posted": "36 days ago",
+  "tags": [],
+  "description": [
+   {
+    "type": "p",
+    "text": "Helix Bio is hiring! You will ship features across the stack and ship features across the stack."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "3+ years of professional experience",
+     "Strong knowledge of React",
+     "Hands-on experience with JavaScript",
+     "Strong knowledge of MongoDB",
+     "Hands-on experience with Node.js"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Nice to have"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Docker"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "title": "Data Engineer",
+  "company": "Mosaic Learning",
+  "location": "Remote",
+  "job_type": "Full-time",
+  "salary": "16-24 LPA",
+  "posted": "20 days ago",
+  "tags": [
+   "Python",
+   "Apache Spark",
+   "ETL",
+   "Apache Airflow",
+   "SQL"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Mosaic Learning is hiring! You will build reliable batch and streaming pipelines and model data for analytics teams."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "3+ years of professional experience",
+     "Strong knowledge of Python",
+     "Hands-on experience with Apache Spark",
+     "Strong knowledge of ETL",
+     "Hands-on experience with Apache Airflow",
+     "Strong knowledge of SQL"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Preferred"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Apache Kafka",
+     "Familiarity with dbt"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "title": "Site Reliability Engineer",
+  "company": "Quillstack",
+  "location": "London",
+  "job_type": "Full-time",
+  "salary": "£53,000 - £73,000 per year",
+  "posted": "28 days ago",
+  "tags": [
+   "k8s",
+   "Linux",
+   "Docker",
+   "Terraform"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Quillstack is hiring! You will run our Kubernetes platform and automate infrastructure with Terraform."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "1+ years of professional experience",
+     "Strong knowledge of Kubernetes",
+     "Hands-on experience with Linux",
+     "Strong knowledge of Docker",
+     "Hands-on experience with Terraform"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Preferred"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with AWS",
+     "Familiarity with Grafana",
+     "Familiarity with Prometheus",
+     "Familiarity with Go",
+     "Familiarity with Ansible"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 50,
+  "title": "Senior Applied Scientist",
+  "company": "Mosaic Learning",
+  "location": "New York",
+  "job_type": "Full-time",
+  "salary": "$152k - $182k per year",
+  "posted": "2026-11-17",
+  "tags": [],
+  "description": [
+   {
+    "type": "p",
+    "text": "Mosaic Learning is hiring! You will design experiments and evaluate models and design experiments and evaluate models."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "6+ years of professional experience",
+     "Strong knowledge of scikit-learn",
+     "Hands-on experience with PyTorch",
+     "Strong knowledge of Machine Learning",
+     "Hands-on experience with SQL"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Bonus points"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Natural Language Processing"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 51,
+  "title": "Business Intelligence Analyst",
+  "company": "Mosaic Learning",
+  "location": "Remote",
+  "job_type": "Full-time",
+  "salary": "£77,000 - £97,000 per year",
+  "posted": "November 08, 2026",
+  "tags": [
+   "Data Analysis",
+   "Excel",
+   "SQL",
+   "Tableau"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Mosaic Learning is hiring! You will answer product questions with data and build dashboards for business teams."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "4+ years of professional experience",
+     "Strong knowledge of Data Analysis",
+     "Hands-on experience with Excel",
+     "Strong knowledge of SQL",
+     "Hands-on experience with Tableau"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Preferred"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Python"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 52,
+  "title": "Java Backend Developer",
+  "company": "Mosaic Learning",
+  "location": "Remote",
+  "job_type": "Full-time",
+  "salary": null,
+  "posted": "2026-11-14",
+  "tags": [],
+  "description": [
+   {
+    "type": "p",
+    "text": "Mosaic Learning is hiring! You will build high-throughput payment services and break a monolith into microservices."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "4+ years of professional experience",
+     "Strong knowledge of Microservices",
+     "Hands-on experience with Spring Boot",
+     "Strong knowledge of Java",
+     "Hands-on experience with MySQL"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Experience with AWS is a plus."
+   },
+   {
+    "type": "h3",
+    "text": "Bonus points"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Apache Kafka"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 53,
+  "title": "Mobile Engineer (Android)",
+  "company": "Cobalt Systems",
+  "location": "Bengaluru",
+  "job_type": "Full-time",
+  "salary": "16-23 LPA",
+  "posted": "2026-11-05",
+  "tags": [
+   "Kotlin",
+   "REST API",
+   "Android"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Cobalt Systems is hiring! You will improve app performance and stability and improve app performance and stability."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "3+ years of professional experience",
+     "Strong knowledge of Kotlin",
+     "Hands-on experience with REST API",
+     "Strong knowledge of Android"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Preferred"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with CI/CD",
+     "Familiarity with Firebase",
+     "Familiarity with Java"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 54,
+  "title": "QA Automation Engineer",
+  "company": "Quillstack",
+  "location": "Berlin",
+  "job_type": "Part-time",
+  "salary": "EUR 57,000 - 72,000 a year",
+  "posted": "November 18, 2026",
+  "tags": [
+   "Selenium",
+   "Python",
+   "Test Automation"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Quillstack is hiring! You will work with developers to prevent regressions and build our automated test suites."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "1+ years of professional experience",
+     "Strong knowledge of Selenium",
+     "Hands-on experience with Python",
+     "Strong knowledge of Test Automation"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Preferred"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Load Testing"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 55,
+  "title": "Senior Platform Engineer (Go)",
+  "company": "Orbital Pay",
+  "location": "Hyderabad",
+  "job_type": "Full-time",
+  "salary": "21-25 LPA",
+  "posted": "October 31, 2026",
+  "tags": [
+   "Microservices",
+   "Docker",
+   "Golang"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Orbital Pay is hiring! You will design APIs used by other teams and build low-latency services in Go."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "5+ years of professional experience",
+     "Strong knowledge of Microservices",
+     "Hands-on experience with Docker",
+     "Strong knowledge of Go"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Preferred"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with gRPC"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 56,
+  "title": "Python Backend Engineer",
+  "company": "Bluepeak Analytics",
+  "location": "Chennai",
+  "job_type": "Internship",
+  "salary": "9-19 LPA",
+  "posted": "23 days ago",
+  "tags": [],
+  "description": [
+   {
+    "type": "p",
+    "text": "Bluepeak Analytics is hiring! You will design and build REST APIs used by our mobile and web apps and own services end to end, from design to on-call."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Open to graduates",
+     "Strong knowledge of REST API",
+     "Hands-on experience with Python",
+     "Strong knowledge of Django"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Preferred"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with AWS",
+     "Familiarity with Redis",
+     "Familiarity with Celery",
+     "Familiarity with Docker"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 57,
+  "title": "React Developer",
+  "company": "Saffron Retail",
+  "location": "Chennai",
+  "job_type": "Full-time",
+  "salary": "10-15 LPA",
+  "posted": "6 days ago",
+  "tags": [
+   "TS",
+   "react",
+   "HTML",
+   "ES6"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Saffron Retail is hiring! You will turn product ideas into polished features and work closely with designers in Figma."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "1+ years of professional experience",
+     "Strong knowledge of TypeScript",
+     "Hands-on experience with React",
+     "Strong knowledge of HTML",
+     "Hands-on experience with JavaScript"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Preferred"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Next.js"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 58,
+  "title": "Full Stack Engineer (Node/React)",
+  "company": "Saffron Retail",
+  "location": "Remote",
+  "job_type": "Part-time",
+  "salary": null,
+  "posted": "November 08, 2026",
+  "tags": [
+   "MongoDB",
+   "JavaScript",
+   "Node.js"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Saffron Retail is hiring! You will maintain our Node.js APIs and React frontend and maintain our Node.js APIs and React frontend."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "3+ years of professional experience",
+     "Strong knowledge of MongoDB",
+     "Hands-on experience with JavaScript",
+     "Strong knowledge of Node.js"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Preferred"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with AWS",
+     "Familiarity with Docker",
+     "Familiarity with TypeScript",
+     "Familiarity with GraphQL"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 59,
+  "title": "Senior Data Engineer",
+  "company": "Bluepeak Analytics",
+  "location": "Chennai",
+  "job_type": "Full-time",
+  "salary": "7-11 LPA",
+  "posted": "November 16, 2026",
+  "tags": [],
+  "description": [
+   {
+    "type": "p",
+    "text": "Bluepeak Analytics is hiring! You will build reliable batch and streaming pipelines and model data for analytics teams."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Open to graduates",
+     "Strong knowledge of SQL",
+     "Hands-on experience with Apache Spark",
+     "Strong knowledge of Apache Airflow",
+     "Hands-on experience with ETL",
+     "Strong knowledge of Python"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Bonus points"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with AWS"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 60,
+  "title": "Site Reliability Engineer",
+  "company": "Bluepeak Analytics",
+  "location": "London",
+  "job_type": "Full-time",
+  "salary": "£77,000 - £97,000 per year",
+  "posted": "October 24, 2026",
+  "tags": [
+   "CICD",
+   "Linux",
+   "Kubernetes",
+   "Docker"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Bluepeak Analytics is hiring! You will automate infrastructure with Terraform and improve deployment pipelines and observability."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "4+ years of professional experience",
+     "Strong knowledge of CI/CD",
+     "Hands-on experience with Linux",
+     "Strong knowledge of Kubernetes",
+     "Hands-on experience with Docker"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Bonus points"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Grafana"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 61,
+  "title": "Applied Scientist",
+  "company": "Helix Bio",
+  "location": "Chennai",
+  "job_type": "Full-time",
+  "salary": "13-18 LPA",
+  "posted": "November 10, 2026",
+  "tags": [
+   "Python",
+   "PyTorch",
+   "sklearn",
+   "machine learning",
+   "SQL"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Helix Bio is hiring! You will train and deploy models to production and train and deploy models to production."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "2+ years of professional experience",
+     "Strong knowledge of Python",
+     "Hands-on experience with PyTorch",
+     "Strong knowledge of scikit-learn",
+     "Hands-on experience with Machine Learning",
+     "Strong knowledge of SQL"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Preferred"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Natural Language Processing",
+     "Familiarity with MLOps"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 62,
+  "title": "Product Analyst",
+  "company": "Quillstack",
+  "location": "Berlin",
+  "job_type": "Full-time",
+  "salary": "EUR 64,000 - 79,000 a year",
+  "posted": "November 12, 2026",
+  "tags": [],
+  "description": [
+   {
+    "type": "p",
+    "text": "Quillstack is hiring! You will build dashboards for business teams and answer product questions with data."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "2+ years of professional experience",
+     "Strong knowledge of Excel",
+     "Hands-on experience with SQL",
+     "Strong knowledge of Data Analysis",
+     "Hands-on experience with Tableau"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Preferred"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Python",
+     "Familiarity with Power BI",
+     "Familiarity with Statistics",
+     "Familiarity with A/B Testing"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 63,
+  "title": "Senior Java Engineer",
+  "company": "Northwind Labs",
+  "location": "Chennai",
+  "job_type": "Internship",
+  "salary": "25-35 LPA",
+  "posted": "7 days ago",
+  "tags": [],
+  "description": [
+   {
+    "type": "p",
+    "text": "Northwind Labs is hiring! You will break a monolith into microservices and break a monolith into microservices."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "5+ years of professional experience",
+     "Strong knowledge of MySQL",
+     "Hands-on experience with Microservices",
+     "Strong knowledge of Spring Boot",
+     "Hands-on experience with Java"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Nice to have"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Docker",
+     "Familiarity with AWS"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 64,
+  "title": "Android Developer",
+  "company": "Saffron Retail",
+  "location": "London",
+  "job_type": "Full-time",
+  "salary": "£77,000 - £97,000 per year",
+  "posted": "2026-11-30",
+  "tags": [
+   "Android",
+   "REST API",
+   "Kotlin"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Saffron Retail is hiring! You will improve app performance and stability and build features for an app with 2M users."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "4+ years of professional experience",
+     "Strong knowledge of Android",
+     "Hands-on experience with REST API",
+     "Strong knowledge of Kotlin"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Experience with Java is a plus."
+   },
+   {
+    "type": "h3",
+    "text": "Bonus points"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Firebase"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 65,
+  "title": "Senior QA Automation Engineer",
+  "company": "Lumen Health",
+  "location": "New York",
+  "job_type": "Internship",
+  "salary": "$140k - $170k per year",
+  "posted": "18 days ago",
+  "tags": [
+   "CI/CD",
+   "Selenium",
+   "Test Automation",
+   "Python"
+  ],
+  "description": [
+   {
+    "type": "p",
+    "text": "Lumen Health is hiring! You will build our automated test suites and build our automated test suites."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "5+ years of professional experience",
+     "Strong knowledge of CI/CD",
+     "Hands-on experience with Selenium",
+     "Strong knowledge of Test Automation",
+     "Hands-on experience with Python"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Bonus points"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Load Testing"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 66,
+  "title": "Senior Go Backend Engineer",
+  "company": "Tidewater Logistics",
+  "location": "Pune",
+  "job_type": "Internship",
+  "salary": "24-32 LPA",
+  "posted": "2026-10-28",
+  "tags": [],
+  "description": [
+   {
+    "type": "p",
+    "text": "Tidewater Logistics is hiring! You will build low-latency services in Go and design APIs used by other teams."
+   },
+   {
+    "type": "h3",
+    "text": "Requirements"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "6+ years of professional experience",
+     "Strong knowledge of Microservices",
+     "Hands-on experience with PostgreSQL",
+     "Strong knowledge of Go",
+     "Hands-on experience with Docker"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Nice to have"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Familiarity with Kubernetes",
+     "Familiarity with Apache Kafka",
+     "Familiarity with gRPC",
+     "Familiarity with Google Cloud"
+    ]
+   },
+   {
+    "type": "h3",
+    "text": "Benefits"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Health insurance",
+     "Learning budget for courses (e.g. Excel, AWS)",
+     "Flexible hours"
+    ]
+   }
+  ]
+ }
+]
