@@ -15,7 +15,7 @@ results, and export everything as CSV or JSON.
 You need Docker (Docker Desktop on Windows/Mac). From a terminal:
 
 ```bash
-git clone <repo-url> job-matcher && cd job-matcher
+git clone https://github.com/sidhantmkumar/job-matcher.git && cd job-matcher
 cp .env.example .env
 docker compose up --build
 ```
