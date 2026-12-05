@@ -1,14 +1,233 @@
-# Job–Candidate Matching Platform
+<h1 align="center">Job Matcher</h1>
 
-Crawls job postings, reads resume PDFs (OCR for scanned ones) and matches every candidate to every
-job with a **0–100 score you can explain**: which skills match, which are missing, and why.
-Crawling, parsing and matching run as background tasks; you watch their progress live, browse the
-results, and export everything as CSV or JSON.
+<p align="center">
+  <strong>A Job–Candidate Matching Platform with explainable scores</strong>
+</p>
 
-**Stack:** Python 3.12, FastAPI, SQLAlchemy, PostgreSQL, a database-backed task queue, Playwright
-(headless Chromium), PyMuPDF + Tesseract OCR, and a plain HTML/JS UI served by nginx.
+<p align="center">
+Crawls job postings from a <strong>static</strong> and a <strong>JavaScript</strong> job site, reads resume PDFs
+(with <strong>OCR</strong> for scanned ones), and scores every candidate against every job from 0 to 100,
+showing <strong>which skills match, which are missing, and why</strong>.
+</p>
+
+<p align="center">
+<a href="https://github.com/sidhantmkumar/job-matcher/actions/workflows/ci.yml"><img src="https://github.com/sidhantmkumar/job-matcher/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+<img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white" alt="Python 3.12">
+<img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" alt="FastAPI">
+<img src="https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/Docker_Compose-2496ED?logo=docker&logoColor=white" alt="Docker Compose">
+<img src="https://img.shields.io/badge/Playwright-Chromium-2EAD33?logo=playwright&logoColor=white" alt="Playwright">
+<img src="https://img.shields.io/badge/OCR-Tesseract-555555" alt="Tesseract OCR">
+<img src="https://img.shields.io/badge/tests-176_passing-brightgreen" alt="176 tests">
+</p>
+
+<p align="center">
+<a href="#getting-started"><img src="https://img.shields.io/badge/Run_it-3_commands-14b8a6?style=for-the-badge" alt="Run it"></a>
+<a href="docs/DECISIONS.md"><img src="https://img.shields.io/badge/Design_Decisions-Read-black?style=for-the-badge" alt="Design decisions"></a>
+<a href="eval/REPORT.md"><img src="https://img.shields.io/badge/Evaluation-Report-blue?style=for-the-badge" alt="Evaluation report"></a>
+<!-- Demo video: when it is uploaded, replace VIDEO-LINK and remove the comment markers around the next line.
+<a href="VIDEO-LINK"><img src="https://img.shields.io/badge/Watch_Demo-Video-red?style=for-the-badge" alt="Demo video"></a>
+-->
+</p>
 
 ---
+
+# Application Preview
+
+The screenshots follow one candidate, **Anamika Terry**, through the app. Her resume is a **scanned
+image** with no text in the PDF, so everything below was read with OCR.
+
+### 1. Sign up as a candidate
+If a recruiter already uploaded your resume, signing up with the same email links the account to that
+profile. Otherwise you start by uploading your own resume.
+
+<p align="center"><img src="assets/candidate_signup.png" width="70%" alt="Candidate sign-up form"></p>
+
+### 2. Your profile, parsed from your resume
+Title, city, contact details, years of experience, normalised skills, education and summary. The
+**OCR** tag shows the resume was scanned.
+
+<p align="center"><img src="assets/candidate_profile.png" width="85%" alt="Candidate profile parsed from a scanned resume"></p>
+
+### 3. Your best-fit jobs, with the reason for every score
+Matched skills, missing skills, the points for each part, and a one-line explanation built from the
+same numbers. The weight sliders let you try other weightings without saving anything.
+
+<p align="center"><img src="assets/candidate_matches.png" width="85%" alt="The candidate's best-fit jobs with explanations"></p>
+
+### 4. Browse every job
+Search by text, skill (normalised, so "k8s" finds Kubernetes), city and remote. Salaries, dates and
+skills are normalised from the crawled ads.
+
+<p align="center"><img src="assets/candidate_jobs.png" width="85%" alt="Searchable job list"></p>
+<p align="center"><img src="assets/candidate_job_detail.png" width="85%" alt="Job detail with required and nice-to-have skills"></p>
+
+### 5. Update your resume (and bad files fail with a clear message)
+A new PDF becomes a new version and your matches are re-scored. A broken file is rejected with the reason.
+
+<p align="center"><img src="assets/candidate_upload_rejected.png" width="85%" alt="A non-PDF file rejected with a clear reason"></p>
+
+### 6. Your resume history, and deleting your data
+Every version stays in your history and can be made current again. "Delete my account" removes your
+login, profile, resumes and matches.
+
+<p align="center"><img src="assets/candidate_history.png" width="85%" alt="Resume history and delete my data"></p>
+
+### Behind the scenes
+Recruiters and admins also crawl job sites, upload resumes in bulk, see each job's best-fit candidates
+and export CSV/JSON (see [Getting Started](#getting-started)). Every feature is a documented REST
+endpoint:
+
+<p align="center"><img src="assets/swagger.png" width="85%" alt="Swagger API docs"></p>
+
+### DevBoard: the JavaScript job site we crawl
+
+<p align="center"><img src="assets/devboard.png" width="85%" alt="DevBoard demo job board"></p>
+
+All people and companies in these screenshots are fake (generated with Faker and our own templates).
+
+---
+
+## Table of Contents
+
+- [Overview](#overview)
+- [Core Capabilities](#core-capabilities)
+- [System Architecture](#system-architecture)
+- [Processing Pipeline](#processing-pipeline)
+- [Getting Started](#getting-started)
+- [What's Done and What's Not](#whats-done-and-whats-not)
+- [How Matching Works](#how-matching-works)
+- [Hand Check: 5 Candidates' Top 3 Jobs](#hand-check-5-candidates-top-3-jobs)
+- [Evaluation](#evaluation)
+- [Design Decisions](#design-decisions)
+- [Privacy and Security](#privacy-and-security)
+- [Known Limitations](#known-limitations)
+- [Technology Stack](#technology-stack)
+- [Running Tests and Tools](#running-tests-and-tools)
+- [Repository Structure](#repository-structure)
+- [Possible Next Steps](#possible-next-steps)
+- [Documentation](#documentation)
+- [Time Spent](#time-spent)
+- [Author](#author)
+
+---
+
+# Overview
+
+**The problem.** A recruiter has job postings spread across websites and a pile of resumes, some of
+them scanned. Matching them by hand is slow, and keyword-search tools give a number without saying why.
+
+**What this does.**
+1. **Collects jobs:** a polite crawler (robots.txt, rate limits, domain allow-list) reads a static job site and a JavaScript-rendered one.
+2. **Reads resumes:** PDFs are validated and parsed into name, contact, title, skills, years, education and summary. Two-column layouts and tables are handled, and scanned PDFs go through OCR.
+3. **Normalises skills:** "JS", "ReactJS", "k8s" and "Postgres" become JavaScript, React, Kubernetes and PostgreSQL, through our own ~200-skill taxonomy.
+4. **Scores every candidate against every job** from 0 to 100, and explains each score skill by skill.
+5. **Shows and exports the results:** a web UI, a REST API with OpenAPI docs, and CSV/JSON exports.
+
+Crawling, parsing and matching all run as **background tasks** with live progress and logs, so nothing blocks.
+
+**No AI model makes the decisions.** Matching is a transparent formula over normalised skills, so every
+point of every score can be traced back to a rule. How AI tools were used to *build* the project is in
+[`AI_USAGE.md`](AI_USAGE.md).
+
+---
+
+# Core Capabilities
+
+<table>
+<tr>
+<td width="50%">
+
+### Polite crawler, static and dynamic
+Breadth-first with depth and page limits, URL normalisation, robots.txt (RFC 9309), per-domain rate
+limit, retries with backoff and `Retry-After`. Plain HTTP by default; headless Chromium only when a page
+needs JavaScript, detected automatically.
+
+</td>
+<td width="50%">
+
+### Resume parsing with OCR
+Upload one or many PDFs (≤ 20 MB). Real-PDF check, clear errors for encrypted or damaged files,
+reading order for two-column layouts, table rows, and Tesseract OCR for scanned resumes.
+
+</td>
+</tr>
+<tr>
+<td>
+
+### Skill normalisation
+Synonyms, spellings and typos map to one skill. Ambiguous words (Go, R, Excel, Spring) only count in
+the right context. Implications such as Django → Python give partial credit.
+
+</td>
+<td>
+
+### Explainable scoring
+`70 required + 15 nice-to-have + 10 experience + 5 location`. Every match shows matched and missing
+skills and a sentence built from the same numbers, so the explanation can never disagree with the score.
+
+</td>
+</tr>
+<tr>
+<td>
+
+### Background tasks
+A database-backed queue with an atomic claim. Queued → running → completed / failed / cancelled, with
+progress, timestamped logs, cancel, and recovery of crashed tasks.
+
+</td>
+<td>
+
+### Privacy by default
+Encrypted email and phone, masked logs and exports, three roles, an audit log, a right-to-be-forgotten
+delete, and a retention purge for raw PDFs.
+
+</td>
+</tr>
+</table>
+
+---
+
+# System Architecture
+
+`docker compose up` starts five containers:
+
+```mermaid
+graph LR
+    U["Browser"] -->|":3000"| UI["ui<br/>nginx: HTML/JS + /api proxy"]
+    UI -->|"/api/*"| API["api<br/>FastAPI"]
+    U -.->|":8000/docs"| API
+    API --> DB[("db<br/>PostgreSQL 16")]
+    W["worker<br/>crawl · parse · OCR · match"] --> DB
+    W -->|"HTTP / headless Chromium"| MS["mock-site<br/>DevBoard (nginx :8080)"]
+    W -->|"HTTP"| EXT["realpython.github.io<br/>Fake Python Jobs"]
+```
+
+- **`api` and `worker` share one image** and talk only through the database: the API writes a task row, and the worker claims it with `UPDATE ... WHERE status='queued'`.
+- **The UI and the API share one origin:** nginx serves the UI and forwards `/api/` to the API, so there's no CORS setup and the login token never goes to another host.
+
+---
+
+# Processing Pipeline
+
+```mermaid
+flowchart TD
+    A["Crawl task<br/>(static or JavaScript site)"] --> B["Site extractor<br/>title, company, location, salary, dates, description"]
+    B --> C["Validate + normalise<br/>(Pydantic, de-duplicate by fingerprint)"]
+    C --> D["Skills from the ad<br/>required / nice-to-have / min. years"]
+    R["Resume upload"] --> S["Validate PDF<br/>(size, magic bytes, encrypted, damaged)"]
+    S --> T["Text with layout<br/>or OCR if scanned"]
+    T --> V["Parse fields + skills"]
+    D --> M["Match task<br/>score every changed pair"]
+    V --> M
+    M --> O["Top 10 per candidate / per job<br/>UI · REST API · CSV/JSON export"]
+```
+
+Matching runs automatically after every crawl and upload, and only re-scores what changed.
+
+---
+
+# Getting Started
 
 ## Setup (3 commands)
 
@@ -37,8 +256,8 @@ recruiter `recruiter@example.com` / `recruiter123`. Candidates sign up on the lo
 > `.env.example`). Changing them later makes stored contact details unreadable. With the demo keys, the
 > API log says so at start-up (`PII_ENCRYPTION_KEY is not a valid Fernet key ...`).
 
-### Try it (the demo path)
-1. **Tasks → New crawl:**
+## Try it (the demo path)
+1. **Tasks → Start a crawl:**
    - Static site: seed `https://realpython.github.io/fake-jobs/` (needs internet), max depth 1, **max pages 120** (the form's default of 30 stops before all 100 jobs).
    - Dynamic site: seed `http://mock-site/` with **max depth 6** and **max pages 120**. Its job list is paginated, and each "next page" is one level deeper.
 
@@ -49,9 +268,19 @@ recruiter `recruiter@example.com` / `recruiter123`. Candidates sign up on the lo
 
 Matching runs automatically after every crawl and upload: you never start it by hand.
 
+## Useful Docker commands
+
+| Command | What it does |
+|---|---|
+| `docker compose up -d --build` | Build if needed and start everything in the background |
+| `docker compose ps` | Show the 5 services and their state |
+| `docker compose logs -f api worker` | Follow the API and worker logs |
+| `docker compose down` | Stop everything, keep the data |
+| `docker compose down -v` | Stop everything and **delete** the data (database + uploads) |
+
 ---
 
-## What's done and what's not
+# What's Done and What's Not
 
 ### Done (everything the brief marks "Must", plus extras)
 | Brief | Where |
@@ -72,6 +301,7 @@ Matching runs automatically after every crawl and upload: you never start it by 
 - adjustable scoring weights in the UI (sliders, scored on the fly)
 - automatic re-matching when jobs or resumes change, with ▲/▼ score changes
 - resuming a stopped or crashed crawl (checkpoint + heartbeat)
+- a CI pipeline (GitHub Actions: tests, the evaluation gate and a Docker build on every push)
 
 **Our own extras:**
 - login with admin / recruiter / candidate roles
@@ -82,13 +312,13 @@ Matching runs automatically after every crawl and upload: you never start it by 
 
 ### Not done
 - **Semantic matching with embeddings** ("Could"). Left out on purpose: scores must stay explainable skill by skill, and it would need a model download. See [design decisions](#design-decisions).
-- **CI pipeline** ("Could"): planned as a GitHub Actions file.
 - **Database migrations:** tables are created with `create_all`. Fine for a new schema; a real deployment would use Alembic.
 - **Skill levels:** "5 years of Python" and "used Python once" count the same.
+- **Hosting online:** it runs locally with Docker Compose, as the brief asks. It isn't deployed to a public server.
 
 ---
 
-## How matching works
+# How Matching Works
 
 Each candidate × job pair gets four "fits" from 0 to 1:
 
@@ -119,7 +349,7 @@ How skills are found in a job ad: the text is read line by line.
 
 ---
 
-## Hand check: 5 candidates' top 3 jobs
+# Hand Check: 5 Candidates' Top 3 Jobs
 
 One candidate per resume layout, plus the hardest case (a junior). Data: `samples/match_table.md`,
 166 jobs. Judged by reading each resume and each job ad.
@@ -135,15 +365,15 @@ One candidate per resume layout, plus the hardest case (a junior). Data: `sample
 **Conclusion:** 4 of 5 are clearly right, and 1 is the right kind of job at the wrong seniority. The
 weak spot is the experience part. It's only 10 points, and for a junior it can't tell "a bit short"
 from "far too junior". A possible next step (not done, to avoid tuning to five examples) would be a
-stronger penalty when years are far below the minimum. The [evaluation](#evaluation-make-eval)
-found the same thing.
+stronger penalty when years are far below the minimum. The [evaluation](#evaluation) found the same thing.
 
 ---
 
-## Evaluation (`make eval`)
+# Evaluation
 
 `python scripts/eval.py` (or `make eval`) runs offline in ~3 seconds, using the same functions as the
-app. Full report: [`eval/REPORT.md`](eval/REPORT.md). What each number means: [`eval/README.md`](eval/README.md).
+app. It also runs in CI and fails the build if a metric drops below its minimum. Full report:
+[`eval/REPORT.md`](eval/REPORT.md). What each number means: [`eval/README.md`](eval/README.md).
 
 | What | Result |
 |---|---|
@@ -162,10 +392,10 @@ metrics for extraction and ranking.
 
 ---
 
-## Design decisions
+# Design Decisions
 
-Every decision, with the alternatives and trade-offs, is in [`docs/DECISIONS.md`](docs/DECISIONS.md)
-(steps 1–13). The main ones:
+Every decision, with the alternatives and trade-offs, is in [`docs/DECISIONS.md`](docs/DECISIONS.md).
+The main ones:
 
 | Decision | Why | Main alternative |
 |---|---|---|
@@ -183,7 +413,7 @@ Every decision, with the alternatives and trade-offs, is in [`docs/DECISIONS.md`
 
 ---
 
-## Privacy and security
+# Privacy and Security
 
 The resumes contain personal data, so we treat it carefully even though all the sample people are
 fake.
@@ -207,7 +437,7 @@ fake.
 
 ---
 
-## Known limitations
+# Known Limitations
 
 - **The data is mostly generated.** Our resumes are machine-made, a best case for a rule-based parser; real resumes with unusual layouts will parse worse. Fake Python Jobs descriptions are filler text, so most of those jobs have no skills, and they correctly score low.
 - **Experience is a weak signal.** It's only 10 points, and juniors get 0 for any job with a minimum (see the hand check).
@@ -216,6 +446,7 @@ fake.
 - **Crawl depth counts pagination too.** A paginated site needs `max_depth` of at least its number of list pages.
 - **Scale.** The database-polling queue suits a few workers, not hundreds. Scoring every pair in Python is fine for thousands of pairs, but millions would need pre-filtering. Search uses `LIKE`, with no full-text index.
 - **No migrations.** Tables are created with `create_all`.
+- **No email verification at sign-up.** A candidate account is linked to an uploaded resume by matching the email, but the app doesn't check that the person owns that email. Someone who knows a candidate's email could sign up first and see that profile. A real deployment needs a verification link or an invite from the recruiter.
 - **The login-lockout counter is in memory, per process.** It resets on restart.
 - **The login token is kept in `sessionStorage`.** Page scripts could read it; the CSP and the no-`innerHTML` rule are what protect it.
 - **Task history keeps upload file names.** After a candidate is deleted, old resume-task logs can still show the original file name, which often contains the person's name.
@@ -224,7 +455,23 @@ fake.
 
 ---
 
-## Running tests and tools
+# Technology Stack
+
+| Layer | Technologies |
+|---|---|
+| Backend API | Python 3.12, FastAPI, Pydantic, SQLAlchemy |
+| Database | PostgreSQL 16 (Docker), SQLite (local without Docker) |
+| Background work | Database-backed task queue + worker process |
+| Crawling | httpx, BeautifulSoup, Playwright (headless Chromium) |
+| Resumes | PyMuPDF, Tesseract OCR |
+| Security | Fernet encryption, HMAC, JWT, scrypt |
+| Frontend | Plain HTML + ES modules, served by nginx |
+| Infrastructure | Docker Compose (5 services), GitHub Actions CI |
+| Docs | OpenAPI / Swagger |
+
+---
+
+# Running Tests and Tools
 
 Repo root, with Python 3.12 (Windows: use `.venv\Scripts\python.exe`):
 
@@ -239,26 +486,75 @@ python scripts/export_samples.py                     # regenerate samples/ (stac
 API (`uvicorn app.main:app --app-dir backend`), the worker (`PYTHONPATH=backend python -m app.worker`)
 and the UI (`python scripts/dev_ui.py`, port 3000).
 
-## Project layout
+---
 
+# Repository Structure
+
+```text
+job-matcher/
+├── backend/
+│   ├── app/
+│   │   ├── routers/          REST endpoints (auth, tasks, resumes, jobs, candidates, me, export, admin)
+│   │   ├── tasks/            database task queue, task context (progress, logs)
+│   │   ├── crawler/          breadth-first crawler, robots.txt, rate limits, headless browser
+│   │   ├── extractors/sites/ one file per job site
+│   │   ├── resumes/          upload validation, PDF text + OCR, field parser
+│   │   ├── skills/           taxonomy.toml + normaliser + job-ad skill extraction
+│   │   ├── matching/         score_match() and the match task
+│   │   ├── crypto.py         encryption, lookup hash, masking
+│   │   └── worker.py         the background worker
+│   ├── tests/                176 offline tests with saved HTML and PDF fixtures
+│   └── Dockerfile
+├── ui/public/                plain HTML/JS UI (nginx on :3000)
+├── mock_site/public/         DevBoard, the JavaScript job board (nginx on :8080)
+├── scripts/                  eval.py, export_samples.py, data generators, dev UI server
+├── eval/                     labelled data and the evaluation report
+├── samples/                  sample resumes and exported outputs
+├── docs/DECISIONS.md         every decision: what, why, alternatives, what was verified
+├── assets/                   README screenshots
+├── .github/workflows/ci.yml  tests + evaluation + Docker build on every push
+├── docker-compose.yml
+└── .env.example
 ```
-backend/app/     FastAPI app: routers/, tasks/ (queue), crawler/, extractors/sites/, resumes/,
-                 skills/ (taxonomy.toml), matching/, schemas.py, models.py, crypto.py
-backend/tests/   176 offline tests with saved HTML and PDF fixtures
-ui/public/       plain HTML/JS UI (nginx on :3000)
-mock_site/       DevBoard, the JavaScript job board (nginx on :8080)
-scripts/         eval.py, export_samples.py, data generators, dev UI server
-eval/            labelled data and the evaluation report
-samples/         sample resumes and exported outputs
-docs/            DECISIONS.md (every decision: what, why, alternatives, what was verified)
-```
 
-More: [`DATA_SOURCES.md`](DATA_SOURCES.md) (sources, robots.txt check, how the data was generated) ·
-[`AI_USAGE.md`](AI_USAGE.md) (AI tools used and for what).
+---
 
-## Time spent
+# Possible Next Steps
+
+Not done; listed because the evaluation and the hand check point to them:
+- A stronger experience penalty when a candidate is far below a job's minimum years.
+- Skill levels (years per skill) instead of present / absent.
+- Database migrations with Alembic.
+- Full-text search indexes for large job tables.
+- Optional embeddings as a *second opinion* next to the explainable score, for paraphrases the taxonomy misses.
+
+---
+
+# Documentation
+
+| Document | What's in it |
+|---|---|
+| [`docs/DECISIONS.md`](docs/DECISIONS.md) | Every engineering decision, step by step: what, why, alternatives, trade-offs, what was verified |
+| [`DATA_SOURCES.md`](DATA_SOURCES.md) | The job sites, the robots.txt check, and how the sample data was generated |
+| [`AI_USAGE.md`](AI_USAGE.md) | Which AI tools were used to build this, and for what |
+| [`eval/README.md`](eval/README.md) · [`eval/REPORT.md`](eval/REPORT.md) | What each metric means, and the latest results |
+| [`samples/README.md`](samples/README.md) | What each sample output file is |
+| http://localhost:8000/docs | The live API reference (when the stack is running) |
+
+---
+
+# Time Spent
 
 **About 20–30 hours** (my own estimate), spread over 15 build steps (the design decisions
 of each are in [`docs/DECISIONS.md`](docs/DECISIONS.md)). That covers planning, building with an AI assistant (see
 [`AI_USAGE.md`](AI_USAGE.md)), reading and testing every change, Docker setup, the evaluation, and
 the documentation. The demo video is not included.
+
+---
+
+# Author
+
+**Sidhant Kumar**, Computer Science Engineering student
+
+- GitHub: https://github.com/sidhantmkumar
+- LinkedIn: https://www.linkedin.com/in/sidhant-k-1315ba289/
