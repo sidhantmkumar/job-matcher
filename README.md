@@ -25,10 +25,18 @@ showing <strong>which skills match, which are missing, and why</strong>.
 <a href="#getting-started"><img src="https://img.shields.io/badge/Run_it-3_commands-14b8a6?style=for-the-badge" alt="Run it"></a>
 <a href="docs/DECISIONS.md"><img src="https://img.shields.io/badge/Design_Decisions-Read-black?style=for-the-badge" alt="Design decisions"></a>
 <a href="eval/REPORT.md"><img src="https://img.shields.io/badge/Evaluation-Report-blue?style=for-the-badge" alt="Evaluation report"></a>
-<!-- Demo video: when it is uploaded, replace VIDEO-LINK and remove the comment markers around the next line.
-<a href="VIDEO-LINK"><img src="https://img.shields.io/badge/Watch_Demo-Video-red?style=for-the-badge" alt="Demo video"></a>
--->
+<a href="https://youtu.be/R7R6dumGwLo"><img src="https://img.shields.io/badge/Watch_Demo-Video-red?style=for-the-badge&logo=youtube&logoColor=white" alt="Demo video"></a>
 </p>
+
+---
+
+# Demo Video
+
+<p align="center">
+<a href="https://youtu.be/R7R6dumGwLo"><img src="assets/demo_thumbnail.png" width="85%" alt="Job Matcher demo video: click to watch on YouTube"></a>
+</p>
+
+<p align="center"><em>Click the image to watch a walkthrough of the admin and candidate sides on YouTube.</em></p>
 
 ---
 
@@ -90,6 +98,7 @@ All people and companies in these screenshots are fake (generated with Faker and
 
 ## Table of Contents
 
+- [Demo Video](#demo-video)
 - [Overview](#overview)
 - [Core Capabilities](#core-capabilities)
 - [System Architecture](#system-architecture)
