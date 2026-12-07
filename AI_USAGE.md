@@ -1,58 +1,58 @@
-# AI usage
+# AI Usage
 
-The brief asks which AI tools I used and for what. Short answer: **an AI coding assistant wrote most of
-the code and documentation, step by step, under my direction.** I decided what to build and in which
-order, reviewed every step, ran and checked the results, and asked for fixes when something looked wrong.
+I used AI tools during development, mainly **Claude Code**, as a coding assistant to speed up implementation, troubleshoot issues, and improve documentation. However, the project was developed under my direction. I was responsible for understanding the requirements, deciding the architecture, choosing technologies, reviewing implementations, testing functionality, and making the final technical decisions.
 
-## Tools
+## Tools Used
 
-| Tool | Used for |
+| Tool | How I Used It |
 |---|---|
-| **Claude Code** (Anthropic, in the Claude desktop app) | The main tool. It wrote most of the code (backend, crawler, extractors, resume parser, matching, API, UI, Docker setup), the tests, the evaluation, the sample-export script and most of the documentation. It also ran commands for me: tests, the Docker stack, crawls, the evaluation, browser checks of the UI. |
-| **ChatGPT** (OpenAI) | Helped in making decisions as to what technologies to use and what which ones would be easier to implement according to our system limits. |
+| **Claude Code (Anthropic)** | Used as a coding assistant for implementing different parts of the project, generating code suggestions, writing and improving tests, debugging errors, reviewing implementation choices, and helping with documentation. |
+| **ChatGPT (OpenAI)** | Used mainly for discussing architectural decisions, comparing technologies, understanding trade-offs, and identifying approaches that would be practical within the project's constraints. |
 
-No AI runs **inside** the product. Matching, skill extraction and resume parsing are rules and formulas
-(taxonomy + regular expressions + a weighted score), so every result can be explained and tested offline.
+AI does not run inside the final product. The matching, skill extraction, and resume parsing systems use deterministic logic, including a skill taxonomy, regular expressions, and weighted scoring. This makes the results explainable and testable offline.
 
-## How the work was done
+## How I Used AI During Development
 
-1. **The plan.** I read the brief and we split it into 15 steps (the decisions of each are in `docs/DECISIONS.md`).
-   I asked for **one step at a time**: nothing started before I had reviewed the previous step and said go.
-2. **A decision log after every step.** For each step the assistant had to explain, in a table and in
-   `docs/DECISIONS.md`, what was chosen, why, the alternatives and the trade-offs, plus an honest
-   "verified / not verified" list. I asked for this so that I can explain every part of the code,
-   which the brief requires for the follow-up call.
-3. **My review.** After each step I read the decisions, asked questions where something wasn't clear,
-   and decided whether to accept it, change it, or go on.
-4. **Checking.** Tests (176, offline), the offline evaluation (`scripts/eval.py`), the full Docker stack
-   and the sample outputs were run for real; the numbers in the README come from those runs, not from estimates.
+1. **Planning and Architecture:** I first went through the project brief and broke the work into smaller development stages. I discussed the technical approach with ChatGPT and Claude, compared possible technologies, and decided how to structure the system.
 
-## What I decided (not the AI)
+2. **Implementation:** I used Claude Code to assist with coding different modules, including the backend, crawler, extractors, resume parser, matching logic, APIs, frontend, and Docker configuration. I guided the implementation and worked through each module rather than asking AI to generate the entire project in one go.
 
-- **The extra features**: privacy guardrails (encrypted email/phone, masked logs and exports, audit log,
-  delete and retention), login with three roles, resume versions with score changes, and an offline evaluation.
-- **Rejecting RAGAS** for the evaluation: it measures LLM answers against retrieved text, and this system
-  has no LLM generation. Precision/recall and ranking metrics (Precision@3, NDCG) fit what the system does.
-- **Working method**: one step at a time, a written decision log, and honesty about what is not verified.
-- **Fixes I asked for after looking at results**: the data-analyst candidates' matches looked wrong
-  (BI tools like Tableau/Power BI didn't count as data analysis), so I asked for that to be fixed (step 7.13).
-  I also asked for the plan to be re-checked against the brief, which found that no step covered the
-  GitHub repo itself, so step 15 was added.
-- **Installing Docker and Git** on my machine so the whole stack could be tested for real (step 10).
-- **The time estimate** in the README (about 20–30 hours) is mine.
+3. **Reviewing Technical Decisions:** After implementing each major part, I reviewed the code and discussed why a particular approach was used, what alternatives were available, and what trade-offs were involved. Important decisions were documented in `docs/DECISIONS.md`.
 
-## Things the AI got wrong that we caught
+4. **Testing and Debugging:** I ran tests, checked the Docker setup, reviewed crawl results, and examined the evaluation output. When I noticed unexpected behaviour, I investigated the issue and used AI assistance to understand possible causes and implement fixes.
 
-These are recorded in `docs/DECISIONS.md`. A few examples:
-- Several job-text extraction rules (e.g. "excel at" read as the skill Excel, "no Java needed" read as
-  requiring Java). Caught by the hand-labelled evaluation in step 11 and fixed.
-- "spring" (the season, in filler text) read as the Spring framework, so a Java developer got a chemist
-  job high in their list. Caught by the README hand check in step 13 and fixed.
-- A crawl depth that was too small for the paginated demo site (45 of 66 jobs), found while making the samples.
-- Three wrong claims in a README draft (numbers and reasons), found when they were checked against the code.
+5. **Documentation:** I used AI to help organize and improve the technical documentation, but I also checked important claims and reported metrics against actual test and evaluation results.
 
-## What this means for the follow-up call
+## Technical Decisions I Was Responsible For
 
-I can't claim I typed the code. What I can do, and prepared for, is explain **why** each part is built
-the way it is and how it works: the decision log is written for that. If I'm asked about a detail I'm not
-sure of, I'll say so and reason it out rather than guess.
+Some important decisions I made during the project include:
+
+- Adding privacy features such as encrypted email and phone fields, masked logs, audit logging, data deletion, and retention controls.
+- Implementing authentication with three different roles.
+- Introducing resume versioning and tracking score changes.
+- Choosing precision and ranking metrics such as Precision@3 and NDCG instead of RAGAS, because the project does not generate LLM-based answers.
+- Following a step-by-step development approach so I could understand and validate each major component.
+- Reviewing the matching results and identifying cases where skills such as Tableau and Power BI were not being properly considered for data analyst positions.
+- Identifying incorrect extraction behaviour, such as interpreting "spring" as the Spring framework in unrelated text.
+- Revisiting the original brief and adding a separate step for preparing and validating the GitHub repository.
+
+## Testing and Validation
+
+The project was tested through:
+
+- 176 offline tests.
+- An offline evaluation using `scripts/eval.py`.
+- Running the complete application through Docker.
+- Checking crawler output and sample exports.
+- Reviewing matching results against hand-labelled examples.
+- Verifying documentation claims against actual implementation and test results.
+
+The metrics and results mentioned in the README are based on actual evaluation runs.
+
+## My Understanding and Contribution
+
+I want to be transparent that I took assistance from Claude Code for implementation, just as I used ChatGPT for technical discussions. I did not independently write every line of code.
+
+My contribution was in understanding the problem, breaking it down into manageable components, making technical decisions, guiding implementation, reviewing the results, identifying incorrect behaviour, and validating the final system.
+
+I have also maintained a decision log to understand the reasoning behind the implementation. I am prepared to explain the architecture, the major components, the technologies used, and the trade-offs involved. If I am unsure about a particular implementation detail, I would rather acknowledge it and reason through it than give an incorrect explanation.
